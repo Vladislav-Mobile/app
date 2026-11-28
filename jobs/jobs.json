@@ -1,21 +1,38 @@
 {
-  "updated_at": "2026-11-28T14:59:15.963432+00:00",
-  "total": 74,
+  "updated_at": "2026-11-28T23:18:57.547159+00:00",
+  "total": 75,
   "jobs": [
     {
-      "id": "fce59898",
-      "title": "Senior CRM & Lifecycle Analyst (B2C) – Marketing Automation (all genders)",
-      "company": "Foodji GmbH",
-      "location": "München, Bayern, Deutschland",
+      "id": "6a13673f",
+      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
+      "company": "EuBiA",
+      "location": "Düsseldorf",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/senior-crm-lifecycle-analyst-b2c-marketing-automation-all-genders-munchen-98106",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
       "source": "arbeitnow",
       "date": "2026-11-28",
       "salary": "",
-      "type": "Manager, fulltime permanent",
+      "type": "Befristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "marketing"
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2a0a9f6e",
+      "title": "Senior/Staff AI Engineer, Quality & Evals (m/f/x)",
+      "company": "Cortea AI",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-ai-engineer-quality-evals-berlin-73202",
+      "source": "arbeitnow",
+      "date": "2026-11-28",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering"
       ],
       "miss_count": 0
     },
@@ -80,26 +97,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "051c9c1f",
-      "title": "Record Videos at Home for AI - $70 One-Time Task",
-      "company": "Mindrift",
-      "location": "Canada",
-      "remote": true,
-      "country": "CA",
-      "url": "https://himalayas.app/companies/mindrift/jobs/record-videos-at-home-for-ai-70-one-time-task-4687954824?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-11-28",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "video-data-collection",
-        "ai-tester",
-        "research-participant",
-        "ux-researcher"
       ],
       "miss_count": 0
     },
@@ -488,6 +485,32 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2845c4a1",
+      "title": "Senior Mobile QA Engineer",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1464143-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-11-23",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
         "",
         "",
         "",
