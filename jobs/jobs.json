@@ -1,107 +1,242 @@
 {
-  "updated_at": "2026-11-29T14:59:45.821731+00:00",
-  "total": 74,
+  "updated_at": "2026-11-29T23:39:54.056653+00:00",
+  "total": 77,
   "jobs": [
     {
-      "id": "16ff5b96",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
+      "id": "48d69438",
+      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
+      "company": "QMH Consulting GmbH",
+      "location": "Norderstedt",
+      "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-norderstedt-69771",
       "source": "arbeitnow",
       "date": "2026-11-29",
       "salary": "",
-      "type": "Experienced, freelance",
-      "tags": [
-        "customer cluster defense & public security",
-        "remote"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2b954b36",
-      "title": "Intern Credit Operations & Automation (f/m/x)",
-      "company": "Enpal",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "headquarter growth"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6a13673f",
-      "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
-      "company": "EuBiA",
-      "location": "Düsseldorf",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/eubia/qualitatsmanagementbeauftragte-r-qmb-azav-massnahmenprufung-ausschreibungen-dusseldorf-398447",
-      "source": "arbeitnow",
-      "date": "2026-11-28",
-      "salary": "",
-      "type": "Befristeter arbeitsvertrag, berufserfahren",
+      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
       "tags": [
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "2a0a9f6e",
-      "title": "Senior/Staff AI Engineer, Quality & Evals (m/f/x)",
-      "company": "Cortea AI",
+      "id": "a0016390",
+      "title": "Senior Event-Based Robotics Research Engineer — VIO & Motion Estimation",
+      "company": "Promethion Industries",
       "location": "Berlin",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/cortea-ai/senior-staff-ai-engineer-quality-evals-berlin-73202",
+      "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879",
       "source": "arbeitnow",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "salary": "",
-      "type": "Full Time",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
       "tags": [
-        "engineering"
+        "automation engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "3aaf7edd",
-      "title": "Quality Inspector",
-      "company": "Destinusgroup",
-      "location": "Hengelo, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/destinusgroup/quality-inspector-hengelo-5530",
-      "source": "arbeitnow",
-      "date": "2026-11-28",
-      "salary": "",
-      "type": "Associate",
-      "tags": [
-        "production & manufacturing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "66ab0fa4",
-      "title": "Stage Fitting & Quality control",
-      "company": "My Jewellery",
-      "location": "'s-Hertogenbosch, Noord-Brabant, Nederland",
+      "id": "26d0b54b",
+      "title": "Spezialist:in Reinigung & Hygiene - Lebensmittelindustrie (m/w/d)",
+      "company": "53acht GmbH",
+      "location": "Varel",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/my-jewellery/stage-fitting-quality-control-s-hertogenbosch-149215",
+      "url": "https://www.arbeitnow.com/jobs/companies/53acht-gmbh/spezialistin-reinigung-hygiene-lebensmittelindustrie-varel-311136",
       "source": "arbeitnow",
-      "date": "2026-11-28",
+      "date": "2026-11-29",
       "salary": "",
-      "type": "Student college, internship",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "stages"
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5dd1cd7c",
+      "title": "Software QA Engineer with Scrum Master Responsibilities (m/f/d)",
+      "company": "Augletics GmbH",
+      "location": "Königs Wusterhausen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/augletics-gmbh/software-qa-engineer-with-scrum-master-responsibilities-konigs-wusterhausen-39793",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "0a90212c",
+      "title": "Quality Engineer",
+      "company": "Piran Composites",
+      "location": "Newquay",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/piran-composites/quality-engineer-newquay-372706",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Permanent employment contract (open-ended contract)",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "154ffc20",
+      "title": "Responsable Qualité, Hygiène, Sécurité, Environnement",
+      "company": "COERYS",
+      "location": "Ingré",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/coerys/responsable-qualite-hygiene-securite-environnement-ingre-402007",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "professionnel / expérimenté",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ea58ebbd",
+      "title": "Technicien Qualité Laboratoire Fonderie (H/F) CDI Journée",
+      "company": "ALTER RECRUTEMENT",
+      "location": "Châteaubriant",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/alter-recrutement/technicien-qualite-laboratoire-fonderie-h-f-cdi-journee-chateaubriant-487288",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Cdi - contrat à durée indéterminée, professionnel / expérimenté",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d0b4925d",
+      "title": "QA Manager GCP Clinical Quality & Audits",
+      "company": "gloor&lang AG",
+      "location": "Basel",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/qa-manager-gcp-clinical-quality-audits-basel-459359",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag)",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4e394b9c",
+      "title": "Projektleiter Elektro 80-100% (m/w/d)",
+      "company": "two.jobs",
+      "location": "Seedorf",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/projektleiter-elektro-80-100-seedorf-238250",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ab9e6802",
+      "title": "C&Q Engineer GMP Projects",
+      "company": "gloor&lang AG",
+      "location": "Neuchâtel",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/cq-engineer-gmp-projects-neuchatel-141817",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag)",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ea6730b5",
+      "title": "Praktikant:in Lebensmittelproduktion, Qualität und Prozesse, 80-100%",
+      "company": "Tiny Fish AG",
+      "location": "Zürich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/tiny-fish-ag/praktikantin-lebensmittelproduktion-qualitat-und-prozesse-80-100-zurich-95298",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Praktikumsvertrag, internship, hilfstätigkeit / student",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "da69c3f8",
+      "title": "Senior Software Engineer, Mobile QA (Swift/Kotlin)",
+      "company": "Coinbase",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1504775-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-11-29",
+      "salary": "USD 186065–218900",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "eadf9bee",
+      "title": "AI Safety Red Teamer Expert",
+      "company": "mercor",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-red-teamer-expert-5586098451?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-safety-red-teaming",
+        "red-teamer",
+        "ai-safety-researcher",
+        "trust-and-safety-specialist",
+        "prompt-engineer",
+        "ai-red-team-specialist",
+        "ai-safety-expert",
+        "ai-safety-specialist",
+        "ai-red-team-tester",
+        "ai-red-teaming"
       ],
       "miss_count": 0
     },
@@ -132,74 +267,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "06fb622d",
-      "title": "Senior OT / SCADA & Automation Engineer (80–100%)",
-      "company": "cross-ING AG",
-      "location": "Villigen, Aargau, Schweiz",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/senior-ot-scada-automation-engineer-80-100-villigen-486352",
-      "source": "arbeitnow",
-      "date": "2026-11-27",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "aargau"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "514f86ba",
-      "title": "Applikations-Tester – eBanking & Mobile Applications 60%",
-      "company": "Callista Group AG",
-      "location": "Zürich, Zürich, Switzerland",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/callista-group-ag/applikations-tester-ebanking-mobile-applications-60-zurich-237301",
-      "source": "arbeitnow",
-      "date": "2026-11-27",
-      "salary": "",
-      "type": "Experienced, temporary",
-      "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "781b25a8",
-      "title": "QA Engineer (EN)",
-      "company": "YoungOnes",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-en-breda-216701",
-      "source": "arbeitnow",
-      "date": "2026-11-27",
-      "salary": "",
-      "type": "Entry, fulltime permanent",
-      "tags": [
-        "development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8eb79fb5",
-      "title": "QA Engineer (NL)",
-      "company": "YoungOnes",
-      "location": "Breda, Noord-Brabant, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/youngones/qa-engineer-nl-breda-74273",
-      "source": "arbeitnow",
-      "date": "2026-11-27",
-      "salary": "",
-      "type": "Entry, fulltime permanent",
-      "tags": [
-        "development"
       ],
       "miss_count": 0
     },
