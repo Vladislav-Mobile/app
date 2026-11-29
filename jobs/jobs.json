@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-11-28T23:18:57.547159+00:00",
-  "total": 75,
+  "updated_at": "2026-11-29T05:28:04.365686+00:00",
+  "total": 76,
   "jobs": [
+    {
+      "id": "2b954b36",
+      "title": "Intern Credit Operations & Automation (f/m/x)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-credit-operations-automation-berlin-462991",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "headquarter growth"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "67479826",
+      "title": "Outcome Testing and Controls Assurance Analyst",
+      "company": "Allica Bank",
+      "location": "Milton Keynes Office",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/outcome-testing-and-controls-assurance-analyst-milton-keynes-125691",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "lending & operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8515ede9",
+      "title": "Outcome Testing and Controls Assurance Analyst",
+      "company": "Allica Bank",
+      "location": "Manchester Office",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/allica-bank/outcome-testing-and-controls-assurance-analyst-manchester-306532",
+      "source": "arbeitnow",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "lending & operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ed5508c0",
+      "title": "AI Annotation Specialist - Fully Remote | Upto $30/hr",
+      "company": "mercor",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-annotation-specialist-fully-remote-upto-30-hr-5121277339?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-11-29",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-annotation-specialist",
+        "ai-data-annotator",
+        "data-annotator",
+        "linguistic-qa-specialist",
+        "ai-model-evaluation-specialist"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "6a13673f",
       "title": "Qualitätsmanagementbeauftragte/r (QMB) – AZAV, Maßnahmenprüfung & Ausschreibungen (m/w/d)",
@@ -348,23 +420,6 @@
         "saas",
         "onboarding",
         "responsive"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "804e6b64",
-      "title": "Associate Director of Field Marketing - Quality Cloud - Europe",
-      "company": "Veeva Systems",
-      "location": "UK Only",
-      "remote": true,
-      "country": "GB",
-      "url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-field-marketing-quality-cloud-europe-veeva-systems-1138121",
-      "source": "remoteok",
-      "date": "2026-11-25",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "marketing"
       ],
       "miss_count": 0
     },
@@ -1863,75 +1918,6 @@
       "salary": "",
       "type": "parttime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "58095814",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "source": "remotive",
-      "date": "2026-10-29",
-      "salary": "$3.5k–$5k/month",
-      "type": "contract",
-      "tags": [
-        "admin",
-        "api",
-        "aws",
-        "backend",
-        "cloud",
-        "docker",
-        "frontend",
-        "fullstack",
-        "javascript",
-        "react",
-        "security",
-        "ui/ux",
-        "ai/ml",
-        "automation",
-        "documentation",
-        "healthcare",
-        "typescript ",
-        "web applications",
-        "solid",
-        "json",
-        "serverless",
-        "next.js",
-        "github",
-        "rest",
-        "mental health",
-        "baas",
-        "datadog"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d4db7b5f",
-      "title": "Manual QA (Backend / Web / Mobile)",
-      "company": "Centicore",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1335776-manual-qa-backend-web-mobile",
-      "source": "hirify",
-      "date": "2026-10-29",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
         "",
         "",
         "",
