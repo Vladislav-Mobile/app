@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-11-29T23:39:54.056653+00:00",
-  "total": 77,
+  "updated_at": "2026-11-30T05:59:07.284528+00:00",
+  "total": 78,
   "jobs": [
+    {
+      "id": "8a144f87",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
+      "source": "arbeitnow",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "25c6cb42",
+      "title": "Staff Software Engineer, Mobile QA (Crypto)",
+      "company": "Coinbase",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1506979-staff-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-11-30",
+      "salary": "USD 218025–286500",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "eadf9bee",
+      "title": "AI Safety Red Teamer Expert",
+      "company": "mercor",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-red-teamer-expert-5586098451?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-safety-red-teaming",
+        "red-teamer",
+        "ai-safety-researcher",
+        "trust-and-safety-specialist",
+        "prompt-engineer",
+        "ai-red-team-specialist",
+        "ai-safety-expert",
+        "ai-safety-specialist",
+        "ai-red-team-tester",
+        "ai-red-teaming"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "48d69438",
       "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
@@ -68,23 +137,6 @@
       "tags": [
         "quality assurance",
         "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0a90212c",
-      "title": "Quality Engineer",
-      "company": "Piran Composites",
-      "location": "Newquay",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/piran-composites/quality-engineer-newquay-372706",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Permanent employment contract (open-ended contract)",
-      "tags": [
-        "quality management"
       ],
       "miss_count": 0
     },
@@ -211,32 +263,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "eadf9bee",
-      "title": "AI Safety Red Teamer Expert",
-      "company": "mercor",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-red-teamer-expert-5586098451?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "ai-safety-red-teaming",
-        "red-teamer",
-        "ai-safety-researcher",
-        "trust-and-safety-specialist",
-        "prompt-engineer",
-        "ai-red-team-specialist",
-        "ai-safety-expert",
-        "ai-safety-specialist",
-        "ai-red-team-tester",
-        "ai-red-teaming"
       ],
       "miss_count": 0
     },
