@@ -1,21 +1,201 @@
 {
-  "updated_at": "2026-11-30T05:59:07.284528+00:00",
-  "total": 78,
+  "updated_at": "2026-11-30T18:55:02.228331+00:00",
+  "total": 75,
   "jobs": [
     {
-      "id": "8a144f87",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "id": "a1720acf",
+      "title": "Product Marketing Manager, AI Evangelism",
+      "company": "nice",
+      "location": "",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141144",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/nice/product-marketing-manager-ai-evangelism-458784",
       "source": "arbeitnow",
       "date": "2026-11-30",
       "salary": "",
-      "type": "Mid, fulltime permanent",
+      "type": "",
       "tags": [
-        "quality"
+        "cx - agentic experience automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1d453d8c",
+      "title": "Mitarbeiter*in für digitales Qualitätsmanagement",
+      "company": "ID consulting",
+      "location": "Berlin",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/id-consulting/mitarbeiterin-fur-digitales-qualitatsmanagement-berlin-123727",
+      "source": "arbeitnow",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "Befristeter arbeitsvertrag, hilfstätigkeit / student",
+      "tags": [
+        "remote",
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f15a339a",
+      "title": "Software Engineer in Test",
+      "company": "Previse Systems AG",
+      "location": "Zürich",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/previse-systems-ag/software-engineer-in-test-zurich-81337",
+      "source": "arbeitnow",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "remote",
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f26c29ad",
+      "title": "Freelance Product Manager – AI for Quality & Regulatory",
+      "company": "Acodis AG",
+      "location": "Zürich",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/acodis-ag/freelance-product-manager-ai-for-quality-regulatory-zurich-87414",
+      "source": "arbeitnow",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "Freelancer / independent contractor (selbstständiger / freelancer), freelance, professional / experienced",
+      "tags": [
+        "remote",
+        "product management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "345c1f8a",
+      "title": "Space PA/QA Engineer",
+      "company": "ATG Europe",
+      "location": "Noordwijk, Zuid-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/space-pa-qa-engineer-noordwijk-54901",
+      "source": "arbeitnow",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "Mid, fulltime fixed term",
+      "tags": [
+        "atg engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e9414e9d",
+      "title": "Mobile QA Engineer (Junior+ / Middle) (iOS)",
+      "company": "Fliji",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1509653-mobile-qa-engineer-junior-middle-ios",
+      "source": "hirify",
+      "date": "2026-11-30",
+      "salary": "RUB 120000–120000 (~$1460)",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4e9c2105",
+      "title": "QA Automation Engineer (Mobile & Web)",
+      "company": "Xmethod.de",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1510891-qa-automation-engineer-mobile-web",
+      "source": "hirify",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "b5cf534d",
+      "title": "QA Automation Engineer (Mobile)",
+      "company": "%hirify_global%",
+      "location": "WW",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1511254-mobile-qa-automation-engineer",
+      "source": "hirify",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "af3b35f4",
+      "title": "QA Analyst (Mobile)",
+      "company": "Rapptr Labs",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1507463-qa-analyst-mobile",
+      "source": "hirify",
+      "date": "2026-11-30",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -42,101 +222,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "eadf9bee",
-      "title": "AI Safety Red Teamer Expert",
-      "company": "mercor",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/mercor/jobs/ai-safety-red-teamer-expert-5586098451?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-11-30",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "ai-safety-red-teaming",
-        "red-teamer",
-        "ai-safety-researcher",
-        "trust-and-safety-specialist",
-        "prompt-engineer",
-        "ai-red-team-specialist",
-        "ai-safety-expert",
-        "ai-safety-specialist",
-        "ai-red-team-tester",
-        "ai-red-teaming"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "48d69438",
-      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
-      "company": "QMH Consulting GmbH",
-      "location": "Norderstedt",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-norderstedt-69771",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a0016390",
-      "title": "Senior Event-Based Robotics Research Engineer — VIO & Motion Estimation",
-      "company": "Promethion Industries",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/promethion-industries/senior-event-based-robotics-research-engineer-vio-motion-estimation-berlin-145879",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "26d0b54b",
-      "title": "Spezialist:in Reinigung & Hygiene - Lebensmittelindustrie (m/w/d)",
-      "company": "53acht GmbH",
-      "location": "Varel",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/53acht-gmbh/spezialistin-reinigung-hygiene-lebensmittelindustrie-varel-311136",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5dd1cd7c",
-      "title": "Software QA Engineer with Scrum Master Responsibilities (m/f/d)",
-      "company": "Augletics GmbH",
-      "location": "Königs Wusterhausen",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/augletics-gmbh/software-qa-engineer-with-scrum-master-responsibilities-konigs-wusterhausen-39793",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "quality assurance",
-        "inspection"
       ],
       "miss_count": 0
     },
@@ -186,57 +271,6 @@
       "date": "2026-11-29",
       "salary": "",
       "type": "Indefinite contract (unbefristeter arbeitsvertrag)",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4e394b9c",
-      "title": "Projektleiter Elektro 80-100% (m/w/d)",
-      "company": "two.jobs",
-      "location": "Seedorf",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/twojobs/projektleiter-elektro-80-100-seedorf-238250",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ab9e6802",
-      "title": "C&Q Engineer GMP Projects",
-      "company": "gloor&lang AG",
-      "location": "Neuchâtel",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/cq-engineer-gmp-projects-neuchatel-141817",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Indefinite contract (unbefristeter arbeitsvertrag)",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ea6730b5",
-      "title": "Praktikant:in Lebensmittelproduktion, Qualität und Prozesse, 80-100%",
-      "company": "Tiny Fish AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/tiny-fish-ag/praktikantin-lebensmittelproduktion-qualitat-und-prozesse-80-100-zurich-95298",
-      "source": "arbeitnow",
-      "date": "2026-11-29",
-      "salary": "",
-      "type": "Praktikumsvertrag, internship, hilfstätigkeit / student",
       "tags": [
         "quality management"
       ],
@@ -310,32 +344,6 @@
       "type": "fulltime",
       "tags": [
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e1b058de",
-      "title": "Mobile Games QA (AI)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1496702-mobile-games-qa-ai",
-      "source": "hirify",
-      "date": "2026-11-27",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
@@ -852,24 +860,6 @@
       "miss_count": 0
     },
     {
-      "id": "14a03f07",
-      "title": "Middle+ QA Auto**",
-      "company": "",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://vseti.app/jobs/64470e02-b661-41aa-820a-8e888a3684d3)**",
-      "source": "telegram",
-      "date": "2026-11-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "mobile",
-        "qa"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "53404a89",
       "title": "Content Reviewer - United States",
       "company": "TELUS Digital",
@@ -1003,32 +993,6 @@
       "source": "hirify",
       "date": "2026-11-18",
       "salary": "KZT 800000–800000 (~$1802)",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "bb838405",
-      "title": "Senior Security QA Engineer (Mobile)",
-      "company": "%hirify_global%",
-      "location": ", ",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1430808-senior-mobile-security-qa",
-      "source": "hirify",
-      "date": "2026-11-17",
-      "salary": "",
       "type": "fulltime",
       "tags": [
         "",
