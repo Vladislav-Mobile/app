@@ -1,34 +1,34 @@
 {
-  "updated_at": "2026-12-02T14:51:31.871628+00:00",
-  "total": 86,
+  "updated_at": "2026-12-03T19:17:43.074286+00:00",
+  "total": 79,
   "jobs": [
     {
-      "id": "46ed9095",
-      "title": "Automation & AI Engineer (m/w/d)",
-      "company": "dsb Deutsche Sanierungsberatung GmbH",
-      "location": "Berlin",
+      "id": "c485ac77",
+      "title": "Data selection and quality evaluation for biological foundation models",
+      "company": "Inceptive",
+      "location": "Berlin, CA or Zurich, Switzerland",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/dsb-deutsche-sanierungsberatung-gmbh/automation-ai-engineer-berlin-499791",
+      "url": "https://www.arbeitnow.com/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-ca-or-zurich-switzerland-227696",
       "source": "arbeitnow",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "salary": "",
-      "type": "Befristeter arbeitsvertrag, berufserfahren",
+      "type": "",
       "tags": [
-        "software development"
+        "development"
       ],
       "miss_count": 0
     },
     {
-      "id": "cf6fada2",
-      "title": "Qualitätsbeauftragter (m/w/d)",
-      "company": "Senioren- und Therapiezentrum Helsa GmbH",
-      "location": "Helsa",
+      "id": "8856b8c0",
+      "title": "Mitarbeiter Qualitätsmanagement Automotive (m/w/d)",
+      "company": "AS-Talentbridge",
+      "location": "Neunkirchen",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/senioren-und-therapiezentrum-helsa-gmbh/qualitatsbeauftragter-helsa-320966",
+      "url": "https://www.arbeitnow.com/jobs/companies/as-talentbridge/mitarbeiter-qualitatsmanagement-automotive-neunkirchen-162411",
       "source": "arbeitnow",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
@@ -37,122 +37,227 @@
       "miss_count": 0
     },
     {
-      "id": "2372ee41",
-      "title": "Full-Stack Developer – PIM, Automation & AI",
-      "company": "Gusti Leder GmbH",
-      "location": "Rostock",
+      "id": "a39bee45",
+      "title": "Head of People AI & Automation",
+      "company": "Alphasense",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/gusti-leder-gmbh/full-stack-developer-pim-automation-ai-rostock-239250",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/head-of-people-ai-automation-149511",
       "source": "arbeitnow",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "Full-time fixed-term, experienced",
-      "tags": [
-        "technical",
-        "vocational"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b90c60f8",
-      "title": "Senior Compliance Associate - Automation & Systems",
-      "company": "Payward",
-      "location": "United Kingdom",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/payward/senior-compliance-associate-automation-systems-london-340074",
-      "source": "arbeitnow",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "compliance"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ccb5442b",
-      "title": "Stagiaire Assistant(e) Qualité F/H - 6 mois",
-      "company": "Foo Seng",
-      "location": "Orly",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/foo-seng/stagiaire-assistante-qualite-f-h-6-mois-orly-165342",
-      "source": "arbeitnow",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "Convention de stage, internship, aucune expérience requise / Étudiant",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "83600779",
-      "title": "Equipment Engineer - Automation",
-      "company": "Vinteden",
-      "location": "Vaires-sur-Marne",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vinteden/equipment-engineer-automation-vaires-sur-marne-270966",
-      "source": "arbeitnow",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "salary": "",
       "type": "",
       "tags": [
-        "vgo operations"
+        "people"
       ],
       "miss_count": 0
     },
     {
-      "id": "b47026f7",
-      "title": "Gruppenleiter:in Qualitätssicherung Produktion (m/w/d) | 80–100% | Region Thun",
-      "company": "CONCAPE",
+      "id": "34a9ff77",
+      "title": "Data selection and quality evaluation for biological foundation models",
+      "company": "Inceptive",
+      "location": "Berlin, Germany or Palo Alto, CA or Zurich",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.ch/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-germany-or-palo-alto-ca-or-zurich-206461",
+      "source": "arbeitnow",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e9132f89",
+      "title": "Global GxP QMS – Training Management",
+      "company": "gloor&lang AG",
+      "location": "Basel",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/global-gxp-qms-training-management-basel-168560",
+      "source": "arbeitnow",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "fff24b89",
+      "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
+      "company": "OnTarget Communications",
+      "location": "Basel, Basel-Stadt, Switzerland",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
+      "source": "arbeitnow",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [],
+      "miss_count": 0
+    },
+    {
+      "id": "037da6d8",
+      "title": "QA Senior Specialist – External Manufacturing, Sterile & Biologics",
+      "company": "gloor&lang AG",
+      "location": "Neuchâtel",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/qa-manager-sterile-external-manufacturing-neuchatel-45141",
+      "source": "arbeitnow",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f56a105c",
+      "title": "Staff Quality Assurance Engineer",
+      "company": "ionq",
+      "location": "Geneva",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/ionq/staff-quality-assurance-engineer-geneva-90483",
+      "source": "arbeitnow",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "quantum platform - network & security"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5253802e",
+      "title": "Software Engineer - Robot Testing",
+      "company": "Flink",
       "location": "Zürich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/concape/gruppenleiterin-qualitatssicherung-produktion-80-100-region-thun-zurich-456337",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
       "source": "arbeitnow",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "type": "Full Time",
       "tags": [
-        "quality management"
+        "physical reasoning"
       ],
       "miss_count": 0
     },
     {
-      "id": "09cdef55",
-      "title": "Leitung Qualität, Umwelt und Sicherheit (m/w/d) | 80–100% | Region Ostschweiz",
-      "company": "CONCAPE",
-      "location": "Winterthur",
+      "id": "57b635ad",
+      "title": "Junior QA (Mobile)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1538400-junior-mobile-qa",
+      "source": "hirify",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ecabe487",
+      "title": "Senior Mobile QA Engineer",
+      "company": "%hirify_global%",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/concape/leitung-qualitat-umwelt-und-sicherheit-80-100-region-ostschweiz-winterthur-91946",
-      "source": "arbeitnow",
-      "date": "2026-12-02",
+      "url": "https://hirify.me/vacancies/1536015-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-03",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "type": "project",
       "tags": [
-        "quality management"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
     {
-      "id": "f99d55a1",
-      "title": "QA Engineer",
-      "company": "S4D",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/s4d/qa-engineer-amsterdam-142173",
-      "source": "arbeitnow",
-      "date": "2026-12-02",
+      "id": "76bf9515",
+      "title": "Middle Mobile QA Engineer (FinTech)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1535734-middle-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-03",
       "salary": "",
-      "type": "Experienced, fulltime fixed term",
+      "type": "fulltime",
       "tags": [
-        "development"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "02b15b6e",
+      "title": "Senior Mobile QA Engineer (iOS/Android)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1535732-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -224,113 +329,6 @@
       "miss_count": 0
     },
     {
-      "id": "34035012",
-      "title": "Senior QA Engineer",
-      "company": "Trax",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/trax-aero/jobs/senior-qa-engineer?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "qa-engineer",
-        "test-engineer",
-        "software-test-engineer",
-        "software-engineer-in-test"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "608aa2fd",
-      "title": "Quality Manager",
-      "company": "Eh Energy",
-      "location": "Nyon",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/quality-manager-nyon-20931",
-      "source": "arbeitnow",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "production"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "90407f96",
-      "title": "Head of Quality - Multi-Site Manufacturing",
-      "company": "Eh Energy",
-      "location": "Nyon",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/head-of-quality-multi-site-manufacturing-nyon-200616",
-      "source": "arbeitnow",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "production"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4f84a52f",
-      "title": "Global Quality Manager - Fuel Cell Manufacturing",
-      "company": "Eh Energy",
-      "location": "Nyon",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/eh-energy/global-quality-manager-fuel-cell-manufacturing-nyon-283703",
-      "source": "arbeitnow",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "production"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ff6d6027",
-      "title": "IT-Testmanager:in - EFAS",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/it-testmanagerin-efas-zurich-39934",
-      "source": "arbeitnow",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "Selbstständiger / freelancer, freelance, teamleitung",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d5971e14",
-      "title": "Senior Test Manager (m/w/d) im öffentlichen Sektor (Ref.Nr.: 48454)",
-      "company": "Wavestone Germany AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wavestone-germany-ag/senior-test-manager-im-offentlichen-sektor-refnr-48454-zurich-227690",
-      "source": "arbeitnow",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "Selbstständiger / freelancer, freelance, berufserfahren",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "cab69bfa",
       "title": "QA Engineer (Mobile)",
       "company": "%hirify_global%",
@@ -368,7 +366,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
         "",
         "",
         "",
@@ -417,7 +414,6 @@
       "salary": "",
       "type": "project",
       "tags": [
-        "",
         "",
         "",
         "",
@@ -674,7 +670,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
         "",
         "",
         "",
@@ -1668,32 +1663,6 @@
       "miss_count": 0
     },
     {
-      "id": "a6bfa821",
-      "title": "Senior QA Automation Engineer (Mobile | Appium | Python) | Retail Banking",
-      "company": "%hirify_global%",
-      "location": ", ",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1394181-senior-qa-automation-appium-python",
-      "source": "hirify",
-      "date": "2026-11-10",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "b5ad2f0d",
       "title": "Senior Test Analyst – Manual & Mobile QA (iOS/Android)",
       "company": null,
@@ -2004,32 +1973,6 @@
       "miss_count": 0
     },
     {
-      "id": "121eeee3",
-      "title": "QA Engineer (Middle/Senior, Mobile Games)",
-      "company": "Stark Games",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1362866-qa-engineer-middlesenior-mobile-games",
-      "source": "hirify",
-      "date": "2026-11-04",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "909496f8",
       "title": "QA Automation Team Lead (Mobile Gaming)",
       "company": "%hirify_global%",
@@ -2091,86 +2034,6 @@
       "url": "https://hirify.me/vacancies/1354813-working-student-mobile-qa",
       "source": "hirify",
       "date": "2026-11-03",
-      "salary": "",
-      "type": "parttime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2746ff9e",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "remotive",
-      "date": "2026-11-02",
-      "salary": "$20k -$35k",
-      "type": "freelance",
-      "tags": [
-        "accounting",
-        "excel",
-        "research",
-        "data analysis",
-        "bookkeeping",
-        "google sheets",
-        "quickbooks",
-        "data entry",
-        "insurance",
-        "g suite"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e4af87fe",
-      "title": "QA Engineer (Mobile/Web)",
-      "company": null,
-      "location": ", ",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1350404-qa-engineer-mobileweb",
-      "source": "hirify",
-      "date": "2026-11-02",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8b58b387",
-      "title": "Working Student QA in Mobile App Development (m|f|d)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1348137-working-student-mobile-qa",
-      "source": "hirify",
-      "date": "2026-11-02",
       "salary": "",
       "type": "parttime",
       "tags": [
