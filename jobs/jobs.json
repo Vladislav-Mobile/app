@@ -1,55 +1,212 @@
 {
-  "updated_at": "2026-12-03T19:17:43.074286+00:00",
-  "total": 79,
+  "updated_at": "2026-12-04T12:50:28.209773+00:00",
+  "total": 83,
   "jobs": [
     {
-      "id": "c485ac77",
-      "title": "Data selection and quality evaluation for biological foundation models",
-      "company": "Inceptive",
-      "location": "Berlin, CA or Zurich, Switzerland",
-      "remote": false,
+      "id": "c76d16ce",
+      "title": "Technical Localization Tester (AI/ML & Cybersecurity) – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-ca-or-zurich-switzerland-227696",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
       "source": "arbeitnow",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "salary": "",
-      "type": "",
+      "type": "Contract",
       "tags": [
-        "development"
+        "liltlancer community"
       ],
       "miss_count": 0
     },
     {
-      "id": "8856b8c0",
-      "title": "Mitarbeiter Qualitätsmanagement Automotive (m/w/d)",
-      "company": "AS-Talentbridge",
-      "location": "Neunkirchen",
+      "id": "7ccef017",
+      "title": "Website Localization Tester (Tech Marketing) – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-website-localization-tester-tech-marketing-website-uat-268748",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Contract",
+      "tags": [
+        "liltlancer community"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5cf51f46",
+      "title": "Legal & Policy Localization Tester – Website UAT",
+      "company": "LILT (Production)",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-legal-policy-localization-tester-website-uat-276613",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Contract",
+      "tags": [
+        "liltlancer community"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f235d6b7",
+      "title": "Werkstudent (m/w/d) – Softwaretest & Testautomatisierung",
+      "company": "cureVision GmbH",
+      "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/as-talentbridge/mitarbeiter-qualitatsmanagement-automotive-neunkirchen-162411",
+      "url": "https://www.arbeitnow.com/jobs/companies/curevision-gmbh/werkstudent-softwaretest-testautomatisierung-munich-332567",
       "source": "arbeitnow",
-      "date": "2026-12-03",
+      "date": "2026-12-04",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "Werkstudent, working student, hilfstätigkeit / student",
+      "tags": [
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a6bada6c",
+      "title": "Internship - AI Operations & Automation (m/f/d)",
+      "company": "Bliro",
+      "location": "Munich Office",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/bliro/internship-ai-operations-automation-munich-497827",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Intern",
+      "tags": [
+        "operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5e2039a9",
+      "title": "Responsable Contrôle Qualité F/H/X",
+      "company": "SYMRISE",
+      "location": "Berric",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/symrise/responsable-controle-qualite-berric-76329",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Cdi - contrat à durée indéterminée, manager / superviseur",
       "tags": [
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "a39bee45",
-      "title": "Head of People AI & Automation",
-      "company": "Alphasense",
+      "id": "08fccfd8",
+      "title": "Quality Platform Lead",
+      "company": "Vio",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering & technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6c5b7288",
+      "title": "Quality Assurance Engineer (Space)",
+      "company": "ATG Europe",
+      "location": "Noordwijk, Zuid-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/atg-europe/quality-assurance-engineer-space-noordwijk-359763",
+      "source": "arbeitnow",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "Entry, fulltime fixed term",
+      "tags": [
+        "atg engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "562f9f4e",
+      "title": "Senior QA Automation Engineer (Mobile-Appium)",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1544808-senior-qa-automation-appium",
+      "source": "hirify",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "69ddd2bf",
+      "title": "Senior Mobile QA Engineer",
+      "company": null,
       "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/head-of-people-ai-automation-149511",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
+      "url": "https://hirify.me/vacancies/1543901-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-04",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ff9eabcf",
+      "title": "Spanish AI Evaluation Specialist (Mexico)",
+      "company": "Handshake",
+      "location": "Mexico",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/handshake/jobs/spanish-ai-evaluation-specialist-mexico?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-04",
       "salary": "",
       "type": "",
       "tags": [
-        "people"
+        "ai-evaluation-specialist",
+        "data-annotator",
+        "ai-quality-assurance-specialist",
+        "ai-response-evaluator"
       ],
       "miss_count": 0
     },
@@ -116,40 +273,6 @@
       "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
       "tags": [
         "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "f56a105c",
-      "title": "Staff Quality Assurance Engineer",
-      "company": "ionq",
-      "location": "Geneva",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ionq/staff-quality-assurance-engineer-geneva-90483",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "quantum platform - network & security"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5253802e",
-      "title": "Software Engineer - Robot Testing",
-      "company": "Flink",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flink/software-engineer-robot-testing-zurich-378439",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "physical reasoning"
       ],
       "miss_count": 0
     },
@@ -258,6 +381,32 @@
         "",
         "",
         ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2746ff9e",
+      "title": "Freelance Copywriter",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
+      "remote": true,
+      "country": "WW",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
+      "source": "remotive",
+      "date": "2026-12-02",
+      "salary": "$20k -$35k",
+      "type": "freelance",
+      "tags": [
+        "accounting",
+        "excel",
+        "research",
+        "data analysis",
+        "bookkeeping",
+        "google sheets",
+        "quickbooks",
+        "data entry",
+        "insurance",
+        "g suite"
       ],
       "miss_count": 0
     },
@@ -1852,32 +2001,6 @@
       "miss_count": 0
     },
     {
-      "id": "ab05335f",
-      "title": "QA Game Tester (Mobile)",
-      "company": "Junkineering",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1368618-qa-game-tester-mobile",
-      "source": "hirify",
-      "date": "2026-11-05",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "d59ac08e",
       "title": "QA Engineer (Mobile, Manual)",
       "company": "%hirify_global%",
@@ -1988,55 +2111,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6882ed75",
-      "title": "Mobile QA Engineer (iOS & Android)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1359694-mobile-qa-engineer-ios-android",
-      "source": "hirify",
-      "date": "2026-11-03",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e3bf0a16",
-      "title": "Working Student QA in Mobile App Development (m|w|d)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1354813-working-student-mobile-qa",
-      "source": "hirify",
-      "date": "2026-11-03",
-      "salary": "",
-      "type": "parttime",
-      "tags": [
         "",
         "",
         "",
