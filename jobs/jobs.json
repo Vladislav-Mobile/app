@@ -1,196 +1,107 @@
 {
-  "updated_at": "2026-12-05T00:36:37.666144+00:00",
-  "total": 81,
+  "updated_at": "2026-12-05T15:09:47.292030+00:00",
+  "total": 73,
   "jobs": [
     {
-      "id": "f2aead45",
-      "title": "Content Reviewer - English speakers",
-      "company": "TELUS Digital",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/telus-digital/jobs/content-reviewer-english-speakers?utm_source=api",
-      "source": "himalayas",
+      "id": "1ce5a31b",
+      "title": "Senior Quality Assurance Engineer (f/m/d)",
+      "company": "Zeal Network",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-381512",
+      "source": "arbeitnow",
+      "date": "2026-12-05",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3f685720",
+      "title": "Quality Assurance Engineer (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/quality-assurance-engineer-all-genders-munich-bavaria-210785",
+      "source": "arbeitnow",
       "date": "2026-12-05",
       "salary": "",
       "type": "",
       "tags": [
-        "content-reviewer",
-        "search-quality-evaluator",
-        "quality-tester",
-        "content-evaluator"
+        "quality control"
       ],
       "miss_count": 0
     },
     {
-      "id": "440ed22a",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "id": "7431faef",
+      "title": "HR AI and Automation Lead (All Genders)",
+      "company": "Skdse",
+      "location": "Berlin",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-166335",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/hr-ai-and-automation-lead-all-genders-berlin-436357",
       "source": "arbeitnow",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "salary": "",
-      "type": "Mid, fulltime permanent",
+      "type": "",
       "tags": [
-        "quality"
+        "human resources"
       ],
       "miss_count": 0
     },
     {
-      "id": "49ba17ab",
-      "title": "Business Automation & AI Manager (all genders)",
-      "company": "Foodji GmbH",
-      "location": "München, Bayern, Deutschland",
+      "id": "51a397ad",
+      "title": "Director Spectrum Value Stream (m/f/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-225371",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/director-spectrum-value-stream-parsdorf-bavaria-127892",
       "source": "arbeitnow",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "salary": "",
-      "type": "Experienced, fulltime permanent",
+      "type": "",
       "tags": [
-        "strategy & innovation"
+        "production",
+        "operations & quality"
       ],
       "miss_count": 0
     },
     {
-      "id": "f5323ec5",
-      "title": "RAMS-Manager (m/w/d)",
+      "id": "5f90fac6",
+      "title": "Servicetechniker Elektrotechnik (m/w/d) in Aachen",
       "company": "MY Humancapital GmbH",
-      "location": "Bonn",
+      "location": "Aachen",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-172876",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-in-aachen-371754",
       "source": "arbeitnow",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "1d895f62",
-      "title": "Lead AI Engineer - Agents & Automation",
-      "company": "Horizontradingsolutions",
-      "location": "Paris, Paris",
+      "id": "99c64439",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/lead-ai-engineer-agents-automation-paris-paris-115590",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-103924",
       "source": "arbeitnow",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "salary": "",
-      "type": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "03202684",
-      "title": "Growth & Marketing Revenue Operations Manager — AI & Automation",
-      "company": "Horizontradingsolutions",
-      "location": "Paris, Paris",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/horizontradingsolutions/growth-marketing-revenue-operations-manager-ai-automation-paris-paris-447074",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5e2039a9",
-      "title": "Responsable Laboratoire qualité F/H/X",
-      "company": "SYMRISE",
-      "location": "Berric",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/symrise/responsable-controle-qualite-berric-76329",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "Cdi - contrat à durée indéterminée, manager / superviseur",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e8cb9190",
-      "title": "Senior Test Automation Engineer - Playwright",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-automation-engineer-playwright-zurich-441999",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "Befristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6e0ef06e",
-      "title": "Pega Tester - Dutch",
-      "company": "ubique systems",
-      "location": "Zoeterwoude",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/ubique-systems/pega-tester-dutch-zoeterwoude-15397",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "Payroll employment (payrolling), professional / experienced",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "586ccab8",
-      "title": "QA Engineer",
-      "company": "nice",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/nice/qa-engineer-77273",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "vm - fmc"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "08fccfd8",
-      "title": "Quality Platform Lead",
-      "company": "Vio",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
-      "source": "arbeitnow",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "engineering & technology"
+        "automation engineering"
       ],
       "miss_count": 0
     },
@@ -281,55 +192,6 @@
         "",
         ""
       ],
-      "miss_count": 0
-    },
-    {
-      "id": "34a9ff77",
-      "title": "Data selection and quality evaluation for biological foundation models",
-      "company": "Inceptive",
-      "location": "Berlin, Germany or Palo Alto, CA or Zurich",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.ch/jobs/companies/inceptive/data-selection-and-quality-evaluation-for-biological-foundation-models-berlin-germany-or-palo-alto-ca-or-zurich-206461",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e9132f89",
-      "title": "Global GxP QMS – Training Management",
-      "company": "gloor&lang AG",
-      "location": "Basel",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/global-gxp-qms-training-management-basel-168560",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
-      "salary": "",
-      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "fff24b89",
-      "title": "Qualitätsinspektor (Quality Assurance Inspector) - Luft- und Raumfahrt",
-      "company": "OnTarget Communications",
-      "location": "Basel, Basel-Stadt, Switzerland",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/qualitatsinspektor-quality-assurance-inspector-luft-und-raumfahrt-basel-455518",
-      "source": "arbeitnow",
-      "date": "2026-12-03",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [],
       "miss_count": 0
     },
     {
