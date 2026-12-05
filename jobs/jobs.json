@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T15:09:47.292030+00:00",
+  "updated_at": "2026-12-05T23:47:58.712080+00:00",
   "total": 73,
   "jobs": [
     {
@@ -72,36 +72,36 @@
       "miss_count": 0
     },
     {
-      "id": "5f90fac6",
-      "title": "Servicetechniker Elektrotechnik (m/w/d) in Aachen",
-      "company": "MY Humancapital GmbH",
-      "location": "Aachen",
+      "id": "6d8f2b22",
+      "title": "Senior Cloud & Automation Engineer (AWS/Azure)",
+      "company": "Firmus",
+      "location": "Sydney, Australia",
       "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-in-aachen-371754",
+      "country": "AU",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-cloud-automation-engineer-aws-azure-sydney-australia-444543",
       "source": "arbeitnow",
       "date": "2026-12-05",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "",
       "tags": [
-        "quality management"
+        "cyber security & corporate it"
       ],
       "miss_count": 0
     },
     {
-      "id": "99c64439",
-      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Munich",
+      "id": "6e3172d6",
+      "title": "Automation Engineer",
+      "company": "Schubergphilis",
+      "location": "Schiphol-Rijk",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-103924",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/automation-engineer-schiphol-rijk-90397",
       "source": "arbeitnow",
       "date": "2026-12-05",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "",
       "tags": [
-        "automation engineering"
+        "technology"
       ],
       "miss_count": 0
     },
