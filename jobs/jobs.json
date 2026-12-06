@@ -1,7 +1,75 @@
 {
-  "updated_at": "2026-12-06T05:40:29.567484+00:00",
-  "total": 69,
+  "updated_at": "2026-12-06T15:11:00.395768+00:00",
+  "total": 73,
   "jobs": [
+    {
+      "id": "e0d90650",
+      "title": "AI Automation Specialist - Marketing & Web (all genders)",
+      "company": "Gotphoto",
+      "location": "Berlin, Hybrid",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/gotphoto/ai-automation-specialist-marketing-web-all-genders-berlin-229804",
+      "source": "arbeitnow",
+      "date": "2026-12-06",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1ae637cc",
+      "title": "E-Commerce Developer – AI & Automation",
+      "company": "Kijimea",
+      "location": "Gräfelfing/Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/e-commerce-developer-ai-automation-grafelfing-496128",
+      "source": "arbeitnow",
+      "date": "2026-12-06",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "e-commerce"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "54d18f81",
+      "title": "Unsolicited Application: Working Student - Flight Testing (m/f/d)",
+      "company": "TYTAN Technologies GmbH",
+      "location": "Munich, Bayern, Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/unsolicited-application-working-student-flight-testing-munich-74846",
+      "source": "arbeitnow",
+      "date": "2026-12-06",
+      "salary": "",
+      "type": "Student college, parttime fixed term",
+      "tags": [
+        "others"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "92823f1d",
+      "title": "Quality Engineer",
+      "company": "Isembard",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/quality-engineer-london-18350",
+      "source": "arbeitnow",
+      "date": "2026-12-06",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "bd28b490",
       "title": "OT Applications Engineer",
@@ -20,23 +88,23 @@
       "miss_count": 0
     },
     {
-      "id": "2a4c14c9",
-      "title": "Caption Review Specialist - Fully Remote | Upto $30/hr",
-      "company": "Mercor",
+      "id": "86797aec",
+      "title": "E2E Tester",
+      "company": "WIRE IT",
       "location": "Albania",
       "remote": true,
       "country": "WW",
-      "url": "https://himalayas.app/companies/mercor/jobs/caption-review-specialist-fully-remote-upto-30-hr-1283219916?utm_source=api",
+      "url": "https://himalayas.app/companies/wire-it/jobs/e2e-tester?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-06",
       "salary": "",
       "type": "",
       "tags": [
-        "caption-reviewing-and-editing",
-        "ai-content-moderation",
-        "quality-assurance",
-        "data-annotation",
-        "content-review"
+        "end-to-end-testing-engineer",
+        "qa-engineer",
+        "software-test-engineer",
+        "network-test-engineer",
+        "telecommunications-test-engineer"
       ],
       "miss_count": 0
     },
@@ -54,6 +122,23 @@
       "type": "",
       "tags": [
         "technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ab155e77",
+      "title": "Freelance Writer",
+      "company": "IAPWE",
+      "location": "Worldwide",
+      "remote": true,
+      "country": "WW",
+      "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+      "source": "remotive",
+      "date": "2026-12-04",
+      "salary": "$50-$75 /hour",
+      "type": "freelance",
+      "tags": [
+        "rest"
       ],
       "miss_count": 0
     },
@@ -1823,24 +1908,6 @@
         "ticketing",
         "microsoft 365",
         "it systems"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ede930d1",
-      "title": "US Remote Patient Care Advocate (Customer Service)",
-      "company": "VXI Global Solutions",
-      "location": "USA",
-      "remote": true,
-      "country": "US",
-      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-      "source": "remotive",
-      "date": "2026-11-06",
-      "salary": "$25k - $35k",
-      "type": "full_time",
-      "tags": [
-        "healthcare",
-        "insurance"
       ],
       "miss_count": 0
     },
