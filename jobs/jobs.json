@@ -1,90 +1,42 @@
 {
-  "updated_at": "2026-12-05T23:47:58.712080+00:00",
-  "total": 73,
+  "updated_at": "2026-12-06T05:40:29.567484+00:00",
+  "total": 69,
   "jobs": [
     {
-      "id": "1ce5a31b",
-      "title": "Senior Quality Assurance Engineer (f/m/d)",
-      "company": "Zeal Network",
-      "location": "Hamburg",
+      "id": "bd28b490",
+      "title": "OT Applications Engineer",
+      "company": "FlexBase Service AG",
+      "location": "Laufenburg",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/zeal-network/senior-quality-assurance-engineer-hamburg-381512",
+      "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/ot-applications-engineer-laufenburg-138343",
       "source": "arbeitnow",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "salary": "",
-      "type": "Full Time",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "technology"
+        "automation engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "3f685720",
-      "title": "Quality Assurance Engineer (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
-      "remote": false,
+      "id": "2a4c14c9",
+      "title": "Caption Review Specialist - Fully Remote | Upto $30/hr",
+      "company": "Mercor",
+      "location": "Albania",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/quality-assurance-engineer-all-genders-munich-bavaria-210785",
-      "source": "arbeitnow",
-      "date": "2026-12-05",
+      "url": "https://himalayas.app/companies/mercor/jobs/caption-review-specialist-fully-remote-upto-30-hr-1283219916?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-06",
       "salary": "",
       "type": "",
       "tags": [
-        "quality control"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7431faef",
-      "title": "HR AI and Automation Lead (All Genders)",
-      "company": "Skdse",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/hr-ai-and-automation-lead-all-genders-berlin-436357",
-      "source": "arbeitnow",
-      "date": "2026-12-05",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "human resources"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "51a397ad",
-      "title": "Director Spectrum Value Stream (m/f/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/director-spectrum-value-stream-parsdorf-bavaria-127892",
-      "source": "arbeitnow",
-      "date": "2026-12-05",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "production",
-        "operations & quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6d8f2b22",
-      "title": "Senior Cloud & Automation Engineer (AWS/Azure)",
-      "company": "Firmus",
-      "location": "Sydney, Australia",
-      "remote": false,
-      "country": "AU",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/firmus/senior-cloud-automation-engineer-aws-azure-sydney-australia-444543",
-      "source": "arbeitnow",
-      "date": "2026-12-05",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "cyber security & corporate it"
+        "caption-reviewing-and-editing",
+        "ai-content-moderation",
+        "quality-assurance",
+        "data-annotation",
+        "content-review"
       ],
       "miss_count": 0
     },
@@ -1905,38 +1857,6 @@
       "salary": "USD 130300–140036",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d59ac08e",
-      "title": "QA Engineer (Mobile, Manual)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1367256-mobile-manual-qa-engineer",
-      "source": "hirify",
-      "date": "2026-11-05",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
