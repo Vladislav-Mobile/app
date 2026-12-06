@@ -1,72 +1,38 @@
 {
-  "updated_at": "2026-12-06T15:11:00.395768+00:00",
-  "total": 73,
+  "updated_at": "2026-12-06T23:52:52.498636+00:00",
+  "total": 72,
   "jobs": [
     {
-      "id": "e0d90650",
-      "title": "AI Automation Specialist - Marketing & Web (all genders)",
-      "company": "Gotphoto",
-      "location": "Berlin, Hybrid",
-      "remote": false,
+      "id": "f22b5dd3",
+      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
+      "company": "Constructor",
+      "location": "Remote",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/gotphoto/ai-automation-specialist-marketing-web-all-genders-berlin-229804",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
       "source": "arbeitnow",
       "date": "2026-12-06",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "marketing"
+        "engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "1ae637cc",
-      "title": "E-Commerce Developer – AI & Automation",
-      "company": "Kijimea",
-      "location": "Gräfelfing/Munich",
+      "id": "1552eb5b",
+      "title": "Finance Data Annotation Quality Analyst",
+      "company": "Mistral.ai",
+      "location": "Paris",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/e-commerce-developer-ai-automation-grafelfing-496128",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/finance-data-annotation-quality-analyst-paris-252861",
       "source": "arbeitnow",
       "date": "2026-12-06",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "e-commerce"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "54d18f81",
-      "title": "Unsolicited Application: Working Student - Flight Testing (m/f/d)",
-      "company": "TYTAN Technologies GmbH",
-      "location": "Munich, Bayern, Germany",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/tytan-technologies-gmbh/unsolicited-application-working-student-flight-testing-munich-74846",
-      "source": "arbeitnow",
-      "date": "2026-12-06",
-      "salary": "",
-      "type": "Student college, parttime fixed term",
-      "tags": [
-        "others"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "92823f1d",
-      "title": "Quality Engineer",
-      "company": "Isembard",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/quality-engineer-london-18350",
-      "source": "arbeitnow",
-      "date": "2026-12-06",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
+        "science"
       ],
       "miss_count": 0
     },
@@ -88,23 +54,40 @@
       "miss_count": 0
     },
     {
-      "id": "86797aec",
-      "title": "E2E Tester",
-      "company": "WIRE IT",
+      "id": "ad25c32a",
+      "title": "Consumer Planning Specialist - Fully Remote | Upto $120/hr",
+      "company": "Mercor",
       "location": "Albania",
       "remote": true,
       "country": "WW",
-      "url": "https://himalayas.app/companies/wire-it/jobs/e2e-tester?utm_source=api",
+      "url": "https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-fully-remote-upto-120-hr?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-06",
       "salary": "",
       "type": "",
       "tags": [
-        "end-to-end-testing-engineer",
-        "qa-engineer",
-        "software-test-engineer",
-        "network-test-engineer",
-        "telecommunications-test-engineer"
+        "consumer-planning-specialist",
+        "finance-evaluator",
+        "ai-output-evaluator",
+        "qa-specialist",
+        "assessment-and-evaluation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3d86faac",
+      "title": "QA Lead, AI Quality Engineering",
+      "company": "Urrly",
+      "location": "US Only",
+      "remote": true,
+      "country": "WW",
+      "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+      "source": "remoteok",
+      "date": "2026-12-05",
+      "salary": "",
+      "type": "full-time",
+      "tags": [
+        "devops"
       ],
       "miss_count": 0
     },
