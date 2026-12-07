@@ -1,7 +1,58 @@
 {
-  "updated_at": "2026-12-06T23:52:52.498636+00:00",
+  "updated_at": "2026-12-07T06:01:21.070494+00:00",
   "total": 72,
   "jobs": [
+    {
+      "id": "533b2722",
+      "title": "Applied AI Intern – Go-to-Market (all genders)",
+      "company": "Revel8",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+      "source": "arbeitnow",
+      "date": "2026-12-07",
+      "salary": "",
+      "type": "Entry, Intern, Full time",
+      "tags": [
+        "applied ai",
+        "internship",
+        "go-to-market",
+        "gtm",
+        "automation",
+        "claude code",
+        "hubspot",
+        "munich",
+        "cybersecurity"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2d147b92",
+      "title": "Mobile QA Engineer (React Native)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1556410-mobile-qa-engineer-react-native",
+      "source": "hirify",
+      "date": "2026-12-07",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
     {
       "id": "f22b5dd3",
       "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
@@ -50,27 +101,6 @@
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ad25c32a",
-      "title": "Consumer Planning Specialist - Fully Remote | Upto $120/hr",
-      "company": "Mercor",
-      "location": "Albania",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/mercor/jobs/consumer-planning-specialist-fully-remote-upto-120-hr?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-06",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "consumer-planning-specialist",
-        "finance-evaluator",
-        "ai-output-evaluator",
-        "qa-specialist",
-        "assessment-and-evaluation"
       ],
       "miss_count": 0
     },
@@ -1891,32 +1921,6 @@
         "ticketing",
         "microsoft 365",
         "it systems"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6a61a7fd",
-      "title": "Lead Mobile QA Automation Engineer (React Native)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1372694-lead-mobile-qa-automation",
-      "source": "hirify",
-      "date": "2026-11-06",
-      "salary": "USD 130300–140036",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
       ],
       "miss_count": 0
     }
