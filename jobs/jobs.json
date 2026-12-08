@@ -1,29 +1,130 @@
 {
-  "updated_at": "2026-12-07T06:01:21.070494+00:00",
-  "total": 72,
+  "updated_at": "2026-12-08T01:11:57.640537+00:00",
+  "total": 79,
   "jobs": [
     {
-      "id": "533b2722",
-      "title": "Applied AI Intern – Go-to-Market (all genders)",
-      "company": "Revel8",
-      "location": "Munich",
+      "id": "d1b06d8b",
+      "title": "Marketing Automation Engineer",
+      "company": "Unitedmedia",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/revel8/applied-ai-intern-go-to-market-all-genders-munich-412612",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-75695",
+      "source": "arbeitnow",
+      "date": "2026-12-08",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e91c29f2",
+      "title": "AI Automation Engineer",
+      "company": "Unitedmedia",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/ai-automation-engineer-london-234030",
+      "source": "arbeitnow",
+      "date": "2026-12-08",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e66dc3ba",
+      "title": "QA Tester: Test Real Apps, Flexible Hours",
+      "company": "Global App Testing",
+      "location": "Czechia",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-321790272?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-08",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "qa-tester",
+        "software-tester",
+        "mobile-app-tester"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "b23ca782",
+      "title": "Growth Engineer – Outbound & Data Automation (m/w/d)",
+      "company": "eFLY Marketplace Services GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-205420",
       "source": "arbeitnow",
       "date": "2026-12-07",
       "salary": "",
-      "type": "Entry, Intern, Full time",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "applied ai",
-        "internship",
-        "go-to-market",
-        "gtm",
-        "automation",
-        "claude code",
-        "hubspot",
-        "munich",
-        "cybersecurity"
+        "online marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "58fd6e54",
+      "title": "AI Automation Engineer",
+      "company": "United Media",
+      "location": "London, England, United Kingdom",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/ai-automation-engineer-london-207336",
+      "source": "arbeitnow",
+      "date": "2026-12-07",
+      "salary": "",
+      "type": "",
+      "tags": [],
+      "miss_count": 0
+    },
+    {
+      "id": "0bbd0208",
+      "title": "Marketing Automation Engineer",
+      "company": "United Media",
+      "location": "London, England, United Kingdom",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/united-media/marketing-automation-engineer-london-266800",
+      "source": "arbeitnow",
+      "date": "2026-12-07",
+      "salary": "",
+      "type": "",
+      "tags": [],
+      "miss_count": 0
+    },
+    {
+      "id": "39c6cf33",
+      "title": "Senior Live-Ops QA Tester (Mobile Games)",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1562511-senior-live-ops-qa-tester",
+      "source": "hirify",
+      "date": "2026-12-07",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -54,53 +155,37 @@
       "miss_count": 0
     },
     {
-      "id": "f22b5dd3",
-      "title": "Senior Machine Learning Engineer: ML Recall / Search Quality",
-      "company": "Constructor",
-      "location": "Remote",
+      "id": "6fd66d93",
+      "title": "Quality Assurance Engineer (Enterprise Solutions)",
+      "company": "CFRA Research",
+      "location": "Asia",
       "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/constructor/remote-senior-machine-learning-engineer-ml-recall-search-quality-66319",
-      "source": "arbeitnow",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-assurance-engineer-enterprise-solutions-cfra-research-1138679",
+      "source": "remoteok",
       "date": "2026-12-06",
       "salary": "",
-      "type": "Full Time",
+      "type": "full-time",
       "tags": [
-        "engineering"
+        "devops"
       ],
       "miss_count": 0
     },
     {
-      "id": "1552eb5b",
-      "title": "Finance Data Annotation Quality Analyst",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/finance-data-annotation-quality-analyst-paris-252861",
-      "source": "arbeitnow",
-      "date": "2026-12-06",
-      "salary": "",
-      "type": "Full Time",
+      "id": "ede930d1",
+      "title": "US Remote Patient Care Advocate (Customer Service)",
+      "company": "VXI Global Solutions",
+      "location": "USA",
+      "remote": true,
+      "country": "US",
+      "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
+      "source": "remotive",
+      "date": "2026-12-05",
+      "salary": "$25k - $35k",
+      "type": "full_time",
       "tags": [
-        "science"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "bd28b490",
-      "title": "OT Applications Engineer",
-      "company": "FlexBase Service AG",
-      "location": "Laufenburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/flexbase-service-ag/ot-applications-engineer-laufenburg-138343",
-      "source": "arbeitnow",
-      "date": "2026-12-06",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "automation engineering"
+        "healthcare",
+        "insurance"
       ],
       "miss_count": 0
     },
@@ -118,23 +203,6 @@
       "type": "full-time",
       "tags": [
         "devops"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6e3172d6",
-      "title": "Automation Engineer",
-      "company": "Schubergphilis",
-      "location": "Schiphol-Rijk",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/automation-engineer-schiphol-rijk-90397",
-      "source": "arbeitnow",
-      "date": "2026-12-05",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "technology"
       ],
       "miss_count": 0
     },
@@ -270,20 +338,18 @@
       "miss_count": 0
     },
     {
-      "id": "ecabe487",
-      "title": "Senior Mobile QA Engineer",
+      "id": "5427cc66",
+      "title": "Senior Quality Assurance Manager - Discovery & Consideration (all genders) (Mobile App)",
       "company": "%hirify_global%",
       "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://hirify.me/vacancies/1536015-senior-mobile-qa-engineer",
+      "url": "https://hirify.me/vacancies/1536740-senior-qa-manager-mobile-app",
       "source": "hirify",
       "date": "2026-12-03",
-      "salary": "",
-      "type": "project",
+      "salary": "EUR 65000–75000 (~$6328)",
+      "type": "fulltime",
       "tags": [
-        "",
-        "",
         "",
         "",
         "",
@@ -375,6 +441,33 @@
         "data entry",
         "insurance",
         "g suite"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8d5152d4",
+      "title": "Senior Quality Analyst (Mobile Learning Apps)",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1531123-senior-quality-analyst-mobile-apps",
+      "source": "hirify",
+      "date": "2026-12-02",
+      "salary": "USD 55–55",
+      "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -668,6 +761,38 @@
       "miss_count": 0
     },
     {
+      "id": "3ac0ca85",
+      "title": "Mobile Testing (Mobile Application Testing)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1506555-mobile-testing-appium-selenium",
+      "source": "hirify",
+      "date": "2026-11-29",
+      "salary": "USD 78–78",
+      "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
       "id": "da69c3f8",
       "title": "Senior Software Engineer, Mobile QA (Swift/Kotlin)",
       "company": "Coinbase",
@@ -889,31 +1014,6 @@
       "miss_count": 0
     },
     {
-      "id": "b0947afd",
-      "title": "QA Engineer (Mobile Games)",
-      "company": "Plummy Games",
-      "location": ", ",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1483354-qa-engineer-mobile-games",
-      "source": "hirify",
-      "date": "2026-11-25",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "56e43ec7",
       "title": "WordPress Theme & Plugin Developer",
       "company": "Steward Web Development",
@@ -930,6 +1030,34 @@
         "wordpress",
         "oop",
         "themes"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "353407e0",
+      "title": "QA-инженер (Mobile Testing)",
+      "company": "Зонтик",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1475387-qa-engineer-mobile-testing",
+      "source": "hirify",
+      "date": "2026-11-24",
+      "salary": "RUB 200000–200000 (~$2441)",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -1356,6 +1484,32 @@
       "miss_count": 0
     },
     {
+      "id": "f6a088fa",
+      "title": "QC Tester (Mobile Gaming)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1436808-qc-tester-mobile-gaming",
+      "source": "hirify",
+      "date": "2026-11-18",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
       "id": "68480910",
       "title": "Mobile QA Automation Engineer",
       "company": "Beeline Kazakhstan",
@@ -1511,6 +1665,32 @@
       "date": "2026-11-13",
       "salary": "",
       "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8b5d952e",
+      "title": "Manager, Quality Assurance (Mobile Games)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1408459-quality-assurance-manager-gaming",
+      "source": "hirify",
+      "date": "2026-11-12",
+      "salary": "CAD 110000–125000 (~$6876)",
+      "type": "fulltime",
       "tags": [
         "",
         "",
@@ -1893,34 +2073,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "17f629b4",
-      "title": "Tier III Service Desk Engineer",
-      "company": "Unio Digital",
-      "location": "Worldwide",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
-      "source": "remotive",
-      "date": "2026-11-07",
-      "salary": "",
-      "type": "full_time",
-      "tags": [
-        "azure",
-        "cisco",
-        "security",
-        "video",
-        "documentation",
-        "hardware",
-        "helpdesk",
-        "onboarding",
-        "msp",
-        "ticketing",
-        "microsoft 365",
-        "it systems"
       ],
       "miss_count": 0
     }
