@@ -1,7 +1,126 @@
 {
-  "updated_at": "2026-12-09T03:10:31.535452+00:00",
-  "total": 76,
+  "updated_at": "2026-12-09T19:55:01.327647+00:00",
+  "total": 86,
   "jobs": [
+    {
+      "id": "f7638242",
+      "title": "Senior Penetration Tester (m/w/d) in der IT-Beratung",
+      "company": "carmasec GmbH & Co. KG",
+      "location": "Cologne",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/carmasec-gmbh-co-kg/senior-penetration-tester-in-der-it-beratung-cologne-189264",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag",
+      "tags": [
+        "it security"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "c7046662",
+      "title": "Senior Penetration Tester (m/w/d) in der IT-Beratung",
+      "company": "carmasec GmbH & Co. KG",
+      "location": "Essen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/carmasec-gmbh-co-kg/senior-penetration-tester-in-der-it-beratung-essen-205364",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag",
+      "tags": [
+        "it security"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5fbdb14f",
+      "title": "Marketing Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-404241",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "809d6c46",
+      "title": "AI Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-339562",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "66b9e32a",
+      "title": "QA Operations Manager Pharma",
+      "company": "gloor&lang AG",
+      "location": "Bern",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/gloorlang-ag/qa-operations-manager-pharma-bern-391817",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "53968a6f",
+      "title": "Leiter Qualitätssicherung – Präzisionsmechanik (m/w) 100%",
+      "company": "Winteler Consulting GmbH",
+      "location": "Sissach",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/winteler-consulting-gmbh/leiter-qualitatssicherung-prazisionsmechanik-m-w-100-sissach-5411",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ff04e21d",
+      "title": "Internship: Lab automation for test and measurement",
+      "company": "Swiss Photonic Integration Center (Swiss PIC)",
+      "location": "Villigen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/swiss-photonic-integration-center-swiss-pic/internship-lab-automation-for-test-and-measurement-villigen-465626",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Internship (praktikumsvertrag), internship, no experience required / student",
+      "tags": [
+        "development"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "b194037e",
       "title": "AI Agent Tester",
@@ -16,6 +135,74 @@
       "type": "Contract",
       "tags": [
         "it"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ee3dc581",
+      "title": "Ecommerce Automation Engineer",
+      "company": "Suitsupply",
+      "location": "Amsterdam",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/suitsupply/ecommerce-automation-engineer-amsterdam-382395",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "e-commerce"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6aed33df",
+      "title": "Network Automation Engineer",
+      "company": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/network-automation-engineer-schiphol-rijk-65792",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "19cc096f",
+      "title": "Freelance Network Automation Engineer",
+      "company": "Schubergphilis",
+      "location": "Schiphol-Rijk",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/schubergphilis/freelance-network-automation-engineer-schiphol-rijk-71279",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "de5648f5",
+      "title": "Finance AI & Automation Analyst",
+      "company": "bunq",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bunq/finance-ai-automation-analyst-amsterdam-389536",
+      "source": "arbeitnow",
+      "date": "2026-12-09",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "finance & treasury"
       ],
       "miss_count": 0
     },
@@ -37,35 +224,42 @@
       "miss_count": 0
     },
     {
-      "id": "be9cb55b",
-      "title": "Product Manager (m/f/d) Mobile Humanoid, Humanoid Robot & Physical AI",
-      "company": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "id": "e60a6407",
+      "title": "Senior Mobile QA Engineer (Appium/Java)",
+      "company": "%hirify_global%",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-manager-mobile-humanoid-humanoid-robot-physical-ai-munich-bavaria-497189",
-      "source": "arbeitnow",
-      "date": "2026-12-08",
-      "salary": "",
-      "type": "",
+      "url": "https://hirify.me/vacancies/1582031-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-09",
+      "salary": "EUR 3650–4650 (~$4507)",
+      "type": "fulltime",
       "tags": [
-        "industrial automation & robotic applications"
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
     {
-      "id": "c085caf9",
-      "title": "Quality Assurance Inspector (Français/Deutsche)",
-      "company": "OnTarget Communications",
-      "location": "Basel, Basel-Stadt, Switzerland",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/ontarget-communications/quality-assurance-inspector-francais-deutsche-basel-348023",
-      "source": "arbeitnow",
+      "id": "b8a5345f",
+      "title": "Senior Project Manager, Automation & AI Transformation",
+      "company": "Ensono",
+      "location": "Europe",
+      "remote": true,
+      "country": "EU",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
+      "source": "remoteok",
       "date": "2026-12-08",
       "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [],
+      "type": "full-time",
+      "tags": [
+        "programming"
+      ],
       "miss_count": 0
     },
     {
@@ -472,6 +666,50 @@
       "miss_count": 0
     },
     {
+      "id": "e1c6d4c3",
+      "title": "Quality Assurance Engineer (Web and Mobile Testing)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1536680-quality-assurance-engineer",
+      "source": "hirify",
+      "date": "2026-12-03",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
       "id": "76bf9515",
       "title": "Middle Mobile QA Engineer (FinTech)",
       "company": "%hirify_global%",
@@ -674,7 +912,7 @@
       "id": "8422998a",
       "title": "QA Automation Engineer (Mobile & Web)",
       "company": "Xmethod",
-      "location": "",
+      "location": "Remote",
       "remote": true,
       "country": "WW",
       "url": "https://hirify.me/vacancies/1516807-qa-automation-engineer-mobile-web",
@@ -912,36 +1150,6 @@
       "salary": "USD 186065–218900",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d72f6df1",
-      "title": "Staff Engineer (Mobile QA Automation - Appium)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1501317-mobile-qa-automation-appium",
-      "source": "hirify",
-      "date": "2026-11-28",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
@@ -1706,31 +1914,6 @@
         "micro services",
         "github",
         "system architecture"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0e8ff872",
-      "title": "Content Creator - YouTube",
-      "company": "Metics Media",
-      "location": "USA, Canada",
-      "remote": true,
-      "country": "US",
-      "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-      "source": "remotive",
-      "date": "2026-11-13",
-      "salary": "$85k - $155k",
-      "type": "full_time",
-      "tags": [
-        "ecommerce",
-        "shopify",
-        "video",
-        "ai/ml",
-        "research",
-        "digital marketing",
-        "youtube",
-        "editing",
-        "video editing"
       ],
       "miss_count": 0
     },
