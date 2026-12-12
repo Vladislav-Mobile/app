@@ -1,55 +1,170 @@
 {
-  "updated_at": "2026-12-12T05:01:37.712642+00:00",
+  "updated_at": "2026-12-12T21:30:09.984909+00:00",
   "total": 69,
   "jobs": [
     {
-      "id": "4f2ac67c",
-      "title": "Security & Quality Assurance Engineer",
-      "company": "Terraquantum",
+      "id": "d62974a4",
+      "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
+      "company": "Munich Electrification",
       "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/terraquantum/security-quality-assurance-engineer-munich-463854",
+      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/hr-generalist-people-ops-automation-specialist-munich-216901",
       "source": "arbeitnow",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "salary": "",
-      "type": "",
+      "type": "Full Time",
       "tags": [
-        "product"
+        "munich electrification"
       ],
       "miss_count": 0
     },
     {
-      "id": "48581a9a",
-      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
-      "company": "MY Humancapital GmbH",
-      "location": "Aachen",
+      "id": "3694ad51",
+      "title": "Leiter Homologation und Typgenehmigung (m/w/d)",
+      "company": "HOF Automotive GmbH",
+      "location": "Sindelfingen",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-246434",
+      "url": "https://www.arbeitnow.com/jobs/companies/hof-automotive-gmbh/leiter-homologation-und-typgenehmigung-sindelfingen-298319",
       "source": "arbeitnow",
-      "date": "2026-12-11",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "be00d5ea",
-      "title": "RAMS-Manager (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Bonn",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-255921",
-      "source": "arbeitnow",
-      "date": "2026-12-11",
+      "date": "2026-12-12",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, teamleitung",
       "tags": [
         "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "61d6958d",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "web app development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8a8d0bdf",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "web app development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "464ddba0",
+      "title": "QA Automation Engineer - BeReal",
+      "company": "BeReal",
+      "location": "Paris",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "bereal"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "0636566b",
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "company": "Exotec",
+      "location": "Lille, France",
+      "remote": false,
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-187692",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "Full time, director",
+      "tags": [
+        "supply chain",
+        "industrial automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e8a868fe",
+      "title": "Compleat Business/Quality Analyst - Remote, US",
+      "company": "Flight Centre Travel Group",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/fctgcareers/jobs/compleat-business-quality-analyst-remote-us?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "business-analyst",
+        "qa-analyst",
+        "technical-support-specialist",
+        "travel-technology-specialist",
+        "support-analyst"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "02142868",
+      "title": "Programador/a OpenText Exstream / StreamServe – 100% Remoto",
+      "company": "TECDATA ENGINEERING",
+      "location": "Spain",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/tecdata-engineering/jobs/programador-a-opentext-exstream-streamserve-100-remoto?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "software-developer",
+        "document-automation-engineer",
+        "opentext-exstream-developer",
+        "template-developer"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "bc7364a5",
+      "title": "Customer Service Representative",
+      "company": "ShyftOff",
+      "location": "USA",
+      "remote": true,
+      "country": "US",
+      "url": "https://remotive.com/remote-jobs/customer-service/customer-service-representative-2091171",
+      "source": "remotive",
+      "date": "2026-12-11",
+      "salary": "$14 - $20/hour",
+      "type": "contract",
+      "tags": [
+        "video",
+        "healthcare",
+        "retail",
+        "onboarding",
+        "financial services",
+        "insurance"
       ],
       "miss_count": 0
     },
@@ -67,57 +182,6 @@
       "type": "Unbefristeter arbeitsvertrag, teamleitung",
       "tags": [
         "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5b8886ee",
-      "title": "Fachspezialist Qualitätssicherung 60 - 80% (m/w/d)",
-      "company": "NYDEGGER Personal/Engineering AG",
-      "location": "Zufikon",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/nydegger-personalengineering-ag/fachspezialist-qualitatssicherung-60-80-zufikon-202744",
-      "source": "arbeitnow",
-      "date": "2026-12-11",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1f5e2997",
-      "title": "Staff Software Engineer - Agentic Systems & Static Analysis",
-      "company": "Sonarsource",
-      "location": "Geneva",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/staff-software-engineer-agentic-systems-static-analysis-geneva-138616",
-      "source": "arbeitnow",
-      "date": "2026-12-11",
-      "salary": "",
-      "type": "Employee / Full-Time",
-      "tags": [
-        "code quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0fecfe4e",
-      "title": "Automation Engineer",
-      "company": "GradeMatch",
-      "location": "Weert, Limburg, Nederland",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/gradematch/automation-engineer-weert-319611",
-      "source": "arbeitnow",
-      "date": "2026-12-11",
-      "salary": "",
-      "type": "Mid, fulltime fixed term",
-      "tags": [
-        "industrial engineering"
       ],
       "miss_count": 0
     },
@@ -192,40 +256,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4726cc02",
-      "title": "Software Engineer, Lab Automation",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": false,
-      "country": "US",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/software-engineer-lab-automation-lausanne-287284",
-      "source": "arbeitnow",
-      "date": "2026-12-10",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "automation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "753e60ea",
-      "title": "Lab Automation Internship",
-      "company": "Adaptyv",
-      "location": "Lausanne",
-      "remote": false,
-      "country": "US",
-      "url": "https://www.arbeitnow.ch/jobs/companies/adaptyv/lab-automation-internship-lausanne-228009",
-      "source": "arbeitnow",
-      "date": "2026-12-10",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "automation"
       ],
       "miss_count": 0
     },
@@ -1608,31 +1638,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "71abba95",
-      "title": "Quality Assurance Engineer, Mobile (iOS/Android)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1424012-mobile-qa-engineer-ios-android",
-      "source": "hirify",
-      "date": "2026-11-17",
-      "salary": "USD 92000–110000",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
