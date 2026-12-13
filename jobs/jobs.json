@@ -1,7 +1,93 @@
 {
-  "updated_at": "2026-12-12T21:30:09.984909+00:00",
-  "total": 69,
+  "updated_at": "2026-12-13T11:31:32.981157+00:00",
+  "total": 68,
   "jobs": [
+    {
+      "id": "92d90a4c",
+      "title": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-crm-hubspot-marketing-automation-expert-gilching-104707",
+      "source": "arbeitnow",
+      "date": "2026-12-13",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "marketing & communication"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "dd3c2ef5",
+      "title": "Senior Lead QA Engineer",
+      "company": "Lovehoney Group",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-lead-qa-engineer-berlin-189033",
+      "source": "arbeitnow",
+      "date": "2026-12-13",
+      "salary": "",
+      "type": "Full time",
+      "tags": [
+        "70.7. tech - architecture"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "31194df3",
+      "title": "Senior Lead QA Engineer",
+      "company": "Lovehoney Group",
+      "location": "Bath",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovehoney-group/senior-lead-qa-engineer-bath-265589",
+      "source": "arbeitnow",
+      "date": "2026-12-13",
+      "salary": "",
+      "type": "Full time",
+      "tags": [
+        "70.7. tech - architecture"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ab1452e3",
+      "title": "Quality Assurance Inspector (All Genders)",
+      "company": "Skdse",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/skdse/quality-assurance-inspector-all-genders-munich-bavaria-78912",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6ccdda2f",
+      "title": "Detection & Security Automation Engineer (m/w/d)",
+      "company": "virtual7 GmbH",
+      "location": "Homeoffice",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
+      "source": "arbeitnow",
+      "date": "2026-12-12",
+      "salary": "",
+      "type": "Experienced, freelance",
+      "tags": [
+        "customer cluster defense & public security",
+        "remote"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "d62974a4",
       "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
@@ -54,23 +140,6 @@
       "miss_count": 0
     },
     {
-      "id": "8a8d0bdf",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-146444",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "web app development"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "464ddba0",
       "title": "QA Automation Engineer - BeReal",
       "company": "BeReal",
@@ -88,61 +157,37 @@
       "miss_count": 0
     },
     {
-      "id": "0636566b",
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "company": "Exotec",
-      "location": "Lille, France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-187692",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "Full time, director",
-      "tags": [
-        "supply chain",
-        "industrial automation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e8a868fe",
-      "title": "Compleat Business/Quality Analyst - Remote, US",
-      "company": "Flight Centre Travel Group",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/fctgcareers/jobs/compleat-business-quality-analyst-remote-us?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "business-analyst",
-        "qa-analyst",
-        "technical-support-specialist",
-        "travel-technology-specialist",
-        "support-analyst"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "02142868",
-      "title": "Programador/a OpenText Exstream / StreamServe – 100% Remoto",
-      "company": "TECDATA ENGINEERING",
-      "location": "Spain",
+      "id": "b0497692",
+      "title": "Remote Office Assistant",
+      "company": "Coalition Technologies ",
+      "location": "Worldwide",
       "remote": true,
       "country": "WW",
-      "url": "https://himalayas.app/companies/tecdata-engineering/jobs/programador-a-opentext-exstream-streamserve-100-remoto?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "",
+      "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+      "source": "remotive",
+      "date": "2026-12-11",
+      "salary": "$35,3k- $52k",
+      "type": "full_time",
       "tags": [
-        "software-developer",
-        "document-automation-engineer",
-        "opentext-exstream-developer",
-        "template-developer"
+        "css",
+        "excel",
+        "frontend",
+        "git",
+        "html",
+        "illustrator",
+        "magento",
+        "photoshop",
+        "php",
+        "shopify",
+        "wordpress",
+        "mysql",
+        "startup",
+        "responsive",
+        "themes",
+        "bootstrap",
+        "insurance",
+        "jquery",
+        "ajax"
       ],
       "miss_count": 0
     },
@@ -165,23 +210,6 @@
         "onboarding",
         "financial services",
         "insurance"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ddf812b4",
-      "title": "Leiter Qualitätssicherung – Präzisionsmechanik (m/w) 100%",
-      "company": "Winteler Consulting GmbH",
-      "location": "Sissach",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/winteler-consulting-gmbh/leiter-qualitatssicherung-prazisionsmechanik-m-w-100-sissach-192750",
-      "source": "arbeitnow",
-      "date": "2026-12-11",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality management"
       ],
       "miss_count": 0
     },
@@ -310,23 +338,6 @@
         "google sheets",
         "financial services",
         "inside sales"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b8a5345f",
-      "title": "Senior Project Manager, Automation & AI Transformation",
-      "company": "Ensono",
-      "location": "Europe",
-      "remote": true,
-      "country": "EU",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-project-manager-automation-ai-transformation-ensono-1138743",
-      "source": "remoteok",
-      "date": "2026-12-08",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "programming"
       ],
       "miss_count": 0
     },
@@ -1687,29 +1698,6 @@
         "micro services",
         "github",
         "system architecture"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "c5cc63ab",
-      "title": "Operations and QA Engineer (Mobile Gaming)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1406614-operations-qa-mobile-gaming",
-      "source": "hirify",
-      "date": "2026-11-12",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
       ],
       "miss_count": 0
     }
