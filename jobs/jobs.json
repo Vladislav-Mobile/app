@@ -1,7 +1,41 @@
 {
-  "updated_at": "2026-12-13T11:31:32.981157+00:00",
-  "total": 68,
+  "updated_at": "2026-12-14T03:10:23.181181+00:00",
+  "total": 67,
   "jobs": [
+    {
+      "id": "3f5d0688",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-27700",
+      "source": "arbeitnow",
+      "date": "2026-12-13",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "11e34aa6",
+      "title": "Business Automation & AI Manager (all genders)",
+      "company": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-289361",
+      "source": "arbeitnow",
+      "date": "2026-12-13",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "strategy & innovation"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "92d90a4c",
       "title": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
@@ -37,122 +71,80 @@
       "miss_count": 0
     },
     {
-      "id": "31194df3",
-      "title": "Senior Lead QA Engineer",
-      "company": "Lovehoney Group",
-      "location": "Bath",
+      "id": "cc9ec237",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovehoney-group/senior-lead-qa-engineer-bath-265589",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-384828",
       "source": "arbeitnow",
       "date": "2026-12-13",
       "salary": "",
-      "type": "Full time",
+      "type": "Full Time",
       "tags": [
-        "70.7. tech - architecture"
+        "live games"
       ],
       "miss_count": 0
     },
     {
-      "id": "ab1452e3",
-      "title": "Quality Assurance Inspector (All Genders)",
-      "company": "Skdse",
-      "location": "Munich, Bavaria",
+      "id": "e66bf2b5",
+      "title": "Amazon Performance (PPC) & Automation Manager",
+      "company": "Ledger",
+      "location": "Paris, France",
       "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/skdse/quality-assurance-inspector-all-genders-munich-bavaria-78912",
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ledger/amazon-performance-ppc-automation-manager-paris-140659",
       "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6ccdda2f",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-67942",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "Experienced, freelance",
-      "tags": [
-        "customer cluster defense & public security",
-        "remote"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d62974a4",
-      "title": "HR Generalist & People Ops Automation Specialist (f/m/d)",
-      "company": "Munich Electrification",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/munich-electrification/hr-generalist-people-ops-automation-specialist-munich-216901",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
+      "date": "2026-12-13",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "munich electrification"
+        "go-to-market"
       ],
       "miss_count": 0
     },
     {
-      "id": "3694ad51",
-      "title": "Leiter Homologation und Typgenehmigung (m/w/d)",
-      "company": "HOF Automotive GmbH",
-      "location": "Sindelfingen",
+      "id": "a4d54123",
+      "title": "Senior QA Engineer (Mobile Gaming)",
+      "company": "Game District",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hof-automotive-gmbh/leiter-homologation-und-typgenehmigung-sindelfingen-298319",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
+      "url": "https://hirify.me/vacancies/1605672-senior-qa-engineer-mobile-gaming",
+      "source": "hirify",
+      "date": "2026-12-13",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "type": "fulltime",
       "tags": [
-        "quality management"
+        "",
+        ""
       ],
       "miss_count": 0
     },
     {
-      "id": "61d6958d",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-258895",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "web app development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "464ddba0",
-      "title": "QA Automation Engineer - BeReal",
-      "company": "BeReal",
-      "location": "Paris",
+      "id": "748c032a",
+      "title": "QA Analyst (Mobile Games)",
+      "company": "MobilityWare",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/qa-automation-engineer-bereal-paris-120894",
-      "source": "arbeitnow",
-      "date": "2026-12-12",
-      "salary": "",
-      "type": "Full Time",
+      "url": "https://hirify.me/vacancies/1605670-qa-analyst-mobile-games",
+      "source": "hirify",
+      "date": "2026-12-13",
+      "salary": "USD 28–41",
+      "type": "fulltime",
       "tags": [
-        "bereal"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
