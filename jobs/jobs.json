@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-16T16:39:48.936732+00:00",
-  "total": 68,
+  "updated_at": "2026-12-16T23:44:06.100322+00:00",
+  "total": 78,
   "jobs": [
     {
       "id": "8db68399",
@@ -91,53 +91,70 @@
       "miss_count": 0
     },
     {
-      "id": "fd94c7fc",
-      "title": "Praktikant / Werkstudent (m/w/d) Projektmanagement Industrial Automation and Robotic Application",
-      "company": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "id": "f567f70c",
+      "title": "Senior Data and AI Automation Analyst",
+      "company": "hellofresh",
+      "location": "Sydney, Australia",
       "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/praktikant-werkstudent-projektmanagement-industrial-automation-and-robotic-application-munich-bavaria-245136",
+      "country": "AU",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/senior-data-and-ai-automation-analyst-sydney-australia-176570",
       "source": "arbeitnow",
       "date": "2026-12-16",
       "salary": "",
       "type": "",
       "tags": [
-        "industrial automation & robotic applications"
+        "data science"
       ],
       "miss_count": 0
     },
     {
-      "id": "dc519dab",
-      "title": "Senior Automation Specialist (m/w/d)",
-      "company": "cigus GmbH",
-      "location": "Isny im Allgäu, Baden-Württemberg, Deutschland",
+      "id": "96a6d956",
+      "title": "Analytics and AI Automation Lead",
+      "company": "hellofresh",
+      "location": "Sydney, Australia",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/cigus-gmbh/senior-automation-specialist-isny-im-allgau-231702",
+      "country": "AU",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hellofresh/analytics-and-ai-automation-lead-sydney-australia-479485",
       "source": "arbeitnow",
       "date": "2026-12-16",
       "salary": "",
-      "type": "Mid, fulltime permanent",
+      "type": "",
       "tags": [
-        "service"
+        "data science"
       ],
       "miss_count": 0
     },
     {
-      "id": "14e60110",
-      "title": "Quality Assurance Specialist",
-      "company": "Getlink",
-      "location": "Folkestone, Kent, Royaume-Uni",
+      "id": "e3dc0a1a",
+      "title": "Lead Automation Engineer",
+      "company": "Odaseva",
+      "location": "Paris",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/getlink/quality-assurance-specialist-folkestone-447595",
+      "url": "https://www.arbeitnow.fr/jobs/companies/odaseva/lead-automation-engineer-paris-67593",
       "source": "arbeitnow",
       "date": "2026-12-16",
       "salary": "",
-      "type": "Mid, fulltime permanent",
+      "type": "Full time",
       "tags": [
-        "eurotunnel - uk"
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ec5b82e0",
+      "title": "Responsable qualité et conformité aéroportuaire (RSC - RSGS - RSGSI)",
+      "company": "AEROPORT BEZIERS CAP D'AGDE",
+      "location": "Portiragnes",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/aeroport-beziers-cap-dagde/responsable-qualite-et-conformite-aeroportuaire-rsc-rsgs-rsgsi-portiragnes-37825",
+      "source": "arbeitnow",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "Cdi - contrat à durée indéterminée, manager / superviseur",
+      "tags": [
+        "quality management"
       ],
       "miss_count": 0
     },
@@ -155,6 +172,198 @@
       "type": "Experienced, fulltime permanent",
       "tags": [
         "production"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "7dcc06e8",
+      "title": "Drone Tester (80–100%, Temporary)",
+      "company": "Wingtra 2",
+      "location": "Zürich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/drone-tester-80-100-temporary-zurich-48267",
+      "source": "arbeitnow",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "Full-time, 1 year contract",
+      "tags": [
+        "system testing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8f0245ec",
+      "title": "Team Lead AI & Automation",
+      "company": "Rockfeather",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/team-lead-ai-automation-rotterdam-95186",
+      "source": "arbeitnow",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "Experienced, fulltime fixed term",
+      "tags": [
+        "ai & automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3c3fc79d",
+      "title": "Medior AI & Automation Consultant",
+      "company": "Rockfeather",
+      "location": "Rotterdam, Zuid-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-ai-automation-consultant-rotterdam-154951",
+      "source": "arbeitnow",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "Mid, fulltime fixed term",
+      "tags": [
+        "ai & automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "93f02156",
+      "title": "Software tester",
+      "company": "Friday Recruitment",
+      "location": "Harderwijk, Gelderland, Nederland",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-tester-harderwijk-229311",
+      "source": "arbeitnow",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "Entry, fulltime fixed term",
+      "tags": [],
+      "miss_count": 0
+    },
+    {
+      "id": "d908942b",
+      "title": "Senior QA Automation (Mobile)",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1628511-senior-qa-mobile-automation",
+      "source": "hirify",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4d2c8bde",
+      "title": "Senior QA (Mobile)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1627724-senior-qa-mobile-testing",
+      "source": "hirify",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "814b71ca",
+      "title": "AI Performance Evaluator, Film, Theatre & Animation | Italian Language Expertise",
+      "company": "Volga Partners",
+      "location": "Spain",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-italian-language-expertise?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-performance-evaluator",
+        "film-and-theatre-performance-evaluator",
+        "animation-performance-evaluator",
+        "ai-video-quality-specialist",
+        "localization-qa-specialist"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d0c79f71",
+      "title": "AI Performance Evaluator, Film, Theatre & Animation | German Language Expertise",
+      "company": "Volga Partners",
+      "location": "Spain",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/volga-partners/jobs/ai-performance-evaluator-film-theatre-animation-german-language-expertise?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-performance-evaluator",
+        "ai-video-evaluator",
+        "performance-evaluation-specialist",
+        "video-quality-specialist",
+        "animation-qc"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d6fd6c98",
+      "title": "Director, SDET",
+      "company": "HighLevel",
+      "location": "India",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/highlevel/jobs/director-sdet?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-16",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "sdet",
+        "quality-engineering",
+        "automation-testing",
+        "qa-director",
+        "engineering-leadership"
       ],
       "miss_count": 0
     },
