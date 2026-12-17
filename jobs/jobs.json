@@ -1,124 +1,140 @@
 {
-  "updated_at": "2026-12-17T04:33:03.300973+00:00",
-  "total": 74,
+  "updated_at": "2026-12-17T12:18:50.951337+00:00",
+  "total": 73,
   "jobs": [
     {
-      "id": "ab019f06",
-      "title": "Detection & Security Automation Engineer (m/w/d)",
-      "company": "virtual7 GmbH",
-      "location": "Homeoffice",
-      "remote": true,
+      "id": "da117609",
+      "title": "Sachbearbeiter (m/w/d) Lieferantenmanagement China & Qualitätsmanagement",
+      "company": "Frank Hoffmann Konserven GmbH",
+      "location": "Cologne",
+      "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+      "url": "https://www.arbeitnow.com/jobs/companies/frank-hoffmann-konserven-gmbh/sachbearbeiter-lieferantenmanagement-china-qualitatsmanagement-cologne-185765",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Experienced, freelance",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "customer cluster defense & public security",
-        "remote"
+        "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "906ac202",
-      "title": "Support Operations Intern – Automation & AI (m/w/d)",
-      "company": "FINN",
-      "location": "Munich",
+      "id": "675af79f",
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/finn/support-operations-intern-automation-ai-munich-118439",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-155945",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Internship",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
       "tags": [
-        "customer service"
+        "automation engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "c562a814",
-      "title": "Marketing Automation Engineer",
-      "company": "Cfoinsights",
-      "location": "London",
+      "id": "a89d483c",
+      "title": "Founding Robotics Engineer - Manipulation",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/marketing-automation-engineer-london-235441",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-338628",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "273a4ae7",
+      "title": "Founding Robotics Engineer - Simulation / RL",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-415806",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1114bab8",
+      "title": "Growth Manager AI & Automation (m/w/d) – Junior / Mid",
+      "company": "LiloPlus",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/liloplus/growth-manager-ai-automation-junior-mid-hamburg-493597",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "tags": [
+        "online marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "02f77d65",
+      "title": "Senior QA Engineer",
+      "company": "Dexory",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/senior-qa-engineer-466582",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
       "type": "",
       "tags": [
-        "marketing"
+        "software & it"
       ],
       "miss_count": 0
     },
     {
-      "id": "d1d9cf9c",
-      "title": "AI Automation Engineer",
-      "company": "Cfoinsights",
-      "location": "London",
+      "id": "ec53a2e9",
+      "title": "Senior Director, Controls & Automation",
+      "company": "Stack Infrastructure Emea",
+      "location": "London Office",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/ai-automation-engineer-london-475081",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/stack-infrastructure-emea/senior-director-controls-automation-london-267909",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "",
+      "type": "Full Time",
       "tags": [
-        "marketing"
+        "delivery"
       ],
       "miss_count": 0
     },
     {
-      "id": "c6cabe8b",
-      "title": "Marketing Automation Engineer",
-      "company": "Hrtechx",
-      "location": "London",
+      "id": "0ff0d3ba",
+      "title": "Auditeur préleveur (H/F) en restauration collective",
+      "company": "IFBM et Qualtech Groupe",
+      "location": "Le Mans",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-159807",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ifbm-et-qualtech-groupe/auditeur-preleveur-h-f-en-restauration-collective-le-mans-114020",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "",
+      "type": "Cdd (contrat à durée déterminée), contract, débutant",
       "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8657fa51",
-      "title": "[ VO2 FORCE ] - QA Engineer (Salesforce)",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-engineer-salesforce-paris-france-382924",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Freelance",
-      "tags": [
-        "vo2 force"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "deb2abeb",
-      "title": "[ VO2 FORCE ] -  QA Automation - Senior",
-      "company": "VO2 Group",
-      "location": "Paris, France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/vo2-group/vo2-force-qa-automation-senior-paris-france-72265",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "CDI",
-      "tags": [
-        "vo2 force"
+        "quality management"
       ],
       "miss_count": 0
     },
@@ -140,62 +156,57 @@
       "miss_count": 0
     },
     {
-      "id": "cb158b46",
-      "title": "QA Engineer",
-      "company": "Newsweek",
-      "location": "India",
+      "id": "08767ac0",
+      "title": "QA Engineer (Java, Mobile)",
+      "company": "KA Selecty",
+      "location": "",
       "remote": true,
       "country": "WW",
-      "url": "https://himalayas.app/companies/newsweek/jobs/qa-engineer-134570127?utm_source=api",
-      "source": "himalayas",
+      "url": "https://hirify.me/vacancies/1631353-qa-engineer-java-mobile",
+      "source": "hirify",
       "date": "2026-12-17",
-      "salary": "",
-      "type": "",
+      "salary": "RUB 250000–300000 (~$3301)",
+      "type": "fulltime",
       "tags": [
-        "frontend-engineer",
-        "front-end-developer",
-        "web-developer",
-        "software-engineer",
-        "react-developer"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
     {
-      "id": "4e1b9658",
-      "title": "Associate Director, Quality Engineering",
-      "company": "Humana",
-      "location": "United States",
+      "id": "7b81e28c",
+      "title": "Компетенция: QA JAVA mobile",
+      "company": "",
+      "location": "Remote",
       "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/humana/jobs/associate-director-quality-engineering?utm_source=api",
-      "source": "himalayas",
+      "country": "WW",
+      "url": "https://t.me/qa_jobs/263238",
+      "source": "telegram",
       "date": "2026-12-17",
       "salary": "",
       "type": "",
       "tags": [
-        "quality-engineering-director",
-        "director-of-quality-engineering",
-        "qa-engineering-manager",
-        "sdet-management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8db68399",
-      "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-      "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-      "location": "Berlin",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-      "source": "arbeitnow",
-      "date": "2026-12-16",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "remote",
-        "quality assurance",
-        "inspection"
+        "mobile",
+        "qa"
       ],
       "miss_count": 0
     },
@@ -248,21 +259,6 @@
       "tags": [
         "ai & automation"
       ],
-      "miss_count": 0
-    },
-    {
-      "id": "93f02156",
-      "title": "Software tester",
-      "company": "Friday Recruitment",
-      "location": "Harderwijk, Gelderland, Nederland",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/friday-recruitment/software-tester-harderwijk-229311",
-      "source": "arbeitnow",
-      "date": "2026-12-16",
-      "salary": "",
-      "type": "Entry, fulltime fixed term",
-      "tags": [],
       "miss_count": 0
     },
     {
