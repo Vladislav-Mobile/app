@@ -1,123 +1,141 @@
 {
-  "updated_at": "2026-12-17T12:18:50.951337+00:00",
-  "total": 73,
+  "updated_at": "2026-12-17T21:45:25.200076+00:00",
+  "total": 72,
   "jobs": [
     {
-      "id": "da117609",
-      "title": "Sachbearbeiter (m/w/d) Lieferantenmanagement China & Qualitätsmanagement",
-      "company": "Frank Hoffmann Konserven GmbH",
-      "location": "Cologne",
-      "remote": false,
+      "id": "45966813",
+      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
+      "company": "1KOMMA5˚",
+      "location": "Berlin",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/frank-hoffmann-konserven-gmbh/sachbearbeiter-lieferantenmanagement-china-qualitatsmanagement-cologne-185765",
+      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "Praktikum, internship, berufseinstieg",
+      "tags": [
+        "remote",
+        "software development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3994629f",
+      "title": "Senior AI Product Engineer",
+      "company": "nice",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "cx - agentic experience automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "aabc42dd",
+      "title": "Praktikum Produktentwicklung und Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
+      "company": "HANS Brainfood GmbH",
+      "location": "Regensburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-produktentwicklung-und-qualitatsmanagement-lebensmittel-ss-27-regensburg-341683",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Praktikum, internship, hilfstätigkeit / student",
       "tags": [
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "675af79f",
-      "title": "Founding Robotics Engineer - Navigation and Safety",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "id": "0250f8db",
+      "title": "Praktikum Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
+      "company": "HANS Brainfood GmbH",
+      "location": "Regensburg",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-155945",
+      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-qualitatsmanagement-lebensmittel-ss-27-regensburg-201301",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "type": "Praktikum, internship, hilfstätigkeit / student",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2882041f",
+      "title": "SPS-Programmierer / Elektrotechniker m/w/d",
+      "company": "HAWE Micro Fluid GmbH",
+      "location": "Barbing",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "automation engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "a89d483c",
-      "title": "Founding Robotics Engineer - Manipulation",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "id": "2decb536",
+      "title": "Automation/Electrical Intern",
+      "company": "Quantumdiamonds",
+      "location": "Munich HQ",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-338628",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/automation-electrical-intern-munich-95667",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "type": "Intern",
       "tags": [
-        "automation engineering"
+        "product development"
       ],
       "miss_count": 0
     },
     {
-      "id": "273a4ae7",
-      "title": "Founding Robotics Engineer - Simulation / RL",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
+      "id": "6ce10cd7",
+      "title": "Marketing Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-415806",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1114bab8",
-      "title": "Growth Manager AI & Automation (m/w/d) – Junior / Mid",
-      "company": "LiloPlus",
-      "location": "Hamburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/liloplus/growth-manager-ai-automation-junior-mid-hamburg-493597",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-      "tags": [
-        "online marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "02f77d65",
-      "title": "Senior QA Engineer",
-      "company": "Dexory",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/dexory/senior-qa-engineer-466582",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
       "type": "",
       "tags": [
-        "software & it"
+        "marketing"
       ],
       "miss_count": 0
     },
     {
-      "id": "ec53a2e9",
-      "title": "Senior Director, Controls & Automation",
-      "company": "Stack Infrastructure Emea",
-      "location": "London Office",
+      "id": "bffc98d8",
+      "title": "AI Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/stack-infrastructure-emea/senior-director-controls-automation-london-267909",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-327894",
       "source": "arbeitnow",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Full Time",
+      "type": "",
       "tags": [
-        "delivery"
+        "marketing"
       ],
       "miss_count": 0
     },
@@ -139,19 +157,27 @@
       "miss_count": 0
     },
     {
-      "id": "4e7d3118",
-      "title": "Senior Technical Architect & Developer – Marketing Automation",
-      "company": "Sonarsource",
-      "location": "Geneva",
+      "id": "f3c467fe",
+      "title": "QA / Test Engineer (Mobile/Web)",
+      "company": "%hirify_global%",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/sonarsource/senior-technical-architect-developer-marketing-automation-geneva-411270",
-      "source": "arbeitnow",
+      "url": "https://hirify.me/vacancies/1632652-qa-test-engineer-mobile-web",
+      "source": "hirify",
       "date": "2026-12-17",
       "salary": "",
-      "type": "Employee / Full-Time",
+      "type": "fulltime",
       "tags": [
-        "business technology"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -207,57 +233,6 @@
       "tags": [
         "mobile",
         "qa"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7dcc06e8",
-      "title": "Drone Tester (80–100%, Temporary)",
-      "company": "Wingtra 2",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/drone-tester-80-100-temporary-zurich-48267",
-      "source": "arbeitnow",
-      "date": "2026-12-16",
-      "salary": "",
-      "type": "Full-time, 1 year contract",
-      "tags": [
-        "system testing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8f0245ec",
-      "title": "Team Lead AI & Automation",
-      "company": "Rockfeather",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/team-lead-ai-automation-rotterdam-95186",
-      "source": "arbeitnow",
-      "date": "2026-12-16",
-      "salary": "",
-      "type": "Experienced, fulltime fixed term",
-      "tags": [
-        "ai & automation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "3c3fc79d",
-      "title": "Medior AI & Automation Consultant",
-      "company": "Rockfeather",
-      "location": "Rotterdam, Zuid-Holland, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/rockfeather/medior-ai-automation-consultant-rotterdam-154951",
-      "source": "arbeitnow",
-      "date": "2026-12-16",
-      "salary": "",
-      "type": "Mid, fulltime fixed term",
-      "tags": [
-        "ai & automation"
       ],
       "miss_count": 0
     },
@@ -1285,6 +1260,43 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6d8f9774",
+      "title": "Senior QA Engineer (Mobile / Backend / Automation)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1492828-senior-qa-mobile-backend",
+      "source": "hirify",
+      "date": "2026-11-26",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
         "",
         "",
         "",
