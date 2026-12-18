@@ -1,7 +1,84 @@
 {
-  "updated_at": "2026-12-17T21:45:25.200076+00:00",
-  "total": 72,
+  "updated_at": "2026-12-18T03:50:17.325724+00:00",
+  "total": 71,
   "jobs": [
+    {
+      "id": "f2922b1d",
+      "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d)",
+      "company": "autoscout24",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "de438bb7",
+      "title": "Quality Manager - Manufacturing Operations",
+      "company": "Fractile",
+      "location": "London, UK",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/quality-manager-manufacturing-operations-london-491858",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "manufacturing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "af936cb7",
+      "title": "QA Engineer (Mobile Apps)",
+      "company": "%hirify_global%",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1638083-qa-engineer-mobile-apps",
+      "source": "hirify",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a45845d6",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-123453",
+      "source": "arbeitnow",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "45966813",
       "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
@@ -106,53 +183,27 @@
       "miss_count": 0
     },
     {
-      "id": "6ce10cd7",
-      "title": "Marketing Automation Engineer",
-      "company": "Privateequityinsights",
-      "location": "London",
-      "remote": false,
+      "id": "80591e0b",
+      "title": "QA Tester (Mobile Games)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-58241",
-      "source": "arbeitnow",
+      "url": "https://hirify.me/vacancies/1637017-qa-tester-mobile-games",
+      "source": "hirify",
       "date": "2026-12-17",
       "salary": "",
-      "type": "",
+      "type": "fulltime",
       "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "bffc98d8",
-      "title": "AI Automation Engineer",
-      "company": "Privateequityinsights",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-327894",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0ff0d3ba",
-      "title": "Auditeur préleveur (H/F) en restauration collective",
-      "company": "IFBM et Qualtech Groupe",
-      "location": "Le Mans",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ifbm-et-qualtech-groupe/auditeur-preleveur-h-f-en-restauration-collective-le-mans-114020",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Cdd (contrat à durée déterminée), contract, débutant",
-      "tags": [
-        "quality management"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -1701,54 +1752,6 @@
       "miss_count": 0
     },
     {
-      "id": "c8438c69",
-      "title": "QA Engineer (Manual / Mobile Testing)",
-      "company": null,
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1442876-qa-engineer-manual-mobile-testing",
-      "source": "hirify",
-      "date": "2026-11-19",
-      "salary": "",
-      "type": "project",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b891a9a7",
-      "title": "QA Manual (Mobile)",
-      "company": null,
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1441706-qa-manual-mobile",
-      "source": "hirify",
-      "date": "2026-11-19",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "cd9143de",
       "title": "Senior Software QA Engineer (Mobile Automation)",
       "company": "%hirify_global%",
@@ -1762,31 +1765,6 @@
       "type": "fulltime",
       "tags": [
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cf82945d",
-      "title": "Mobile Support QA Engineer (Mobile Games)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1429110-mobile-support-qa-engineer",
-      "source": "hirify",
-      "date": "2026-11-17",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
