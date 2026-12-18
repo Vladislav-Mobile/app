@@ -1,7 +1,92 @@
 {
-  "updated_at": "2026-12-18T17:26:52.107251+00:00",
-  "total": 75,
+  "updated_at": "2026-12-18T21:33:14.898339+00:00",
+  "total": 77,
   "jobs": [
+    {
+      "id": "9982da73",
+      "title": "Mechanical QC Inspector | Germany",
+      "company": "Kirbygroupengineering",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "quality control k220"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8efcd44c",
+      "title": "Business Automation & AI Manager (all genders)",
+      "company": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-382346",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "strategy & innovation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "205776d1",
+      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
+      "company": "MY Humancapital GmbH",
+      "location": "Aachen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-177763",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "9388dbe8",
+      "title": "RAMS-Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-181418",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "644cfd26",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-186748",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "09646d80",
       "title": "(Senior) Integration & Automation Manager (m/w/d)",
@@ -13,7 +98,7 @@
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "software development"
       ],
@@ -55,91 +140,36 @@
       "miss_count": 0
     },
     {
-      "id": "f1fa8df5",
-      "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
-      "company": "argus-Riskmanagement GmbH",
-      "location": "Berlin",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Befristeter arbeitsvertrag, contract, hilfstätigkeit / student",
-      "tags": [
-        "remote",
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "28a5ff93",
-      "title": "Working Student - Quality Management (m/f/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "id": "8d6b5bab",
+      "title": "Ingénieur·e Automation",
+      "company": "cross-ING AG",
+      "location": "Yverdon-les-Bains, Waadt, Schweiz",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-management-parsdorf-bavaria-287818",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/ingenieure-automation-yverdon-les-bains-285826",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
-      "type": "",
+      "type": "Entry, fulltime permanent",
       "tags": [
-        "production",
-        "operations & quality"
+        "vaud"
       ],
       "miss_count": 0
     },
     {
-      "id": "39d713c0",
-      "title": "Working Student - Quality Engineering (m/f/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
+      "id": "8ca41f4f",
+      "title": "Sales-to-Activation & Process Automation Manager (m/w/d)",
+      "company": "Selise Group AG",
+      "location": "Zürich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-engineering-parsdorf-bavaria-144973",
+      "url": "https://www.arbeitnow.ch/jobs/companies/selise-group-ag/sales-to-activation-process-automation-manager-zurich-426218",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
-      "type": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
       "tags": [
-        "production",
-        "operations & quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "59312390",
-      "title": "Projektmanager - QA&RA",
-      "company": "Kijimea",
-      "location": "Gräfelfing/Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/projektmanager-qara-grafelfing-494434",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "project management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a1294f71",
-      "title": "SQL Developer – AI Prompting & Context Engineering",
-      "company": "Bromcom Computers Plc",
-      "location": "Remote job",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Experienced, fulltime permanent",
-      "tags": [
-        "software & qa",
-        "remote"
+        "process management"
       ],
       "miss_count": 0
     },
@@ -178,23 +208,6 @@
       "miss_count": 0
     },
     {
-      "id": "95bebb39",
-      "title": "Lead Product Quality Engineer & Test Automation",
-      "company": "Neuralconcept",
-      "location": "Lausanne",
-      "remote": false,
-      "country": "US",
-      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "product"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "af936cb7",
       "title": "QA Engineer (Mobile Apps)",
       "company": "%hirify_global%",
@@ -221,23 +234,41 @@
       "miss_count": 0
     },
     {
-      "id": "9b58d667",
-      "title": "Marketing Operations Specialist",
-      "company": "Resolver",
-      "location": "Canada",
+      "id": "db7b4cee",
+      "title": "Project Manager (Early Career | Open to Fresh Grads)",
+      "company": "Spiralyze",
+      "location": "South Africa",
       "remote": true,
-      "country": "CA",
-      "url": "https://himalayas.app/companies/resolver/jobs/marketing-operations-specialist?utm_source=api",
+      "country": "WW",
+      "url": "https://himalayas.app/companies/spiralyze/jobs/project-manager-early-career-open-to-fresh-grads-5299678920?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "marketing-operations-specialist",
-        "revenue-operations-specialist",
-        "marketing-systems-specialist",
-        "crm-operations-specialist",
-        "marketing-automation-specialist"
+        "project-manager",
+        "conversion-rate-optimization-specialist",
+        "a-b-testing-specialist"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "c070a63c",
+      "title": "Pharmacy Manager, Quality and MTM",
+      "company": "Medica",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/medica/jobs/pharmacy-manager-quality-and-mtm?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "pharmacy-manager",
+        "clinical-pharmacy-management",
+        "medication-therapy-management-manager",
+        "pharmaceutical-quality-manager"
       ],
       "miss_count": 0
     },
