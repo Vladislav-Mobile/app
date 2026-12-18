@@ -1,90 +1,179 @@
 {
-  "updated_at": "2026-12-18T11:56:40.626758+00:00",
-  "total": 72,
+  "updated_at": "2026-12-18T17:26:52.107251+00:00",
+  "total": 75,
   "jobs": [
     {
-      "id": "254f4a20",
-      "title": "SPS-Programmierer / Inbetriebnehmer (m/w/d) Siemens TIA",
-      "company": "HiOffice",
-      "location": "Berlin",
+      "id": "09646d80",
+      "title": "(Senior) Integration & Automation Manager (m/w/d)",
+      "company": "New Flag GmbH",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/new-flag-gmbh/senior-integration-automation-manager-munich-263797",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "software development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a5a0cc8e",
+      "title": "Automation Engineer (m/w/d)",
+      "company": "group24 AG",
+      "location": "Düsseldorf",
       "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hioffice/sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
+      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "remote",
-        "automation engineering"
+        "software development"
       ],
       "miss_count": 0
     },
     {
-      "id": "2f34a7e8",
-      "title": "Junior Ökotrophologe / Fachkraft für Lebensmitteltechnik (m/w/d) für den Bereich Qualitätsmanagement (befristet auf 2 Jahre)",
-      "company": "Bösch Boden Spies",
-      "location": "Hamburg",
+      "id": "bc16a06c",
+      "title": "Senior Backend Engineer - Marketing Automation (all genders)",
+      "company": "hellofresh",
+      "location": "Berlin, Berlin",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/bosch-boden-spies/junior-okotrophologe-fachkraft-fur-lebensmitteltechnik-fur-den-bereich-qualitatsmanagement-befristet-auf-2-jahre-hamburg-402119",
+      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
-      "type": "Contract, berufseinstieg",
+      "type": "",
       "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f1fa8df5",
+      "title": "Berater/in Risiko- und Qualitätsmanagement (m/w/d)",
+      "company": "argus-Riskmanagement GmbH",
+      "location": "Berlin",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/argus-riskmanagement-gmbh/berater-in-risiko-und-qualitatsmanagement-berlin-434740",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Befristeter arbeitsvertrag, contract, hilfstätigkeit / student",
+      "tags": [
+        "remote",
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "eb3819ae",
-      "title": "Robotics Test Automation Engineer (m/f/d)",
-      "company": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "id": "28a5ff93",
+      "title": "Working Student - Quality Management (m/f/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-management-parsdorf-bavaria-287818",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "intelligent solutions applications"
+        "production",
+        "operations & quality"
       ],
       "miss_count": 0
     },
     {
-      "id": "2e86702f",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "id": "39d713c0",
+      "title": "Working Student - Quality Engineering (m/f/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
       "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-quality-engineering-parsdorf-bavaria-144973",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "web app development"
+        "production",
+        "operations & quality"
       ],
       "miss_count": 0
     },
     {
-      "id": "c847692e",
-      "title": "Test Automation Engineer (f/m/d)",
-      "company": "ecosio",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "id": "59312390",
+      "title": "Projektmanager - QA&RA",
+      "company": "Kijimea",
+      "location": "Gräfelfing/Munich",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/kijimea/projektmanager-qara-grafelfing-494434",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
-      "type": "",
+      "type": "Full Time",
       "tags": [
-        "web app development"
+        "project management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a1294f71",
+      "title": "SQL Developer – AI Prompting & Context Engineering",
+      "company": "Bromcom Computers Plc",
+      "location": "Remote job",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "software & qa",
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "669434b0",
+      "title": "Robotics & Calibration Engineer",
+      "company": "CDDS AG",
+      "location": "Zürich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "7d870feb",
+      "title": "Ingénieur Assurance Qualité Fournisseurs – Horlogerie (H/F)",
+      "company": "Enova Consulting",
+      "location": "Neuchâtel",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/enova-consulting/ingenieur-assurance-qualite-fournisseurs-horlogerie-h-f-neuchatel-230268",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Contrat à durée indéterminée (unbefristeter arbeitsvertrag), professionnel / expérimenté",
+      "tags": [
+        "quality management"
       ],
       "miss_count": 0
     },
@@ -132,63 +221,23 @@
       "miss_count": 0
     },
     {
-      "id": "fff4d3d3",
-      "title": "Software testers wanted in the United Arab Emirates!",
-      "company": "Global App Testing",
-      "location": "United Arab Emirates",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/global-app-testing/jobs/software-testers-wanted-in-the-united-arab-emirates?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "software-tester",
-        "qa-tester",
-        "usability-tester"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "40ad7b76",
-      "title": "Senior Data Quality Engineer",
-      "company": "Nesto",
+      "id": "9b58d667",
+      "title": "Marketing Operations Specialist",
+      "company": "Resolver",
       "location": "Canada",
       "remote": true,
       "country": "CA",
-      "url": "https://himalayas.app/companies/nesto-be/jobs/senior-data-quality-engineer?utm_source=api",
+      "url": "https://himalayas.app/companies/resolver/jobs/marketing-operations-specialist?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "data-quality-engineer",
-        "data-reliability-engineer-jobs",
-        "data-qa-engineer",
-        "data-engineer",
-        "analytics-engineer"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b8352b0e",
-      "title": "Competitive Intelligence Specialist - Fully Remote | Upto $120/hr",
-      "company": "Mercor",
-      "location": "Albania",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/mercor/jobs/competitive-intelligence-specialist-fully-remote-upto-120-hr-8141836732?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "competitive-intelligence",
-        "market-research",
-        "ai-evaluation",
-        "quality-assurance",
-        "research-analysis"
+        "marketing-operations-specialist",
+        "revenue-operations-specialist",
+        "marketing-systems-specialist",
+        "crm-operations-specialist",
+        "marketing-automation-specialist"
       ],
       "miss_count": 0
     },
