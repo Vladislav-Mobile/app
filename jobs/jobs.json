@@ -1,38 +1,107 @@
 {
-  "updated_at": "2026-12-18T03:50:17.325724+00:00",
-  "total": 71,
+  "updated_at": "2026-12-18T11:56:40.626758+00:00",
+  "total": 72,
   "jobs": [
     {
-      "id": "f2922b1d",
-      "title": "Senior AI Engineer – Agentic AI & Business Automation (m/f/d)",
-      "company": "autoscout24",
-      "location": "",
+      "id": "254f4a20",
+      "title": "SPS-Programmierer / Inbetriebnehmer (m/w/d) Siemens TIA",
+      "company": "HiOffice",
+      "location": "Berlin",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/hioffice/sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "remote",
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2f34a7e8",
+      "title": "Junior Ökotrophologe / Fachkraft für Lebensmitteltechnik (m/w/d) für den Bereich Qualitätsmanagement (befristet auf 2 Jahre)",
+      "company": "Bösch Boden Spies",
+      "location": "Hamburg",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-ai-engineer-agentic-ai-business-automation-102739",
+      "url": "https://www.arbeitnow.com/jobs/companies/bosch-boden-spies/junior-okotrophologe-fachkraft-fur-lebensmitteltechnik-fur-den-bereich-qualitatsmanagement-befristet-auf-2-jahre-hamburg-402119",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Contract, berufseinstieg",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "eb3819ae",
+      "title": "Robotics Test Automation Engineer (m/f/d)",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/robotics-test-automation-engineer-munich-bavaria-475607",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "engineering"
+        "intelligent solutions applications"
       ],
       "miss_count": 0
     },
     {
-      "id": "de438bb7",
-      "title": "Quality Manager - Manufacturing Operations",
-      "company": "Fractile",
-      "location": "London, UK",
+      "id": "2e86702f",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
       "remote": false,
       "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/fractile/quality-manager-manufacturing-operations-london-491858",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-test-automation-engineer-493665",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "web app development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "c847692e",
+      "title": "Test Automation Engineer (f/m/d)",
+      "company": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-test-automation-engineer-167504",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "web app development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "95bebb39",
+      "title": "Lead Product Quality Engineer & Test Automation",
+      "company": "Neuralconcept",
+      "location": "Lausanne",
+      "remote": false,
+      "country": "US",
+      "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/lead-product-quality-engineer-test-automation-lausanne-253847",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "manufacturing"
+        "product"
       ],
       "miss_count": 0
     },
@@ -63,122 +132,96 @@
       "miss_count": 0
     },
     {
-      "id": "a45845d6",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-123453",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "45966813",
-      "title": "Praktikant:in (m/w/d) AI & Automation – Operations",
-      "company": "1KOMMA5˚",
-      "location": "Berlin",
+      "id": "fff4d3d3",
+      "title": "Software testers wanted in the United Arab Emirates!",
+      "company": "Global App Testing",
+      "location": "United Arab Emirates",
       "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/1komma50/praktikantin-ai-automation-operations-berlin-380283",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Praktikum, internship, berufseinstieg",
-      "tags": [
-        "remote",
-        "software development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "3994629f",
-      "title": "Senior AI Product Engineer",
-      "company": "nice",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/nice/senior-ai-product-engineer-316230",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
+      "url": "https://himalayas.app/companies/global-app-testing/jobs/software-testers-wanted-in-the-united-arab-emirates?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "cx - agentic experience automation"
+        "software-tester",
+        "qa-tester",
+        "usability-tester"
       ],
       "miss_count": 0
     },
     {
-      "id": "aabc42dd",
-      "title": "Praktikum Produktentwicklung und Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-produktentwicklung-und-qualitatsmanagement-lebensmittel-ss-27-regensburg-341683",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
+      "id": "40ad7b76",
+      "title": "Senior Data Quality Engineer",
+      "company": "Nesto",
+      "location": "Canada",
+      "remote": true,
+      "country": "CA",
+      "url": "https://himalayas.app/companies/nesto-be/jobs/senior-data-quality-engineer?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-18",
       "salary": "",
-      "type": "Praktikum, internship, hilfstätigkeit / student",
+      "type": "",
       "tags": [
-        "quality management"
+        "data-quality-engineer",
+        "data-reliability-engineer-jobs",
+        "data-qa-engineer",
+        "data-engineer",
+        "analytics-engineer"
       ],
       "miss_count": 0
     },
     {
-      "id": "0250f8db",
-      "title": "Praktikum Qualitätsmanagement Lebensmittel (m/w/d) SS 27",
-      "company": "HANS Brainfood GmbH",
-      "location": "Regensburg",
-      "remote": false,
+      "id": "b8352b0e",
+      "title": "Competitive Intelligence Specialist - Fully Remote | Upto $120/hr",
+      "company": "Mercor",
+      "location": "Albania",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hans-brainfood-gmbh/praktikum-qualitatsmanagement-lebensmittel-ss-27-regensburg-201301",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
+      "url": "https://himalayas.app/companies/mercor/jobs/competitive-intelligence-specialist-fully-remote-upto-120-hr-8141836732?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-18",
       "salary": "",
-      "type": "Praktikum, internship, hilfstätigkeit / student",
+      "type": "",
       "tags": [
-        "quality management"
+        "competitive-intelligence",
+        "market-research",
+        "ai-evaluation",
+        "quality-assurance",
+        "research-analysis"
       ],
       "miss_count": 0
     },
     {
-      "id": "2882041f",
-      "title": "SPS-Programmierer / Elektrotechniker m/w/d",
-      "company": "HAWE Micro Fluid GmbH",
-      "location": "Barbing",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hawe-micro-fluid-gmbh/sps-programmierer-elektrotechniker-barbing-91264",
-      "source": "arbeitnow",
+      "id": "c74ce769",
+      "title": "Relentlessly Curious Payments Operations Specialist",
+      "company": "YNAB",
+      "location": "USA",
+      "remote": true,
+      "country": "US",
+      "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+      "source": "remotive",
       "date": "2026-12-17",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "salary": "$75k - $95k",
+      "type": "full_time",
       "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2decb536",
-      "title": "Automation/Electrical Intern",
-      "company": "Quantumdiamonds",
-      "location": "Munich HQ",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantumdiamonds/automation-electrical-intern-munich-95667",
-      "source": "arbeitnow",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "Intern",
-      "tags": [
-        "product development"
+        "accounting",
+        "go",
+        "sql",
+        "teaching",
+        "ai/ml",
+        "documentation",
+        "bookkeeping",
+        "payroll",
+        "r",
+        "spreadsheets",
+        "fintech",
+        "financial services",
+        "shiny",
+        "diversity",
+        "banking",
+        "rest",
+        "insurance"
       ],
       "miss_count": 0
     },
