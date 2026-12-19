@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-19T11:27:08.968653+00:00",
-  "total": 71,
+  "updated_at": "2026-12-19T16:29:00.137867+00:00",
+  "total": 70,
   "jobs": [
+    {
+      "id": "b63a360c",
+      "title": "Testingenieur (m/w/d) Vibration Testing",
+      "company": "encontec GmbH",
+      "location": "Backnang, Baden-Württemberg, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/testingenieur-vibration-testing-backnang-361627",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Experienced, fulltime fixed term",
+      "tags": [
+        "aü-tesat"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "31c63c15",
       "title": "HANNOVER - Camper Quality & Condition Inspector (m/w/d)",
@@ -37,23 +54,6 @@
       "miss_count": 0
     },
     {
-      "id": "5cfbe477",
-      "title": "QA Automation Engineer (Backend)",
-      "company": "Ideasoft",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
-      "source": "arbeitnow",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "dedicated engineering teams"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "d5cab0f0",
       "title": "Cloud QA Engineer",
       "company": "Clickhouse",
@@ -71,43 +71,19 @@
       "miss_count": 0
     },
     {
-      "id": "b1970653",
-      "title": "Healthcare Operations Specialist - Fully Remote | Upto $120/hr",
-      "company": "Mercor",
-      "location": "Albania",
+      "id": "c38e9bf2",
+      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
+      "company": "BrowserStack",
+      "location": "Asia",
       "remote": true,
       "country": "WW",
-      "url": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "ai-evaluator",
-        "healthcare-ai-specialist",
-        "healthcare-quality-assurance",
-        "ai-annotator",
-        "healthcare-operations-specialist",
-        "healthcare-operations-analyst",
-        "operations-specialist",
-        "ai-training"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1629a502",
-      "title": "Automation Engineer (PLC/SCADA) (m/f/d)",
-      "company": "Stealthrocketrystartup",
-      "location": "Germany",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615",
-      "source": "arbeitnow",
+      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
+      "source": "remoteok",
       "date": "2026-12-18",
       "salary": "",
-      "type": "Full Time",
+      "type": "full-time",
       "tags": [
-        "operations"
+        "programming"
       ],
       "miss_count": 0
     },
