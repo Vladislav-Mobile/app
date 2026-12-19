@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-19T03:45:40.625829+00:00",
-  "total": 79,
+  "updated_at": "2026-12-19T11:27:08.968653+00:00",
+  "total": 71,
   "jobs": [
     {
       "id": "31c63c15",
@@ -54,40 +54,6 @@
       "miss_count": 0
     },
     {
-      "id": "95a0f3e9",
-      "title": "Senior Automation Engineer, Device Farms",
-      "company": "Supercell",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-145321",
-      "source": "arbeitnow",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "live games"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "bf6fcdbc",
-      "title": "Process Automation & AI Lead",
-      "company": "Zopa",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/process-automation-ai-lead-london-460481",
-      "source": "arbeitnow",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "Employee - Permanent",
-      "tags": [
-        "people team"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "d5cab0f0",
       "title": "Cloud QA Engineer",
       "company": "Clickhouse",
@@ -105,22 +71,26 @@
       "miss_count": 0
     },
     {
-      "id": "16a8b9fe",
-      "title": "AI & Project Manager (m/w/d)",
-      "company": "AlphaPet Ventures GmbH",
-      "location": "Germany",
+      "id": "b1970653",
+      "title": "Healthcare Operations Specialist - Fully Remote | Upto $120/hr",
+      "company": "Mercor",
+      "location": "Albania",
       "remote": true,
-      "country": "DE",
-      "url": "https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/ai-project-manager-m-w-d-8232160400?utm_source=api",
+      "country": "WW",
+      "url": "https://himalayas.app/companies/mercor/jobs/healthcare-operations-specialist-fully-remote-upto-120-hr-5717683869?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-19",
       "salary": "",
       "type": "",
       "tags": [
-        "ai-project-manager",
-        "project-manager",
-        "automation-project-manager",
-        "marketing-operations-manager"
+        "ai-evaluator",
+        "healthcare-ai-specialist",
+        "healthcare-quality-assurance",
+        "ai-annotator",
+        "healthcare-operations-specialist",
+        "healthcare-operations-analyst",
+        "operations-specialist",
+        "ai-training"
       ],
       "miss_count": 0
     },
@@ -138,91 +108,6 @@
       "type": "Full Time",
       "tags": [
         "operations"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "9982da73",
-      "title": "Mechanical QC Inspector | Germany",
-      "company": "Kirbygroupengineering",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/kirbygroupengineering/mechanical-qc-inspector-germany-20745",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "quality control k220"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8efcd44c",
-      "title": "Business Automation & AI Manager (all genders)",
-      "company": "Foodji GmbH",
-      "location": "München, Bayern, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-382346",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Experienced, fulltime permanent",
-      "tags": [
-        "strategy & innovation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5ec261ad",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "Cambridge",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-cambridge-474952",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "software ops"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5e7f08b5",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-london-481497",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "software ops"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "fcfc36db",
-      "title": "Senior Software Engineer (ML QA)",
-      "company": "Graphcore",
-      "location": "Bristol",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-bristol-274322",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "software ops"
       ],
       "miss_count": 0
     },
@@ -637,23 +522,6 @@
         "micro services",
         "github",
         "system architecture"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "fd737923",
-      "title": "Marketing QA Specialist",
-      "company": "ONE",
-      "location": "US Only",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-marketing-qa-specialist-one-1138946",
-      "source": "remoteok",
-      "date": "2026-12-14",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "product"
       ],
       "miss_count": 0
     },
