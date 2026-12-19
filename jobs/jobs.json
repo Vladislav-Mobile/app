@@ -1,7 +1,146 @@
 {
-  "updated_at": "2026-12-18T21:33:14.898339+00:00",
-  "total": 77,
+  "updated_at": "2026-12-19T03:45:40.625829+00:00",
+  "total": 79,
   "jobs": [
+    {
+      "id": "31c63c15",
+      "title": "HANNOVER - Camper Quality & Condition Inspector (m/w/d)",
+      "company": "Roadsurfer",
+      "location": "Hannover",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-camper-quality-condition-inspector-481336",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "regional station management europe"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "474b6378",
+      "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
+      "company": "Technica Engineering GmbH",
+      "location": "Gaimersheim, Bayern, Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "functional integration dep. 2026"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5cfbe477",
+      "title": "QA Automation Engineer (Backend)",
+      "company": "Ideasoft",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "dedicated engineering teams"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "95a0f3e9",
+      "title": "Senior Automation Engineer, Device Farms",
+      "company": "Supercell",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/supercell/senior-automation-engineer-device-farms-london-145321",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "live games"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "bf6fcdbc",
+      "title": "Process Automation & AI Lead",
+      "company": "Zopa",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/zopa/process-automation-ai-lead-london-460481",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Employee - Permanent",
+      "tags": [
+        "people team"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d5cab0f0",
+      "title": "Cloud QA Engineer",
+      "company": "Clickhouse",
+      "location": "The Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
+      "source": "arbeitnow",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "16a8b9fe",
+      "title": "AI & Project Manager (m/w/d)",
+      "company": "AlphaPet Ventures GmbH",
+      "location": "Germany",
+      "remote": true,
+      "country": "DE",
+      "url": "https://himalayas.app/companies/alphapet-ventures-gmbh/jobs/ai-project-manager-m-w-d-8232160400?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-19",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai-project-manager",
+        "project-manager",
+        "automation-project-manager",
+        "marketing-operations-manager"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1629a502",
+      "title": "Automation Engineer (PLC/SCADA) (m/f/d)",
+      "company": "Stealthrocketrystartup",
+      "location": "Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/stealthrocketrystartup/automation-engineer-plc-scada-germany-79615",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "operations"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "9982da73",
       "title": "Mechanical QC Inspector | Germany",
@@ -37,105 +176,53 @@
       "miss_count": 0
     },
     {
-      "id": "205776d1",
-      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
-      "company": "MY Humancapital GmbH",
-      "location": "Aachen",
+      "id": "5ec261ad",
+      "title": "Senior Software Engineer (ML QA)",
+      "company": "Graphcore",
+      "location": "Cambridge",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-177763",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "9388dbe8",
-      "title": "RAMS-Manager (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Bonn",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-181418",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "644cfd26",
-      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-186748",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "09646d80",
-      "title": "(Senior) Integration & Automation Manager (m/w/d)",
-      "company": "New Flag GmbH",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/new-flag-gmbh/senior-integration-automation-manager-munich-263797",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "software development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a5a0cc8e",
-      "title": "Automation Engineer (m/w/d)",
-      "company": "group24 AG",
-      "location": "Düsseldorf",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "remote",
-        "software development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "bc16a06c",
-      "title": "Senior Backend Engineer - Marketing Automation (all genders)",
-      "company": "hellofresh",
-      "location": "Berlin, Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-backend-engineer-marketing-automation-all-genders-berlin-berlin-408463",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-cambridge-474952",
       "source": "arbeitnow",
       "date": "2026-12-18",
       "salary": "",
       "type": "",
       "tags": [
-        "marketing"
+        "software ops"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5e7f08b5",
+      "title": "Senior Software Engineer (ML QA)",
+      "company": "Graphcore",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-london-481497",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "software ops"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "fcfc36db",
+      "title": "Senior Software Engineer (ML QA)",
+      "company": "Graphcore",
+      "location": "Bristol",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/graphcore/senior-software-engineer-ml-qa-bristol-274322",
+      "source": "arbeitnow",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "software ops"
       ],
       "miss_count": 0
     },
@@ -230,45 +317,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "db7b4cee",
-      "title": "Project Manager (Early Career | Open to Fresh Grads)",
-      "company": "Spiralyze",
-      "location": "South Africa",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/spiralyze/jobs/project-manager-early-career-open-to-fresh-grads-5299678920?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "project-manager",
-        "conversion-rate-optimization-specialist",
-        "a-b-testing-specialist"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "c070a63c",
-      "title": "Pharmacy Manager, Quality and MTM",
-      "company": "Medica",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/medica/jobs/pharmacy-manager-quality-and-mtm?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "pharmacy-manager",
-        "clinical-pharmacy-management",
-        "medication-therapy-management-manager",
-        "pharmaceutical-quality-manager"
       ],
       "miss_count": 0
     },
@@ -1752,40 +1800,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "31ecd8bf",
-      "title": "Senior QA Engineer (Mobile/Backend)",
-      "company": "FxPro",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1452502-senior-qa-engineer-mobilebackend",
-      "source": "hirify",
-      "date": "2026-11-20",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
         "",
         "",
         "",
