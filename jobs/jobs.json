@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T11:35:41.057595+00:00",
-  "total": 69,
+  "updated_at": "2026-12-20T16:46:23.352697+00:00",
+  "total": 68,
   "jobs": [
     {
       "id": "a429ec89",
@@ -71,36 +71,23 @@
       "miss_count": 0
     },
     {
-      "id": "e827f310",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
-      "source": "arbeitnow",
+      "id": "d2acccd4",
+      "title": "Senior QA Automation Engineer – RPA & Application Testing (PL9149)",
+      "company": "Paralucent",
+      "location": "India",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149?utm_source=api",
+      "source": "himalayas",
       "date": "2026-12-20",
       "salary": "",
       "type": "",
       "tags": [
-        "messaging development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b63a360c",
-      "title": "Testingenieur (m/w/d) Vibration Testing",
-      "company": "encontec GmbH",
-      "location": "Backnang, Baden-Württemberg, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/encontec-gmbh/testingenieur-vibration-testing-backnang-361627",
-      "source": "arbeitnow",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "Experienced, fulltime fixed term",
-      "tags": [
-        "aü-tesat"
+        "qa-automation-engineer",
+        "automation-testing",
+        "rpa-test-engineer",
+        "software-quality-assurance-engineer",
+        "rpa-automation-engineer"
       ],
       "miss_count": 0
     },
