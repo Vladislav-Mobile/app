@@ -1,7 +1,28 @@
 {
-  "updated_at": "2026-12-19T20:51:21.953536+00:00",
-  "total": 70,
+  "updated_at": "2026-12-20T03:32:10.014161+00:00",
+  "total": 66,
   "jobs": [
+    {
+      "id": "9d118029",
+      "title": "Global Head of Technical Regulatory & Quality (CMC, Quality & MDD)",
+      "company": "ICON",
+      "location": "United Kingdom",
+      "remote": true,
+      "country": "GB",
+      "url": "https://himalayas.app/companies/iconplc/jobs/global-head-of-technical-regulatory-quality-cmc-quality-mdd-3647269371?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "director-of-regulatory-affairs",
+        "head-of-regulatory-affairs",
+        "cmc-regulatory-director",
+        "quality-assurance-director",
+        "medical-device-regulatory-director"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "b63a360c",
       "title": "Testingenieur (m/w/d) Vibration Testing",
@@ -20,36 +41,19 @@
       "miss_count": 0
     },
     {
-      "id": "31c63c15",
-      "title": "HANNOVER - Camper Quality & Condition Inspector (m/w/d)",
-      "company": "Roadsurfer",
-      "location": "Hannover",
+      "id": "91d665d9",
+      "title": "Lead QA Engineer - BeReal",
+      "company": "BeReal",
+      "location": "Paris",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/roadsurfer/hannover-camper-quality-condition-inspector-481336",
+      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/lead-qa-engineer-bereal-paris-264446",
       "source": "arbeitnow",
       "date": "2026-12-19",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "regional station management europe"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "474b6378",
-      "title": "Test Engineer für automatisiertes Testing - Digital Key (m/w/d) in Ingolstadt",
-      "company": "Technica Engineering GmbH",
-      "location": "Gaimersheim, Bayern, Germany",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/technica-engineering-gmbh/test-engineer-fur-automatisiertes-testing-digital-key-in-ingolstadt-gaimersheim-253638",
-      "source": "arbeitnow",
-      "date": "2026-12-19",
-      "salary": "",
-      "type": "Experienced, fulltime permanent",
-      "tags": [
-        "functional integration dep. 2026"
+        "bereal"
       ],
       "miss_count": 0
     },
@@ -135,23 +139,6 @@
       "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
       "tags": [
         "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7d870feb",
-      "title": "Ingénieur Assurance Qualité Fournisseurs – Horlogerie (H/F)",
-      "company": "Enova Consulting",
-      "location": "Neuchâtel",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/enova-consulting/ingenieur-assurance-qualite-fournisseurs-horlogerie-h-f-neuchatel-230268",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Contrat à durée indéterminée (unbefristeter arbeitsvertrag), professionnel / expérimenté",
-      "tags": [
-        "quality management"
       ],
       "miss_count": 0
     },
@@ -1668,81 +1655,6 @@
       "source": "hirify",
       "date": "2026-11-20",
       "salary": "USD 130000–155000",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "53404a89",
-      "title": "Content Reviewer - United States",
-      "company": "TELUS Digital",
-      "location": "USA",
-      "remote": true,
-      "country": "US",
-      "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-      "source": "remotive",
-      "date": "2026-11-19",
-      "salary": "$14/hour",
-      "type": "part_time",
-      "tags": [
-        "android",
-        "ios",
-        "social media",
-        "teaching",
-        "ai/ml",
-        "research",
-        "responsive"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6dc9b032",
-      "title": "QA Engineer (Mobile/Web)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1444874-qa-engineer-mobile-web",
-      "source": "hirify",
-      "date": "2026-11-19",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cd9143de",
-      "title": "Senior Software QA Engineer (Mobile Automation)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1440975-senior-mobile-automation-qa",
-      "source": "hirify",
-      "date": "2026-11-19",
-      "salary": "",
       "type": "fulltime",
       "tags": [
         "",
