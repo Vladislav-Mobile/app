@@ -1,25 +1,89 @@
 {
-  "updated_at": "2026-12-20T03:32:10.014161+00:00",
-  "total": 66,
+  "updated_at": "2026-12-20T11:35:41.057595+00:00",
+  "total": 69,
   "jobs": [
     {
-      "id": "9d118029",
-      "title": "Global Head of Technical Regulatory & Quality (CMC, Quality & MDD)",
-      "company": "ICON",
-      "location": "United Kingdom",
-      "remote": true,
+      "id": "a429ec89",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
       "country": "GB",
-      "url": "https://himalayas.app/companies/iconplc/jobs/global-head-of-technical-regulatory-quality-cmc-quality-mdd-3647269371?utm_source=api",
-      "source": "himalayas",
+      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
+      "source": "arbeitnow",
       "date": "2026-12-20",
       "salary": "",
       "type": "",
       "tags": [
-        "director-of-regulatory-affairs",
-        "head-of-regulatory-affairs",
-        "cmc-regulatory-director",
-        "quality-assurance-director",
-        "medical-device-regulatory-director"
+        "messaging development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "615004ad",
+      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
+      "company": "dkbcodefactory",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
+      "source": "arbeitnow",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "technology & infrastructure"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "743a2a08",
+      "title": "(Senior) QA Engineer - Backend (x/f/m)",
+      "company": "dkbcodefactory",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
+      "source": "arbeitnow",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "technology & infrastructure"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "92ac584c",
+      "title": "Security Engineer – Offensive Automation & WAF (m/f/d)",
+      "company": "Auto1Group",
+      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-offensive-automation-waf-hq-berlin-bergmannstr-214bergmannstr-206935",
+      "source": "arbeitnow",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "technology"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e827f310",
+      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
+      "company": "ecosio",
+      "location": "Austria, Germany, Spain, Italy, Hungary, Portugal, Croatia - Remote",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-385146",
+      "source": "arbeitnow",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "messaging development"
       ],
       "miss_count": 0
     },
@@ -71,6 +135,57 @@
       "type": "Full Time",
       "tags": [
         "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "005f29c9",
+      "title": "Senior React Full-stack Developer",
+      "company": "Lemon.io",
+      "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+      "remote": true,
+      "country": "US",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+      "source": "remotive",
+      "date": "2026-12-18",
+      "salary": "",
+      "type": "full_time",
+      "tags": [
+        ".net",
+        "android",
+        "aws",
+        "c++",
+        "fullstack",
+        "golang",
+        "ios",
+        "java",
+        "magento",
+        "node.js",
+        "php",
+        "python",
+        "react",
+        "react js",
+        "ruby/rails",
+        "scala",
+        "security",
+        "shopify",
+        "ui/ux",
+        "wordpress",
+        "blockchain",
+        "ai/ml",
+        "automation",
+        "project management",
+        "react native",
+        "rust",
+        "product management",
+        "electron",
+        "solidity",
+        "typescript ",
+        "angular ",
+        "site reliability",
+        "infrastructure security",
+        "next.js",
+        "infrastructure"
       ],
       "miss_count": 0
     },
@@ -366,40 +481,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "db76ca07",
-      "title": "Senior SDE - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales |",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139002",
-      "source": "remoteok",
-      "date": "2026-12-15",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "programming"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "477795bb",
-      "title": "Lead Engineer - Customer Engineering | Automation Testing - Selenium  | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-lead-engineer-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1138989",
-      "source": "remoteok",
-      "date": "2026-12-15",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "programming"
       ],
       "miss_count": 0
     },
