@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T16:46:23.352697+00:00",
-  "total": 68,
+  "updated_at": "2026-12-20T21:02:53.737636+00:00",
+  "total": 66,
   "jobs": [
     {
       "id": "a429ec89",
@@ -67,27 +67,6 @@
       "type": "",
       "tags": [
         "technology"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d2acccd4",
-      "title": "Senior QA Automation Engineer – RPA & Application Testing (PL9149)",
-      "company": "Paralucent",
-      "location": "India",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/paralucent/jobs/senior-qa-automation-engineer-rpa-application-testing-pl9149?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "qa-automation-engineer",
-        "automation-testing",
-        "rpa-test-engineer",
-        "software-quality-assurance-engineer",
-        "rpa-automation-engineer"
       ],
       "miss_count": 0
     },
@@ -300,31 +279,6 @@
         "banking",
         "rest",
         "insurance"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "80591e0b",
-      "title": "QA Tester (Mobile Games)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1637017-qa-tester-mobile-games",
-      "source": "hirify",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
       ],
       "miss_count": 0
     },
