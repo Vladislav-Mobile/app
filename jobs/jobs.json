@@ -1,104 +1,53 @@
 {
-  "updated_at": "2026-12-20T21:02:53.737636+00:00",
-  "total": 66,
+  "updated_at": "2026-12-21T03:51:28.476932+00:00",
+  "total": 60,
   "jobs": [
     {
-      "id": "a429ec89",
-      "title": "(Senior) Java Test Automation Engineer (m/f/d)",
-      "company": "ecosio",
-      "location": "Austria, Spain, UK, Italy, Hungary, Portugal, Croatia - Remote",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.com/jobs/companies/ecosio/remote-senior-java-test-automation-engineer-195679",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "messaging development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "615004ad",
-      "title": "(Senior) QA Engineer - Mobile (x/f/m)",
-      "company": "dkbcodefactory",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-mobile-berlin-81130",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "technology & infrastructure"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "743a2a08",
-      "title": "(Senior) QA Engineer - Backend (x/f/m)",
-      "company": "dkbcodefactory",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/dkbcodefactory/senior-qa-engineer-backend-berlin-236074",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "technology & infrastructure"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "92ac584c",
-      "title": "Security Engineer – Offensive Automation & WAF (m/f/d)",
-      "company": "Auto1Group",
-      "location": "HQ Berlin - Bergmannstr 214|Bergmannstr",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/auto1group/security-engineer-offensive-automation-waf-hq-berlin-bergmannstr-214bergmannstr-206935",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "technology"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "91d665d9",
-      "title": "Lead QA Engineer - BeReal",
-      "company": "BeReal",
+      "id": "8bd8773c",
+      "title": "Junior Data & Automation Engineer",
+      "company": "Pigment",
       "location": "Paris",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/bereal/lead-qa-engineer-bereal-paris-264446",
+      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
       "source": "arbeitnow",
-      "date": "2026-12-19",
+      "date": "2026-12-21",
       "salary": "",
       "type": "Full Time",
       "tags": [
-        "bereal"
+        "business automation"
       ],
       "miss_count": 0
     },
     {
-      "id": "d5cab0f0",
-      "title": "Cloud QA Engineer",
-      "company": "Clickhouse",
-      "location": "The Netherlands",
+      "id": "94bcbe82",
+      "title": "ABM Operations Manager, AI & Automation",
+      "company": "Relex",
+      "location": "London",
       "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/clickhouse/cloud-qa-engineer-amsterdam-421894",
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/relex/abm-operations-manager-ai-automation-london-248941",
       "source": "arbeitnow",
-      "date": "2026-12-19",
+      "date": "2026-12-20",
       "salary": "",
-      "type": "Full Time",
+      "type": "",
+      "tags": [
+        "demand generation & marketing operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "acaef8a5",
+      "title": "Senior QA Engineer",
+      "company": "Keyloop",
+      "location": "UK (Petersfield)",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
+      "source": "arbeitnow",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "Employee",
       "tags": [
         "engineering"
       ],
@@ -1599,84 +1548,6 @@
       "source": "hirify",
       "date": "2026-11-22",
       "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b36b0483",
-      "title": "QA Automation Engineer, Mobile Games - Freelance",
-      "company": "%hirify_global%",
-      "location": ", ",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1453211-qa-automation-mobile-games",
-      "source": "hirify",
-      "date": "2026-11-20",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "001e083d",
-      "title": "QA Automation Engineer (SDET, Mobile Applications)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1455576-qa-automation-java-selenium",
-      "source": "hirify",
-      "date": "2026-11-20",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0102a4a5",
-      "title": "QA Engineer — Wearables, Mobile & Cloud",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1452209-qa-engineer-wearables-mobile-cloud",
-      "source": "hirify",
-      "date": "2026-11-20",
-      "salary": "USD 130000–155000",
       "type": "fulltime",
       "tags": [
         "",
