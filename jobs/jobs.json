@@ -1,7 +1,60 @@
 {
-  "updated_at": "2026-12-21T03:51:28.476932+00:00",
-  "total": 60,
+  "updated_at": "2026-12-21T14:08:50.687790+00:00",
+  "total": 62,
   "jobs": [
+    {
+      "id": "60287f3d",
+      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
+      "company": "QMH Consulting GmbH",
+      "location": "Berlin",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
+      "source": "arbeitnow",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "tags": [
+        "remote",
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1b0dcde5",
+      "title": "Growth Engineer – Outbound & Data Automation (m/w/d)",
+      "company": "eFLY Marketplace Services GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-301510",
+      "source": "arbeitnow",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "crm",
+        "direct marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "54a82688",
+      "title": "Quality Assurance Technician - THG Manufacturing",
+      "company": "Thehutgroup",
+      "location": "Warrington",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/thehutgroup/quality-assurance-technician-thg-manufacturing-warrington-423712",
+      "source": "arbeitnow",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "thg nutrition manufacturing"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "8bd8773c",
       "title": "Junior Data & Automation Engineer",
@@ -16,6 +69,56 @@
       "type": "Full Time",
       "tags": [
         "business automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6144df16",
+      "title": "QA Engineer (Mobile/Backend)",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1649059-qa-engineer-mobile-backend",
+      "source": "hirify",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "project",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a9bbf335",
+      "title": "Manager, Quality Assurance",
+      "company": "Gilead",
+      "location": "US Only",
+      "remote": true,
+      "country": "WW",
+      "url": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
+      "source": "remoteok",
+      "date": "2026-12-20",
+      "salary": "",
+      "type": "full-time",
+      "tags": [
+        "exec"
       ],
       "miss_count": 0
     },
@@ -118,57 +221,6 @@
       "type": "full-time",
       "tags": [
         "programming"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8d6b5bab",
-      "title": "Ingénieur·e Automation",
-      "company": "cross-ING AG",
-      "location": "Yverdon-les-Bains, Waadt, Schweiz",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cross-ing-ag/ingenieure-automation-yverdon-les-bains-285826",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Entry, fulltime permanent",
-      "tags": [
-        "vaud"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8ca41f4f",
-      "title": "Sales-to-Activation & Process Automation Manager (m/w/d)",
-      "company": "Selise Group AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/selise-group-ag/sales-to-activation-process-automation-manager-zurich-426218",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "process management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "669434b0",
-      "title": "Robotics & Calibration Engineer",
-      "company": "CDDS AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/cdds-ag/robotics-calibration-engineer-zurich-251404",
-      "source": "arbeitnow",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
       ],
       "miss_count": 0
     },
