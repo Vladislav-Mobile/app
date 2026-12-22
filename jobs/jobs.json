@@ -1,7 +1,115 @@
 {
-  "updated_at": "2026-12-22T06:31:02.041184+00:00",
-  "total": 60,
+  "updated_at": "2026-12-22T18:43:02.847754+00:00",
+  "total": 62,
   "jobs": [
+    {
+      "id": "1ef4cbe5",
+      "title": "Hardware/Software Quality Assurance Engineer",
+      "company": "smartmicro",
+      "location": "Braunschweig",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/smartmicro/hardware-software-quality-assurance-engineer-braunschweig-10657",
+      "source": "arbeitnow",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ed34d986",
+      "title": "Team Lead Quality (m/w/d)",
+      "company": "Pure Flavour GmbH",
+      "location": "Oberhaching",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/pure-flavour-gmbh/team-lead-quality-oberhaching-266131",
+      "source": "arbeitnow",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "611a0c43",
+      "title": "Senior QA Engineer",
+      "company": "Moneybox",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
+      "source": "arbeitnow",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "service engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "59bd3632",
+      "title": "AI4ENG Data Quality Analyst",
+      "company": "Mistral.ai",
+      "location": "Paris",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai4eng-data-quality-analyst-paris-7085",
+      "source": "arbeitnow",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "science"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ee907efa",
+      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+      "company": "Itility B.V.",
+      "location": "Werken op afstand",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+      "source": "arbeitnow",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "Mid, fulltime fixed term",
+      "tags": [
+        "software",
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "cf00c4d8",
+      "title": "QA Tester (Mobile Games)",
+      "company": null,
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1656376-qa-tester-mobile-games",
+      "source": "hirify",
+      "date": "2026-12-22",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
     {
       "id": "3382333f",
       "title": "QA Engineer (Web & Mobile)",
@@ -29,22 +137,23 @@
       "miss_count": 0
     },
     {
-      "id": "ffa959a4",
-      "title": "MSR Project - Spanish (Spain) Quality Control",
-      "company": "Welo Global",
-      "location": "Spain",
+      "id": "c1415400",
+      "title": "Operations Analyst-2",
+      "company": "OneForma",
+      "location": "United States",
       "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/welo-global/jobs/msr-project-spanish-spain-quality-control?utm_source=api",
+      "country": "US",
+      "url": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-2?utm_source=api",
       "source": "himalayas",
       "date": "2026-12-22",
       "salary": "",
       "type": "",
       "tags": [
-        "quality-control-specialist",
-        "ai-evaluation-specialist",
-        "search-quality-analyst",
-        "data-validation-specialist"
+        "operations-analyst",
+        "technical-operations-analyst",
+        "risk-operations-analyst",
+        "qa-analyst",
+        "data-analyst"
       ],
       "miss_count": 0
     },
@@ -62,58 +171,6 @@
       "type": "full-time",
       "tags": [
         "product"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2377e6b4",
-      "title": "(Junior) Supplier Quality Engineer (m/w/d)",
-      "company": "Waldemar Link GmbH & Co. KG",
-      "location": "Norderstedt",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/waldemar-link-gmbh-co-kg/junior-supplier-quality-engineer-norderstedt-109355",
-      "source": "arbeitnow",
-      "date": "2026-12-21",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8987e05c",
-      "title": "QA ANALYST H/F",
-      "company": "Edl",
-      "location": "Berre-l'Étang",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/edl/qa-analyst-h-f-berre-letang-468260",
-      "source": "arbeitnow",
-      "date": "2026-12-21",
-      "salary": "",
-      "type": "débutant",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8bd8773c",
-      "title": "Junior Data & Automation Engineer",
-      "company": "Pigment",
-      "location": "Paris",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/pigment/junior-data-automation-engineer-paris-56956",
-      "source": "arbeitnow",
-      "date": "2026-12-21",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "business automation"
       ],
       "miss_count": 0
     },
@@ -1349,33 +1406,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "240e80a5",
-      "title": "Senior Automation QA Engineer (Mobile Games / Unity)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1491434-senior-qa-automation-unity",
-      "source": "hirify",
-      "date": "2026-11-26",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
