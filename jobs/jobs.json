@@ -1,57 +1,95 @@
 {
-  "updated_at": "2026-12-21T14:08:50.687790+00:00",
-  "total": 62,
+  "updated_at": "2026-12-22T00:00:24.086126+00:00",
+  "total": 60,
   "jobs": [
     {
-      "id": "60287f3d",
-      "title": "Berater / Consultant (m/w/d) Managementsysteme & IMS-Einführung (ISO)",
-      "company": "QMH Consulting GmbH",
-      "location": "Berlin",
+      "id": "ddfc8989",
+      "title": "QA Tester: Test Real Apps, Flexible Hours",
+      "company": "Global App Testing",
+      "location": "Croatia",
       "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/qmh-consulting-gmbh/berater-consultant-managementsysteme-ims-einfuhrung-iso-berlin-486500",
-      "source": "arbeitnow",
-      "date": "2026-12-21",
+      "url": "https://himalayas.app/companies/global-app-testing/jobs/qa-tester-test-real-apps-flexible-hours-2410051285?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-22",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "type": "",
       "tags": [
-        "remote",
-        "quality management"
+        "qa-tester",
+        "software-tester",
+        "mobile-app-tester",
+        "crowd-testing-specialist"
       ],
       "miss_count": 0
     },
     {
-      "id": "1b0dcde5",
-      "title": "Growth Engineer – Outbound & Data Automation (m/w/d)",
-      "company": "eFLY Marketplace Services GmbH",
-      "location": "Stuttgart",
+      "id": "2377e6b4",
+      "title": "(Junior) Supplier Quality Engineer (m/w/d)",
+      "company": "Waldemar Link GmbH & Co. KG",
+      "location": "Norderstedt",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/efly-marketplace-services-gmbh/growth-engineer-outbound-data-automation-stuttgart-301510",
+      "url": "https://www.arbeitnow.com/jobs/companies/waldemar-link-gmbh-co-kg/junior-supplier-quality-engineer-norderstedt-109355",
       "source": "arbeitnow",
       "date": "2026-12-21",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "crm",
-        "direct marketing"
+        "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "54a82688",
-      "title": "Quality Assurance Technician - THG Manufacturing",
-      "company": "Thehutgroup",
-      "location": "Warrington",
-      "remote": false,
+      "id": "f8aa1deb",
+      "title": "Working Student (f/m/x) Robot Remote Operator",
+      "company": "Magazino GmbH",
+      "location": "Munich",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/thehutgroup/quality-assurance-technician-thg-manufacturing-warrington-423712",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
       "source": "arbeitnow",
       "date": "2026-12-21",
       "salary": "",
-      "type": "",
+      "type": "Internship, internship, no experience required / student",
       "tags": [
-        "thg nutrition manufacturing"
+        "remote",
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "13bb7e1c",
+      "title": "Werkstudent (w/m/x) Robot Remote Operator",
+      "company": "Magazino GmbH",
+      "location": "Munich",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
+      "source": "arbeitnow",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "Praktikum, internship, hilfstätigkeit / student",
+      "tags": [
+        "remote",
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8987e05c",
+      "title": "QA ANALYST H/F",
+      "company": "Edl",
+      "location": "Berre-l'Étang",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/edl/qa-analyst-h-f-berre-letang-468260",
+      "source": "arbeitnow",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "débutant",
+      "tags": [
+        "quality assurance",
+        "inspection"
       ],
       "miss_count": 0
     },
@@ -106,57 +144,6 @@
       "miss_count": 0
     },
     {
-      "id": "a9bbf335",
-      "title": "Manager, Quality Assurance",
-      "company": "Gilead",
-      "location": "US Only",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-manager-quality-assurance-gilead-1139316",
-      "source": "remoteok",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "exec"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "94bcbe82",
-      "title": "ABM Operations Manager, AI & Automation",
-      "company": "Relex",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/relex/abm-operations-manager-ai-automation-london-248941",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "demand generation & marketing operations"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "acaef8a5",
-      "title": "Senior QA Engineer",
-      "company": "Keyloop",
-      "location": "UK (Petersfield)",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/keyloop/senior-qa-engineer-uk-petersfield-440979",
-      "source": "arbeitnow",
-      "date": "2026-12-20",
-      "salary": "",
-      "type": "Employee",
-      "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "005f29c9",
       "title": "Senior React Full-stack Developer",
       "company": "Lemon.io",
@@ -204,23 +191,6 @@
         "infrastructure security",
         "next.js",
         "infrastructure"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "c38e9bf2",
-      "title": "SDE - Customer Engineering | Automation Testing - Selenium | Pre-sales & Post-sales",
-      "company": "BrowserStack",
-      "location": "Asia",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-sde-customer-engineering-automation-testing-selenium-pre-sales-post-sales-browserstack-1139234",
-      "source": "remoteok",
-      "date": "2026-12-18",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "programming"
       ],
       "miss_count": 0
     },
