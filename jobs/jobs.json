@@ -1,73 +1,180 @@
 {
-  "updated_at": "2026-12-23T13:02:52.393060+00:00",
-  "total": 60,
+  "updated_at": "2026-12-23T22:32:12.486472+00:00",
+  "total": 66,
   "jobs": [
     {
-      "id": "a21cd961",
-      "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
-      "company": "wabcon",
-      "location": "Dresden",
+      "id": "1d6fe69d",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
+      "company": "Cloudfactory",
+      "location": "Germany",
+      "remote": true,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Contract",
+      "tags": [
+        "information technology and services",
+        "operations",
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "58135de5",
+      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
+      "company": "Batch Robotics GmbH",
+      "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
       "source": "arbeitnow",
       "date": "2026-12-23",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
       "tags": [
-        "quality assurance",
-        "inspection"
+        "automation engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "1da7e2df",
-      "title": "Business Automation & AI Manager (all genders)",
-      "company": "Foodji GmbH",
-      "location": "München, Bayern, Deutschland",
+      "id": "29de5ce1",
+      "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität",
+      "company": "Nhas City Chicken (1993)",
+      "location": "Cologne",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-434433",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-cologne-249910",
       "source": "arbeitnow",
       "date": "2026-12-23",
       "salary": "",
-      "type": "Experienced, fulltime permanent",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
       "tags": [
-        "strategy & innovation"
+        "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "391b00c2",
-      "title": "Senior Mobile QA Engineer",
-      "company": "Waracle",
-      "location": "Edinburgh, Scotland, United Kingdom",
+      "id": "1edfb24f",
+      "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität",
+      "company": "Nhas City Chicken (1993)",
+      "location": "Berlin",
       "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-berlin-398084",
       "source": "arbeitnow",
       "date": "2026-12-23",
       "salary": "",
-      "type": "Experienced, contract",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
       "tags": [
-        "qa"
+        "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "d5972fd5",
-      "title": "Finance AI & Automation Analyst",
-      "company": "Experiencegift",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "id": "aeff9db3",
+      "title": "CMM Programmer",
+      "company": "Isembard",
+      "location": "London",
       "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/cmm-programmer-london-325792",
       "source": "arbeitnow",
       "date": "2026-12-23",
       "salary": "",
-      "type": "Mid, fulltime fixed term",
+      "type": "Full Time",
       "tags": [
-        "finance"
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "06b67007",
+      "title": "Supplier Quality Engineer",
+      "company": "Isembard",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/supplier-quality-engineer-london-420926",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4e3bc88f",
+      "title": "Technicien Qualité Produits et Services (QPS) H/F - CDD 12 mois",
+      "company": "OCTÉ",
+      "location": "Migné-Auxances",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/octe/technicien-qualite-produits-et-services-qps-h-f-cdd-12-mois-migne-auxances-429171",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Cdd - contrat à durée déterminée, contract, professionnel / expérimenté",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6b52125e",
+      "title": "Projektmanager:in Category Marketing – AI & Automation",
+      "company": "Brack.Alltron AG",
+      "location": "Mägenwil, Aargau, Schweiz",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/projektmanagerin-category-marketing-ai-automation-magenwil-217328",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Experienced, parttime permanent",
+      "tags": [
+        "commercial growth​"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "c1a01180",
+      "title": "Data Privacy Compliance Specialist",
+      "company": "DeepHealth",
+      "location": "Remote job",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality",
+        "regulatory",
+        "and compliance",
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4a8ed6e7",
+      "title": "Mobile QA Engineer",
+      "company": "Solant",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1666468-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -340,31 +447,6 @@
       "miss_count": 0
     },
     {
-      "id": "f3c467fe",
-      "title": "QA / Test Engineer (Mobile/Web)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1632652-qa-test-engineer-mobile-web",
-      "source": "hirify",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "08767ac0",
       "title": "QA Engineer (Java, Mobile)",
       "company": "KA Selecty",
@@ -389,6 +471,31 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f3c467fe",
+      "title": "QA / Test Engineer (Mobile/Web)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1632652-qa-test-engineer-mobile-web",
+      "source": "hirify",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
         "",
         "",
         "",
