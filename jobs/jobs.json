@@ -1,72 +1,81 @@
 {
-  "updated_at": "2026-12-22T18:43:02.847754+00:00",
-  "total": 62,
+  "updated_at": "2026-12-23T04:41:09.619331+00:00",
+  "total": 61,
   "jobs": [
     {
-      "id": "1ef4cbe5",
-      "title": "Hardware/Software Quality Assurance Engineer",
-      "company": "smartmicro",
-      "location": "Braunschweig",
+      "id": "3bf0e92e",
+      "title": "Senior Quality Control & Supplier Quality Specialist (m/f/d) - Counter",
+      "company": "Quantum-Systems GmbH",
+      "location": "Gilching, Bayern, Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d5972fd5",
+      "title": "Finance AI & Automation Analyst",
+      "company": "Experiencegift",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/experiencegift/finance-ai-automation-analyst-amsterdam-274254",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Mid, fulltime fixed term",
+      "tags": [
+        "finance"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f23baa83",
+      "title": "Strategic Project Manager (ERP automation)",
+      "company": "BLP Digital AG",
+      "location": "Germany",
+      "remote": true,
+      "country": "DE",
+      "url": "https://himalayas.app/companies/blp-digital-ag/jobs/strategic-project-manager-erp-automation-479279498?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "erp-project-manager",
+        "sap-erp-project-manager",
+        "erp-implementation-manager",
+        "erp-program-manager",
+        "strategic-project-manager",
+        "erp-implementation-lead",
+        "erp-it-program-manager",
+        "project-manager",
+        "it-project-manager",
+        "technical-project-manager"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "37cb8682",
+      "title": "Mitarbeiter Qualitätssicherung (m/w/d) – Natürliche Rohstoffe für Food, Feed & Nutrition",
+      "company": "GFIC",
+      "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/smartmicro/hardware-software-quality-assurance-engineer-braunschweig-10657",
+      "url": "https://www.arbeitnow.com/jobs/companies/gfic/mitarbeiter-qualitatssicherung-naturliche-rohstoffe-fur-food-feed-nutrition-munich-159278",
       "source": "arbeitnow",
       "date": "2026-12-22",
       "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ed34d986",
-      "title": "Team Lead Quality (m/w/d)",
-      "company": "Pure Flavour GmbH",
-      "location": "Oberhaching",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/pure-flavour-gmbh/team-lead-quality-oberhaching-266131",
-      "source": "arbeitnow",
-      "date": "2026-12-22",
-      "salary": "",
-      "type": "teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "611a0c43",
-      "title": "Senior QA Engineer",
-      "company": "Moneybox",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/moneybox/senior-qa-engineer-london-97943",
-      "source": "arbeitnow",
-      "date": "2026-12-22",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "service engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "59bd3632",
-      "title": "AI4ENG Data Quality Analyst",
-      "company": "Mistral.ai",
-      "location": "Paris",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/ai4eng-data-quality-analyst-paris-7085",
-      "source": "arbeitnow",
-      "date": "2026-12-22",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "science"
       ],
       "miss_count": 0
     },
@@ -137,23 +146,36 @@
       "miss_count": 0
     },
     {
-      "id": "c1415400",
-      "title": "Operations Analyst-2",
-      "company": "OneForma",
-      "location": "United States",
+      "id": "9957412c",
+      "title": "Senior Product Manager, Clinical Quality",
+      "company": "Reveleer",
+      "location": "US Only",
       "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/oneforma/jobs/operations-analyst-2?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-22",
+      "country": "WW",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-clinical-quality-reveleer-1139383",
+      "source": "remoteok",
+      "date": "2026-12-21",
       "salary": "",
-      "type": "",
+      "type": "full-time",
       "tags": [
-        "operations-analyst",
-        "technical-operations-analyst",
-        "risk-operations-analyst",
-        "qa-analyst",
-        "data-analyst"
+        "product"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "75fe9a7a",
+      "title": "Quality Engineer II",
+      "company": "AllTrails",
+      "location": "US Only",
+      "remote": true,
+      "country": "WW",
+      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+      "source": "remoteok",
+      "date": "2026-12-21",
+      "salary": "",
+      "type": "full-time",
+      "tags": [
+        "programming"
       ],
       "miss_count": 0
     },
@@ -1559,58 +1581,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4c256566",
-      "title": "Middle Mobile QA Engineer (iOS/Android)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1461176-mobile-qa-appium-java-kotlin",
-      "source": "hirify",
-      "date": "2026-11-22",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "f9af1d04",
-      "title": "Middle Mobile QA Engineer",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1461143-middle-mobile-qa-engineer",
-      "source": "hirify",
-      "date": "2026-11-22",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
         "",
         "",
         "",
