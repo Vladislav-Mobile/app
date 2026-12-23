@@ -1,21 +1,56 @@
 {
-  "updated_at": "2026-12-23T04:41:09.619331+00:00",
-  "total": 61,
+  "updated_at": "2026-12-23T13:02:52.393060+00:00",
+  "total": 60,
   "jobs": [
     {
-      "id": "3bf0e92e",
-      "title": "Senior Quality Control & Supplier Quality Specialist (m/f/d) - Counter",
-      "company": "Quantum-Systems GmbH",
-      "location": "Gilching, Bayern, Germany",
+      "id": "a21cd961",
+      "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
+      "company": "wabcon",
+      "location": "Dresden",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/quantum-systems-gmbh/senior-quality-control-supplier-quality-specialist-counter-gilching-141992",
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
       "source": "arbeitnow",
       "date": "2026-12-23",
       "salary": "",
-      "type": "Mid, fulltime permanent",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "supply chain"
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1da7e2df",
+      "title": "Business Automation & AI Manager (all genders)",
+      "company": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-434433",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "strategy & innovation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "391b00c2",
+      "title": "Senior Mobile QA Engineer",
+      "company": "Waracle",
+      "location": "Edinburgh, Scotland, United Kingdom",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/senior-mobile-qa-engineer-edinburgh-354079",
+      "source": "arbeitnow",
+      "date": "2026-12-23",
+      "salary": "",
+      "type": "Experienced, contract",
+      "tags": [
+        "qa"
       ],
       "miss_count": 0
     },
@@ -37,63 +72,28 @@
       "miss_count": 0
     },
     {
-      "id": "f23baa83",
-      "title": "Strategic Project Manager (ERP automation)",
-      "company": "BLP Digital AG",
-      "location": "Germany",
-      "remote": true,
-      "country": "DE",
-      "url": "https://himalayas.app/companies/blp-digital-ag/jobs/strategic-project-manager-erp-automation-479279498?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "erp-project-manager",
-        "sap-erp-project-manager",
-        "erp-implementation-manager",
-        "erp-program-manager",
-        "strategic-project-manager",
-        "erp-implementation-lead",
-        "erp-it-program-manager",
-        "project-manager",
-        "it-project-manager",
-        "technical-project-manager"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "37cb8682",
-      "title": "Mitarbeiter Qualitätssicherung (m/w/d) – Natürliche Rohstoffe für Food, Feed & Nutrition",
-      "company": "GFIC",
-      "location": "Munich",
+      "id": "acadcc27",
+      "title": "Senior QA Engineer (Mobile AI)",
+      "company": "%hirify_global%",
+      "location": "",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/gfic/mitarbeiter-qualitatssicherung-naturliche-rohstoffe-fur-food-feed-nutrition-munich-159278",
-      "source": "arbeitnow",
-      "date": "2026-12-22",
+      "url": "https://hirify.me/vacancies/1665177-senior-qa-engineer-mobile-ai",
+      "source": "hirify",
+      "date": "2026-12-23",
       "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "type": "fulltime",
       "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ee907efa",
-      "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
-      "company": "Itility B.V.",
-      "location": "Werken op afstand",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
-      "source": "arbeitnow",
-      "date": "2026-12-22",
-      "salary": "",
-      "type": "Mid, fulltime fixed term",
-      "tags": [
-        "software",
-        "remote"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -1439,29 +1439,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cb0f116b",
-      "title": "Produktspezialist:in (German-speaking)",
-      "company": "Creative Force ",
-      "location": "Europe, EMEA, Germany, European timezones",
-      "remote": true,
-      "country": "DE",
-      "url": "https://remotive.com/remote-jobs/customer-service/produktspezialist-in-german-speaking-2091212",
-      "source": "remotive",
-      "date": "2026-11-25",
-      "salary": "",
-      "type": "full_time",
-      "tags": [
-        "api",
-        "css",
-        "html",
-        "javascript",
-        "saas",
-        "onboarding",
-        "responsive"
       ],
       "miss_count": 0
     },
