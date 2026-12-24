@@ -1,7 +1,58 @@
 {
-  "updated_at": "2026-12-24T04:46:56.514036+00:00",
-  "total": 62,
+  "updated_at": "2026-12-24T13:11:23.941250+00:00",
+  "total": 63,
   "jobs": [
+    {
+      "id": "91efc16e",
+      "title": "Non-Destructive Testing Technician – Level 2",
+      "company": "The Exploration Company",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "mait"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6c87bfe2",
+      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
+      "company": "Camunda",
+      "location": "Remote",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "finance"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "c0b81e97",
+      "title": "Testing Intern (m/f/d)",
+      "company": "Neuverge Tron",
+      "location": "Munich, Germany",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/testing-intern-munich-240127",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "r&d department"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "0c1a69aa",
       "title": "AI Solutions Engineer, Business Automation (f/m/d)",
@@ -20,95 +71,53 @@
       "miss_count": 0
     },
     {
-      "id": "f2de5b90",
-      "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
-      "company": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "id": "9b3f318a",
+      "title": "Engineering Manager, QE",
+      "company": "Alphasense",
+      "location": "London, Greater London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/engineering-manager-qe-london-greater-london-337839",
       "source": "arbeitnow",
       "date": "2026-12-24",
       "salary": "",
       "type": "",
       "tags": [
-        "industrial automation & robotic applications"
+        "engineering"
       ],
       "miss_count": 0
     },
     {
-      "id": "6c6a188a",
-      "title": "Forward Deployed Engineer for Robotics (m/f/d)",
-      "company": "Agilerobotsse",
-      "location": "Munich, Bavaria",
+      "id": "32c6e372",
+      "title": "Senior Manager International Supplier FSQA",
+      "company": "hellofresh",
+      "location": "Amsterdam",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
+      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-manager-international-supplier-fsqa-amsterdam-117112",
       "source": "arbeitnow",
       "date": "2026-12-24",
       "salary": "",
       "type": "",
       "tags": [
-        "applied automation intelligence"
+        "food safety and quality"
       ],
       "miss_count": 0
     },
     {
-      "id": "dd6e207c",
-      "title": "Japanese > Korean Lyric Translation Reviewer",
-      "company": "Welocalize",
-      "location": "China",
-      "remote": true,
+      "id": "54b71a29",
+      "title": "Manager, Quality Assurance Operations",
+      "company": "Bridgebio",
+      "location": "",
+      "remote": false,
       "country": "WW",
-      "url": "https://himalayas.app/companies/welocalize/jobs/japanese-korean-lyric-translation-reviewer?utm_source=api",
-      "source": "himalayas",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/manager-quality-assurance-operations-1460",
+      "source": "arbeitnow",
       "date": "2026-12-24",
       "salary": "",
       "type": "",
       "tags": [
-        "translation-reviewer",
-        "lyric-translation-specialist",
-        "translation-quality-reviewer",
-        "japanese-translator",
-        "translator",
-        "translation",
-        "localization-specialist"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1d6fe69d",
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "company": "Cloudfactory",
-      "location": "Germany",
-      "remote": true,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-germany-351736",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Contract",
-      "tags": [
-        "information technology and services",
-        "operations",
-        "remote"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6b52125e",
-      "title": "Projektmanager:in Category Marketing – AI & Automation",
-      "company": "Brack.Alltron AG",
-      "location": "Mägenwil, Aargau, Schweiz",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/projektmanagerin-category-marketing-ai-automation-magenwil-217328",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Experienced, parttime permanent",
-      "tags": [
-        "commercial growth​"
+        "gmp qa"
       ],
       "miss_count": 0
     },
