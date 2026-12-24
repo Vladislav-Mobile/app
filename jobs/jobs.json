@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-24T13:11:23.941250+00:00",
-  "total": 63,
+  "updated_at": "2026-12-24T22:27:37.702106+00:00",
+  "total": 64,
   "jobs": [
     {
       "id": "91efc16e",
@@ -54,36 +54,21 @@
       "miss_count": 0
     },
     {
-      "id": "0c1a69aa",
-      "title": "AI Solutions Engineer, Business Automation (f/m/d)",
-      "company": "isaraerospace",
-      "location": "Parsdorf, Bavaria",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305",
+      "id": "5f507438",
+      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
+      "company": "Cloudfactory",
+      "location": "France",
+      "remote": true,
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
       "source": "arbeitnow",
       "date": "2026-12-24",
       "salary": "",
-      "type": "",
+      "type": "Contract",
       "tags": [
-        "ai & data transformation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "9b3f318a",
-      "title": "Engineering Manager, QE",
-      "company": "Alphasense",
-      "location": "London, Greater London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/alphasense/engineering-manager-qe-london-greater-london-337839",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "engineering"
+        "information technology and services",
+        "operations",
+        "remote"
       ],
       "miss_count": 0
     },
@@ -118,6 +103,53 @@
       "type": "",
       "tags": [
         "gmp qa"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5fc90b38",
+      "title": "QA Functional Engineer (Mobile Applications)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1671808-qa-functional-mobile-engineer",
+      "source": "hirify",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "b3b6830e",
+      "title": "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
+      "company": "TJX",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/tjx/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "threat-analyst",
+        "cyber-threat-analyst",
+        "red-team-operator",
+        "security-testing-engineer",
+        "offensive-security-engineer"
       ],
       "miss_count": 0
     },
