@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-23T22:32:12.486472+00:00",
-  "total": 66,
+  "updated_at": "2026-12-24T04:46:56.514036+00:00",
+  "total": 62,
   "jobs": [
+    {
+      "id": "0c1a69aa",
+      "title": "AI Solutions Engineer, Business Automation (f/m/d)",
+      "company": "isaraerospace",
+      "location": "Parsdorf, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/ai-solutions-engineer-business-automation-parsdorf-bavaria-464305",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "ai & data transformation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f2de5b90",
+      "title": "Product Engineer (m/f/d) @Krause Automation Bremen",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/product-engineer-at-krause-automation-bremen-munich-bavaria-247386",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "industrial automation & robotic applications"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6c6a188a",
+      "title": "Forward Deployed Engineer for Robotics (m/f/d)",
+      "company": "Agilerobotsse",
+      "location": "Munich, Bavaria",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/agilerobotsse/forward-deployed-engineer-for-robotics-munich-bavaria-97857",
+      "source": "arbeitnow",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "applied automation intelligence"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "dd6e207c",
+      "title": "Japanese > Korean Lyric Translation Reviewer",
+      "company": "Welocalize",
+      "location": "China",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/welocalize/jobs/japanese-korean-lyric-translation-reviewer?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-24",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "translation-reviewer",
+        "lyric-translation-specialist",
+        "translation-quality-reviewer",
+        "japanese-translator",
+        "translator",
+        "translation",
+        "localization-specialist"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "1d6fe69d",
       "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
@@ -18,108 +92,6 @@
         "information technology and services",
         "operations",
         "remote"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "58135de5",
-      "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
-      "company": "Batch Robotics GmbH",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "29de5ce1",
-      "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität",
-      "company": "Nhas City Chicken (1993)",
-      "location": "Cologne",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-cologne-249910",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1edfb24f",
-      "title": "Feel-Good-Manager (m/w/d) – Geschmack & Produktqualität",
-      "company": "Nhas City Chicken (1993)",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/nhas-city-chicken-1993/feel-good-manager-geschmack-produktqualitat-berlin-398084",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "aeff9db3",
-      "title": "CMM Programmer",
-      "company": "Isembard",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/cmm-programmer-london-325792",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "06b67007",
-      "title": "Supplier Quality Engineer",
-      "company": "Isembard",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/supplier-quality-engineer-london-420926",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4e3bc88f",
-      "title": "Technicien Qualité Produits et Services (QPS) H/F - CDD 12 mois",
-      "company": "OCTÉ",
-      "location": "Migné-Auxances",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/octe/technicien-qualite-produits-et-services-qps-h-f-cdd-12-mois-migne-auxances-429171",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Cdd - contrat à durée déterminée, contract, professionnel / expérimenté",
-      "tags": [
-        "quality management"
       ],
       "miss_count": 0
     },
@@ -1617,54 +1589,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a832f024",
-      "title": "QA Engineer (Mobile Games)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1465247-qa-engineer-mobile-games",
-      "source": "hirify",
-      "date": "2026-11-23",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "930331ea",
-      "title": "QA Engineer (Mobile)",
-      "company": "%hirify_global%",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1462583-mobile-qa-engineer-automation",
-      "source": "hirify",
-      "date": "2026-11-23",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
