@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-24T22:27:37.702106+00:00",
-  "total": 64,
+  "updated_at": "2026-12-25T04:31:24.194022+00:00",
+  "total": 63,
   "jobs": [
+    {
+      "id": "d1e36147",
+      "title": "Senior Manager, Product Compliance",
+      "company": "Lovehoney Group",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-manager-product-compliance-berlin-112471",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Full time",
+      "tags": [
+        "56.1. quality global"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8b71b884",
+      "title": "Senior Manager, Product Compliance",
+      "company": "Lovehoney Group",
+      "location": "Bath",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovehoney-group/senior-manager-product-compliance-bath-148130",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Full time",
+      "tags": [
+        "56.1. quality global"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a8329fe3",
+      "title": "Senior Agentic Consultant",
+      "company": "Description Ciklum",
+      "location": "Poland",
+      "remote": true,
+      "country": "PL",
+      "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-consultant?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "agentic-consultant",
+        "automation-consultant",
+        "ai-consultant",
+        "digital-transformation-consultant"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "91efc16e",
       "title": "Non-Destructive Testing Technician – Level 2",
@@ -37,19 +91,20 @@
       "miss_count": 0
     },
     {
-      "id": "c0b81e97",
-      "title": "Testing Intern (m/f/d)",
-      "company": "Neuverge Tron",
-      "location": "Munich, Germany",
+      "id": "7bfed210",
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "company": "Exotec",
+      "location": "Lille, France",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/testing-intern-munich-240127",
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-60297",
       "source": "arbeitnow",
       "date": "2026-12-24",
       "salary": "",
-      "type": "Full Time",
+      "type": "Full time, director",
       "tags": [
-        "r&d department"
+        "supply chain",
+        "industrial automation"
       ],
       "miss_count": 0
     },
@@ -129,47 +184,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b3b6830e",
-      "title": "Senior Staff Cybersecurity Threat Analyst - Threat Actor Emulation",
-      "company": "TJX",
-      "location": "United States",
-      "remote": true,
-      "country": "US",
-      "url": "https://himalayas.app/companies/tjx/jobs/senior-staff-cybersecurity-threat-analyst-threat-actor-emulation?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "threat-analyst",
-        "cyber-threat-analyst",
-        "red-team-operator",
-        "security-testing-engineer",
-        "offensive-security-engineer"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "c1a01180",
-      "title": "Data Privacy Compliance Specialist",
-      "company": "DeepHealth",
-      "location": "Remote job",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/deephealth/remote-data-privacy-compliance-specialist-amsterdam-rotterdam-394144",
-      "source": "arbeitnow",
-      "date": "2026-12-23",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "quality",
-        "regulatory",
-        "and compliance",
-        "remote"
       ],
       "miss_count": 0
     },
@@ -1575,57 +1589,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "56e43ec7",
-      "title": "WordPress Theme & Plugin Developer",
-      "company": "Steward Web Development",
-      "location": "Americas, LATAM, Canada, USA timezones",
-      "remote": true,
-      "country": "US",
-      "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-      "source": "remotive",
-      "date": "2026-11-24",
-      "salary": "$57K - $67K",
-      "type": "contract",
-      "tags": [
-        "fullstack",
-        "wordpress",
-        "oop",
-        "themes"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "beea50db",
-      "title": "Mobile QA Automation Engineer / SDET (AI-First, Crypto / Fintech)",
-      "company": "%hirify_global%",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1473372-mobile-qa-sdet-crypto-fintech",
-      "source": "hirify",
-      "date": "2026-11-24",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
         "",
         "",
         "",
