@@ -1,72 +1,107 @@
 {
-  "updated_at": "2026-12-25T13:00:02.858314+00:00",
-  "total": 57,
+  "updated_at": "2026-12-25T22:26:46.218737+00:00",
+  "total": 58,
   "jobs": [
     {
-      "id": "d1e36147",
-      "title": "Senior Manager, Product Compliance",
-      "company": "Lovehoney Group",
-      "location": "Berlin",
+      "id": "7e8fb8d3",
+      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
+      "company": "Teampicnic",
+      "location": "Falkensee, Brandenburg",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/lovehoney-group/senior-manager-product-compliance-berlin-112471",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Full time",
-      "tags": [
-        "56.1. quality global"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e4669e83",
-      "title": "Mobile Penetration Tester - Contract (Inside IR35)",
-      "company": "Waracle",
-      "location": "London, England, United Kingdom",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/mobile-penetration-tester-contract-inside-ir35-london-107191",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Experienced, contract",
-      "tags": [
-        "mobile and fullstack"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "034d840c",
-      "title": "Senior Medical Device Complaints Specialist",
-      "company": "Sharkninjaoperatingllc",
-      "location": "Battersea Power Station",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-medical-device-complaints-specialist-battersea-power-station-229102",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-falkensee-brandenburg-152231",
       "source": "arbeitnow",
       "date": "2026-12-25",
       "salary": "",
       "type": "",
       "tags": [
-        "16300 - quality medical"
+        "operations"
       ],
       "miss_count": 0
     },
     {
-      "id": "32c6e372",
-      "title": "Senior Manager International Supplier FSQA",
-      "company": "hellofresh",
-      "location": "Amsterdam",
+      "id": "7d9b3401",
+      "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
+      "company": "Teampicnic",
+      "location": "Berlin, Berlin",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-manager-international-supplier-fsqa-amsterdam-117112",
+      "url": "https://www.arbeitnow.com/jobs/companies/teampicnic/teamleiter-automation-instandhaltung-berlin-berlin-417918",
       "source": "arbeitnow",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "salary": "",
       "type": "",
       "tags": [
-        "food safety and quality"
+        "operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "45fafc29",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "20edc5cd",
+      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
+      "company": "MY Humancapital GmbH",
+      "location": "Aachen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-202045",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f14bb5d8",
+      "title": "RAMS-Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-106977",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8d57654a",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-177472",
+      "source": "arbeitnow",
+      "date": "2026-12-25",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "automation engineering"
       ],
       "miss_count": 0
     },
@@ -1453,34 +1488,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7417f72c",
-      "title": "QA Engineer (Mobile)",
-      "company": "Solant",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1482732-qa-engineer-mobile",
-      "source": "hirify",
-      "date": "2026-11-25",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
