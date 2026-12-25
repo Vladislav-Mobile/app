@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T04:31:24.194022+00:00",
-  "total": 63,
+  "updated_at": "2026-12-25T13:00:02.858314+00:00",
+  "total": 57,
   "jobs": [
     {
       "id": "d1e36147",
@@ -20,110 +20,36 @@
       "miss_count": 0
     },
     {
-      "id": "8b71b884",
-      "title": "Senior Manager, Product Compliance",
-      "company": "Lovehoney Group",
-      "location": "Bath",
+      "id": "e4669e83",
+      "title": "Mobile Penetration Tester - Contract (Inside IR35)",
+      "company": "Waracle",
+      "location": "London, England, United Kingdom",
       "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/lovehoney-group/senior-manager-product-compliance-bath-148130",
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/waracle/mobile-penetration-tester-contract-inside-ir35-london-107191",
       "source": "arbeitnow",
       "date": "2026-12-25",
       "salary": "",
-      "type": "Full time",
+      "type": "Experienced, contract",
       "tags": [
-        "56.1. quality global"
+        "mobile and fullstack"
       ],
       "miss_count": 0
     },
     {
-      "id": "a8329fe3",
-      "title": "Senior Agentic Consultant",
-      "company": "Description Ciklum",
-      "location": "Poland",
-      "remote": true,
-      "country": "PL",
-      "url": "https://himalayas.app/companies/description-ciklum/jobs/senior-agentic-consultant?utm_source=api",
-      "source": "himalayas",
+      "id": "034d840c",
+      "title": "Senior Medical Device Complaints Specialist",
+      "company": "Sharkninjaoperatingllc",
+      "location": "Battersea Power Station",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/sharkninjaoperatingllc/senior-medical-device-complaints-specialist-battersea-power-station-229102",
+      "source": "arbeitnow",
       "date": "2026-12-25",
       "salary": "",
       "type": "",
       "tags": [
-        "agentic-consultant",
-        "automation-consultant",
-        "ai-consultant",
-        "digital-transformation-consultant"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "91efc16e",
-      "title": "Non-Destructive Testing Technician – Level 2",
-      "company": "The Exploration Company",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/non-destructive-testing-technician-level-2-munich-182359",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "mait"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "6c87bfe2",
-      "title": "Senior Architect, Enterprise Agentic Automation (Delivery, Solution & Process Re-Design)",
-      "company": "Camunda",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-architect-enterprise-agentic-automation-delivery-solution-process-re-design-247146",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "finance"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7bfed210",
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "company": "Exotec",
-      "location": "Lille, France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-60297",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "Full time, director",
-      "tags": [
-        "supply chain",
-        "industrial automation"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5f507438",
-      "title": "AI Translation Quality Reviewer - French & Italian (Independent Contractor)",
-      "company": "Cloudfactory",
-      "location": "France",
-      "remote": true,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/cloudfactory/remote-ai-translation-quality-reviewer-french-italian-independent-contractor-france-356286",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "Contract",
-      "tags": [
-        "information technology and services",
-        "operations",
-        "remote"
+        "16300 - quality medical"
       ],
       "miss_count": 0
     },
@@ -141,23 +67,6 @@
       "type": "",
       "tags": [
         "food safety and quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "54b71a29",
-      "title": "Manager, Quality Assurance Operations",
-      "company": "Bridgebio",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/manager-quality-assurance-operations-1460",
-      "source": "arbeitnow",
-      "date": "2026-12-24",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "gmp qa"
       ],
       "miss_count": 0
     },
@@ -310,23 +219,6 @@
       "type": "full-time",
       "tags": [
         "programming"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "00100477",
-      "title": "Sr. Automation QA Engineer",
-      "company": "Thomson Reuters",
-      "location": "US Only",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-      "source": "remoteok",
-      "date": "2026-12-21",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "product"
       ],
       "miss_count": 0
     },
