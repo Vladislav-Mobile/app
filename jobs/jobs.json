@@ -1,46 +1,7 @@
 {
-  "updated_at": "2026-12-26T04:29:20.350493+00:00",
-  "total": 59,
+  "updated_at": "2026-12-26T12:22:24.607164+00:00",
+  "total": 55,
   "jobs": [
-    {
-      "id": "0dd1074d",
-      "title": "SDET - Automation",
-      "company": "Refold AI",
-      "location": "India",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/refold-ai/jobs/sdet-automation?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-26",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "sdet",
-        "sdet-engineer",
-        "software-engineer-in-test",
-        "qa-automation-engineer"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "3b6b7ea4",
-      "title": "Part Time QA Tester",
-      "company": "Brazino777",
-      "location": "Costa Rica",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/brazino777/jobs/part-time-qa-tester-624044766?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-26",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "qa-tester",
-        "software-tester",
-        "game-tester"
-      ],
-      "miss_count": 0
-    },
     {
       "id": "7e8fb8d3",
       "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
@@ -107,40 +68,6 @@
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "f14bb5d8",
-      "title": "RAMS-Manager (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Bonn",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-106977",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8d57654a",
-      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-177472",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "automation engineering"
       ],
       "miss_count": 0
     },
