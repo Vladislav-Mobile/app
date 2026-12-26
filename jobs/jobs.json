@@ -1,7 +1,78 @@
 {
-  "updated_at": "2026-12-26T12:22:24.607164+00:00",
-  "total": 55,
+  "updated_at": "2026-12-26T21:21:06.635370+00:00",
+  "total": 57,
   "jobs": [
+    {
+      "id": "0e02dee9",
+      "title": "AI & Automation Lead (f/m/x)",
+      "company": "Lemon Markets",
+      "location": "Berlin (Hybrid)",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
+      "source": "arbeitnow",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "375ed0be",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
+      "source": "arbeitnow",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "7156506c",
+      "title": "Senior Software Engineer (Quality Engineering)",
+      "company": "Thought Machine",
+      "location": "United Kingdom, London",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/thought-machine/senior-software-engineer-quality-engineering-london-382301",
+      "source": "arbeitnow",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8ecd19d7",
+      "title": "Senior Software QA Tester - Contingent",
+      "company": "Aretum",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/aretum/jobs/senior-software-qa-tester-contingent?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "software-qa-tester",
+        "qa-engineer",
+        "test-engineer",
+        "software-quality-engineer"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "7e8fb8d3",
       "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
@@ -33,41 +104,6 @@
       "type": "",
       "tags": [
         "operations"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "45fafc29",
-      "title": "Software Tester (m/w/d)",
-      "company": "MY Humancapital GmbH",
-      "location": "Munich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-80317",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "20edc5cd",
-      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
-      "company": "MY Humancapital GmbH",
-      "location": "Aachen",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-202045",
-      "source": "arbeitnow",
-      "date": "2026-12-25",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
       ],
       "miss_count": 0
     },
