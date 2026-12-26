@@ -1,7 +1,46 @@
 {
-  "updated_at": "2026-12-25T22:26:46.218737+00:00",
-  "total": 58,
+  "updated_at": "2026-12-26T04:29:20.350493+00:00",
+  "total": 59,
   "jobs": [
+    {
+      "id": "0dd1074d",
+      "title": "SDET - Automation",
+      "company": "Refold AI",
+      "location": "India",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/refold-ai/jobs/sdet-automation?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "sdet",
+        "sdet-engineer",
+        "software-engineer-in-test",
+        "qa-automation-engineer"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3b6b7ea4",
+      "title": "Part Time QA Tester",
+      "company": "Brazino777",
+      "location": "Costa Rica",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/brazino777/jobs/part-time-qa-tester-624044766?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-26",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "qa-tester",
+        "software-tester",
+        "game-tester"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "7e8fb8d3",
       "title": "Teamleiter (m/w/d) - Automation & Instandhaltung",
@@ -237,23 +276,6 @@
       "type": "full-time",
       "tags": [
         "product"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "75fe9a7a",
-      "title": "Quality Engineer II",
-      "company": "AllTrails",
-      "location": "US Only",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
-      "source": "remoteok",
-      "date": "2026-12-21",
-      "salary": "",
-      "type": "full-time",
-      "tags": [
-        "programming"
       ],
       "miss_count": 0
     },
