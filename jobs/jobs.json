@@ -1,7 +1,75 @@
 {
-  "updated_at": "2026-12-27T04:09:17.412196+00:00",
-  "total": 54,
+  "updated_at": "2026-12-27T12:37:27.271017+00:00",
+  "total": 56,
   "jobs": [
+    {
+      "id": "05ac7ba4",
+      "title": "Supply Chain Analyst (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522",
+      "source": "arbeitnow",
+      "date": "2026-12-27",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "203a13df",
+      "title": "Supply Chain Analyst (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879",
+      "source": "arbeitnow",
+      "date": "2026-12-27",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f2198ae3",
+      "title": "CMM-Programmierer (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmierer-hamburg-313222",
+      "source": "arbeitnow",
+      "date": "2026-12-27",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "69efecce",
+      "title": "CMM Programmer (m/w/d)",
+      "company": "Isembard",
+      "location": "Hamburg",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmer-hamburg-174400",
+      "source": "arbeitnow",
+      "date": "2026-12-27",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "quality and supply chain"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "d0858c9c",
       "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
@@ -33,27 +101,6 @@
       "type": "Full-time",
       "tags": [
         "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a0879b89",
-      "title": "Supplier Compliance Manager (Homebased, GB)",
-      "company": "Premier Foods",
-      "location": "United Kingdom",
-      "remote": true,
-      "country": "GB",
-      "url": "https://himalayas.app/companies/premier-foods/jobs/supplier-compliance-manager-homebased-gb?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "supplier-compliance",
-        "compliance-manager",
-        "supplier-quality-manager",
-        "technical-compliance-manager",
-        "food-safety-compliance-specialist"
       ],
       "miss_count": 0
     },
@@ -411,24 +458,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "7b81e28c",
-      "title": "Компетенция: QA JAVA mobile",
-      "company": "",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://t.me/qa_jobs/263238",
-      "source": "telegram",
-      "date": "2026-12-17",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "mobile",
-        "qa"
       ],
       "miss_count": 0
     },
