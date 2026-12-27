@@ -1,140 +1,32 @@
 {
-  "updated_at": "2026-12-27T12:37:27.271017+00:00",
-  "total": 56,
+  "updated_at": "2026-12-27T21:51:37.563525+00:00",
+  "total": 49,
   "jobs": [
     {
-      "id": "05ac7ba4",
-      "title": "Supply Chain Analyst (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-34522",
-      "source": "arbeitnow",
+      "id": "6c98772f",
+      "title": "Senior Engineer (5541)",
+      "company": "Gateway Ventures, Inc.",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/gateway-ventures-inc/jobs/senior-engineer-5541?utm_source=api",
+      "source": "himalayas",
       "date": "2026-12-27",
       "salary": "",
-      "type": "Full Time",
+      "type": "",
       "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "203a13df",
-      "title": "Supply Chain Analyst (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/supply-chain-analyst-hamburg-158879",
-      "source": "arbeitnow",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "f2198ae3",
-      "title": "CMM-Programmierer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmierer-hamburg-313222",
-      "source": "arbeitnow",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "69efecce",
-      "title": "CMM Programmer (m/w/d)",
-      "company": "Isembard",
-      "location": "Hamburg",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/isembard/cmm-programmer-hamburg-174400",
-      "source": "arbeitnow",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "quality and supply chain"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d0858c9c",
-      "title": "Mitarbeiter Prozess- und Qualitätsmanagement (m/w/d)",
-      "company": "FLC-GROUP",
-      "location": "Essen",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/flc-group/mitarbeiter-prozess-und-qualitatsmanagement-essen-112123",
-      "source": "arbeitnow",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "c84234d7",
-      "title": "Senior Quality Engineer",
-      "company": "Hypersonica",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hypersonica/senior-quality-engineer-london-461917",
-      "source": "arbeitnow",
-      "date": "2026-12-27",
-      "salary": "",
-      "type": "Full-time",
-      "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0e02dee9",
-      "title": "AI & Automation Lead (f/m/x)",
-      "company": "Lemon Markets",
-      "location": "Berlin (Hybrid)",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/lemon-markets/ai-automation-lead-berlin-32766",
-      "source": "arbeitnow",
-      "date": "2026-12-26",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "375ed0be",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-25917",
-      "source": "arbeitnow",
-      "date": "2026-12-26",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "quality"
+        "quality-assurance",
+        "quality-engineering",
+        "logistics-engineer",
+        "engineering",
+        "project-engineer",
+        "technical-engineer",
+        "quality-engineer",
+        "engineer",
+        "staff-engineer",
+        "lead-engineer",
+        "lead-engineering",
+        "principal-engineer"
       ],
       "miss_count": 0
     },
