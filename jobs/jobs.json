@@ -1,7 +1,24 @@
 {
-  "updated_at": "2026-12-29T14:29:40.829284+00:00",
-  "total": 50,
+  "updated_at": "2026-12-29T23:01:45.319307+00:00",
+  "total": 53,
   "jobs": [
+    {
+      "id": "c6220dbe",
+      "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
+      "company": "NOVAPAC Verpackungsmaschinen GmbH",
+      "location": "Wangen im Allgäu",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/novapac-verpackungsmaschinen-gmbh/sps-programmierer-steuerungstechniker-wangen-im-allgau-379598",
+      "source": "arbeitnow",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "29f06278",
       "title": "Data Protection & Quality Management Officer",
@@ -54,19 +71,19 @@
       "miss_count": 0
     },
     {
-      "id": "d49a13be",
-      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
-      "company": "Enpal",
-      "location": "Berlin",
+      "id": "addefea0",
+      "title": "Senior Quality Systems Engineer, United Kingdom",
+      "company": "Andurilindustries",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/andurilindustries/senior-quality-systems-engineer-united-kingdom-london-124501",
       "source": "arbeitnow",
       "date": "2026-12-29",
       "salary": "",
-      "type": "Intern",
+      "type": "",
       "tags": [
-        "installation pv"
+        "quality reliability & system safety : quality engineering : quality systems engineering"
       ],
       "miss_count": 0
     },
@@ -84,6 +101,31 @@
       "type": "Cdd (contrat à durée déterminée), contract, débutant",
       "tags": [
         "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "228a671e",
+      "title": "Mobile QA Automation Engineer",
+      "company": "%hirify_global%",
+      "location": ", ",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1681043-mobile-qa-automation-engineer",
+      "source": "hirify",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -403,6 +445,32 @@
         "",
         "",
         "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "80591e0b",
+      "title": "QA Tester (Mobile Games)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1637017-qa-tester-mobile-games",
+      "source": "hirify",
+      "date": "2026-12-17",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
         "",
         "",
         "",
