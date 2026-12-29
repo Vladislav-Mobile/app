@@ -1,7 +1,58 @@
 {
-  "updated_at": "2026-12-29T01:27:41.252067+00:00",
+  "updated_at": "2026-12-29T14:29:40.829284+00:00",
   "total": 50,
   "jobs": [
+    {
+      "id": "29f06278",
+      "title": "Data Protection & Quality Management Officer",
+      "company": "orcristtechnologies",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/orcristtechnologies/data-protection-quality-management-officer-222873",
+      "source": "arbeitnow",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "internal it"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2b335bc4",
+      "title": "Manufacturing & Quality Engineer – AI & Automation (m/w/d)",
+      "company": "Probatix Health GmbH",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/manufacturing-quality-engineer-ai-automation-berlin-94158",
+      "source": "arbeitnow",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8c4d0878",
+      "title": "SPS Programmierer",
+      "company": "EHATEC GmbH",
+      "location": "Bad Friedrichshall",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
+      "source": "arbeitnow",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "d49a13be",
       "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
@@ -20,59 +71,70 @@
       "miss_count": 0
     },
     {
-      "id": "13999b17",
-      "title": "Especialista de Governança e Qualidade de Informações Regulatórias",
-      "company": "Asaas",
-      "location": "Brazil",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/asaas/jobs/especialista-de-governanca-e-qualidade-de-informacoes-regulatorias?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-29",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "regulatory-reporting-specialist",
-        "data-governance-specialist",
-        "data-quality-specialist",
-        "regulatory-compliance-specialist"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "3bbb3c3c",
-      "title": "[Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil",
-      "company": "CI&T",
-      "location": "Brazil",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/ci-t/jobs/job-33172-senior-sdet-full-stack-salesforce-brazil?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-29",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "software-engineer-in-test",
-        "quality-engineer",
-        "qa-engineer",
-        "test-engineer"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ab5cff73",
-      "title": "Business Automation & AI Manager (all genders)",
-      "company": "Foodji GmbH",
-      "location": "München, Bayern, Deutschland",
+      "id": "385f71aa",
+      "title": "Auditeur préleveur (H/F) en restauration collective",
+      "company": "IFBM et Qualtech Groupe",
+      "location": "Lille",
       "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-190339",
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ifbm-et-qualtech-groupe/auditeur-preleveur-h-f-en-restauration-collective-lille-374204",
       "source": "arbeitnow",
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "salary": "",
-      "type": "Experienced, fulltime permanent",
+      "type": "Cdd (contrat à durée déterminée), contract, débutant",
       "tags": [
-        "strategy & innovation"
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "2b9b6ad2",
+      "title": "QA Engineer Feature Pod (Mobile/Web)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1680828-qa-engineer-mobile-web",
+      "source": "hirify",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "f913462f",
+      "title": "Mobile QA Fullstack Java",
+      "company": "Орбита",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1680398-mobile-qa-fullstack-java",
+      "source": "hirify",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -435,26 +497,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "0318dbe9",
-      "title": "QA (мобильные приложения)",
-      "company": null,
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1618178-qa-mobilnye-prilozeniia",
-      "source": "hirify",
-      "date": "2026-12-15",
-      "salary": "",
-      "type": "parttime",
-      "tags": [
         "",
         "",
         "",
@@ -1140,35 +1182,6 @@
       "miss_count": 0
     },
     {
-      "id": "4e9c2105",
-      "title": "QA Automation Engineer (Mobile & Web)",
-      "company": "Xmethod.de",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1510891-qa-automation-engineer-mobile-web",
-      "source": "hirify",
-      "date": "2026-11-30",
-      "salary": "",
-      "type": "project",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "b5cf534d",
       "title": "QA Automation Engineer (Mobile)",
       "company": "%hirify_global%",
@@ -1182,31 +1195,6 @@
       "type": "fulltime",
       "tags": [
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "af3b35f4",
-      "title": "QA Analyst (Mobile)",
-      "company": "Rapptr Labs",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1507463-qa-analyst-mobile",
-      "source": "hirify",
-      "date": "2026-11-30",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
