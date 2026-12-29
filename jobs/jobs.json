@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-28T15:30:26.272283+00:00",
-  "total": 45,
+  "updated_at": "2026-12-29T01:27:41.252067+00:00",
+  "total": 50,
   "jobs": [
+    {
+      "id": "d49a13be",
+      "title": "Intern – Automation, AI & Data Analytics (w/m/d)",
+      "company": "Enpal",
+      "location": "Berlin",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/enpal/intern-automation-ai-data-analytics-berlin-400764",
+      "source": "arbeitnow",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "Intern",
+      "tags": [
+        "installation pv"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "13999b17",
+      "title": "Especialista de Governança e Qualidade de Informações Regulatórias",
+      "company": "Asaas",
+      "location": "Brazil",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/asaas/jobs/especialista-de-governanca-e-qualidade-de-informacoes-regulatorias?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "regulatory-reporting-specialist",
+        "data-governance-specialist",
+        "data-quality-specialist",
+        "regulatory-compliance-specialist"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "3bbb3c3c",
+      "title": "[Job - 33172] Senior SDET (Full Stack & Salesforce), Brazil",
+      "company": "CI&T",
+      "location": "Brazil",
+      "remote": true,
+      "country": "WW",
+      "url": "https://himalayas.app/companies/ci-t/jobs/job-33172-senior-sdet-full-stack-salesforce-brazil?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-29",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "software-engineer-in-test",
+        "quality-engineer",
+        "qa-engineer",
+        "test-engineer"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ab5cff73",
+      "title": "Business Automation & AI Manager (all genders)",
+      "company": "Foodji GmbH",
+      "location": "München, Bayern, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/foodji-gmbh/business-automation-ai-manager-all-genders-munchen-190339",
+      "source": "arbeitnow",
+      "date": "2026-12-28",
+      "salary": "",
+      "type": "Experienced, fulltime permanent",
+      "tags": [
+        "strategy & innovation"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "d02fb9db",
       "title": "Automation Engineer / SPS-Programmierer",
@@ -16,6 +90,34 @@
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "e869ecfe",
+      "title": "Customer Support & QA Specialist (Mobile and Web Apps)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1677817-customer-support-qa-specialist",
+      "source": "hirify",
+      "date": "2026-12-28",
+      "salary": "",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
