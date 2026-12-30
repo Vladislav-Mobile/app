@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-29T23:01:45.319307+00:00",
-  "total": 53,
+  "updated_at": "2026-12-30T04:50:25.498838+00:00",
+  "total": 51,
   "jobs": [
+    {
+      "id": "d385b530",
+      "title": "Planning Director - Warehouse Robotics & Automation",
+      "company": "Exotec",
+      "location": "Lille, France",
+      "remote": false,
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-372766",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Full time, director",
+      "tags": [
+        "supply chain",
+        "industrial automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "893295cd",
+      "title": "Production Quality Control Specialist (Software/Electronics)",
+      "company": "Wingtra 2",
+      "location": "Zürich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Full-time",
+      "tags": [
+        "operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "6f6db8b3",
+      "title": "Senior Risk Specialist",
+      "company": "Parsons Corporation",
+      "location": "United States",
+      "remote": true,
+      "country": "US",
+      "url": "https://himalayas.app/companies/parsons-corporation/jobs/senior-risk-specialist?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "risk-specialist",
+        "safety-specialist",
+        "qa-specialist",
+        "health-and-safety-specialist"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "c6220dbe",
       "title": "SPS-Programmierer / Steuerungstechniker (w/m/d)",
@@ -33,40 +88,6 @@
       "type": "",
       "tags": [
         "internal it"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2b335bc4",
-      "title": "Manufacturing & Quality Engineer – AI & Automation (m/w/d)",
-      "company": "Probatix Health GmbH",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/probatix-health-gmbh/manufacturing-quality-engineer-ai-automation-berlin-94158",
-      "source": "arbeitnow",
-      "date": "2026-12-29",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8c4d0878",
-      "title": "SPS Programmierer",
-      "company": "EHATEC GmbH",
-      "location": "Bad Friedrichshall",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/ehatec-gmbh/sps-programmierer-bad-friedrichshall-437791",
-      "source": "arbeitnow",
-      "date": "2026-12-29",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag",
-      "tags": [
-        "automation engineering"
       ],
       "miss_count": 0
     },
@@ -1202,28 +1223,6 @@
       "miss_count": 0
     },
     {
-      "id": "8422998a",
-      "title": "QA Automation Engineer (Mobile & Web)",
-      "company": "Xmethod",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1516807-qa-automation-engineer-mobile-web",
-      "source": "hirify",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "e9414e9d",
       "title": "Mobile QA Engineer (Junior+ / Middle) (iOS)",
       "company": "Fliji",
@@ -1290,73 +1289,6 @@
       "tags": [
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "58095814",
-      "title": "Full-Stack Developer",
-      "company": "Fluence International, Inc.",
-      "location": "Worldwide",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
-      "source": "remotive",
-      "date": "2026-11-29",
-      "salary": "$3.5k–$5k/month",
-      "type": "contract",
-      "tags": [
-        "admin",
-        "api",
-        "aws",
-        "backend",
-        "cloud",
-        "docker",
-        "frontend",
-        "fullstack",
-        "javascript",
-        "react",
-        "security",
-        "ui/ux",
-        "ai/ml",
-        "automation",
-        "documentation",
-        "healthcare",
-        "typescript ",
-        "web applications",
-        "solid",
-        "json",
-        "serverless",
-        "next.js",
-        "github",
-        "rest",
-        "mental health",
-        "baas",
-        "datadog"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "da69c3f8",
-      "title": "Senior Software Engineer, Mobile QA (Swift/Kotlin)",
-      "company": "Coinbase",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1504775-senior-mobile-qa-engineer",
-      "source": "hirify",
-      "date": "2026-11-29",
-      "salary": "USD 186065–218900",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
