@@ -1,7 +1,58 @@
 {
-  "updated_at": "2026-12-30T13:38:00.026480+00:00",
-  "total": 54,
+  "updated_at": "2026-12-30T23:14:42.861645+00:00",
+  "total": 58,
   "jobs": [
+    {
+      "id": "bc690653",
+      "title": "Founding Robotics Engineer - Navigation and Safety",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a246b864",
+      "title": "Founding Robotics Engineer - Manipulation",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a14be631",
+      "title": "Founding Robotics Engineer - Simulation / RL",
+      "company": "Z3 Industries GmbH",
+      "location": "Stuttgart",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "5d39691c",
       "title": "Teamleitung Qualitätssicherung (w/m/d)",
@@ -37,71 +88,70 @@
       "miss_count": 0
     },
     {
-      "id": "d12bb02b",
-      "title": "Qualitätssicherung (w/m/d)",
-      "company": "Frugalis GmbH & Co. KG",
-      "location": "Oberkirch",
+      "id": "1bbed726",
+      "title": "Marketing Automation Engineer",
+      "company": "Unitedmedia",
+      "location": "London",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/qualitatssicherung-oberkirch-207055",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-278191",
       "source": "arbeitnow",
       "date": "2026-12-30",
       "salary": "",
-      "type": "berufserfahren",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8f1f1d92",
+      "title": "AI Automation Engineer",
+      "company": "Unitedmedia",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/ai-automation-engineer-london-22479",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "89270593",
+      "title": "Technicien de prélèvement et d'audit",
+      "company": "IFBM et Qualtech Groupe",
+      "location": "Marseille",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/ifbm-et-qualtech-groupe/technicien-de-prelevement-et-daudit-marseille-318753",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Cdi - contrat à durée indéterminée, débutant",
       "tags": [
         "quality management"
       ],
       "miss_count": 0
     },
     {
-      "id": "b40892fa",
-      "title": "Marketing Automation Engineer",
-      "company": "Cfoinsights",
-      "location": "London",
+      "id": "5df8976d",
+      "title": "Elektroplaner/Hardware Engineer Automation 80-100% (m/w/x)",
+      "company": "Autexis AG",
+      "location": "Lenzburg, Aargau, Schweiz",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/marketing-automation-engineer-london-130551",
+      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/elektroplaner-hardware-engineer-automation-80-100-lenzburg-130306",
       "source": "arbeitnow",
       "date": "2026-12-30",
       "salary": "",
-      "type": "",
+      "type": "Mid, fulltime permanent",
       "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "97334af2",
-      "title": "AI Automation Engineer",
-      "company": "Cfoinsights",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/cfoinsights/ai-automation-engineer-london-419782",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d385b530",
-      "title": "Planning Director - Warehouse Robotics & Automation",
-      "company": "Exotec",
-      "location": "Lille, France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/exotec/planning-director-warehouse-robotics-automation-lille-372766",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Full time, director",
-      "tags": [
-        "supply chain",
-        "industrial automation"
+        "process"
       ],
       "miss_count": 0
     },
@@ -155,6 +205,49 @@
       "type": "Full-time",
       "tags": [
         "operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "79b0aa59",
+      "title": "Performance Marketing & AI Automation Intern",
+      "company": "Creative Clicks B.V.",
+      "location": "Amsterdam, Noord-Holland, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
+      "source": "arbeitnow",
+      "date": "2026-12-30",
+      "salary": "",
+      "type": "Student college, internship",
+      "tags": [
+        "manna"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a298420f",
+      "title": "Senior QA Engineer (Mobile)",
+      "company": "%hirify_global%",
+      "location": "",
+      "remote": true,
+      "country": "WW",
+      "url": "https://hirify.me/vacancies/1684763-senior-mobile-qa-engineer",
+      "source": "hirify",
+      "date": "2026-12-30",
+      "salary": "USD 120000–170000",
+      "type": "fulltime",
+      "tags": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
@@ -260,23 +353,6 @@
         "",
         "",
         ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d02fb9db",
-      "title": "Automation Engineer / SPS-Programmierer",
-      "company": "Synovolt AG",
-      "location": "Thun",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/synovolt-ag/automation-engineer-sps-programmierer-thun-177316",
-      "source": "arbeitnow",
-      "date": "2026-12-28",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "automation engineering"
       ],
       "miss_count": 0
     },
