@@ -1,7 +1,58 @@
 {
-  "updated_at": "2026-12-31T04:54:45.654644+00:00",
-  "total": 57,
+  "updated_at": "2026-12-31T13:51:35.215297+00:00",
+  "total": 55,
   "jobs": [
+    {
+      "id": "77cc572d",
+      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
+      "company": "Lamm HR GmbH",
+      "location": "Landkreis Bergstraße, Hessen, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141735",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "quality"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "9c4bcce3",
+      "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
+      "company": "Rosental Organics GmbH",
+      "location": "Berlin, Berlin, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-crm-manager-klaviyo-automation-e-mail-marketing-manager-berlin-349872",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "crm"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "03620bee",
+      "title": "Senior AI & Automation Operations Manager (m/w/d)",
+      "company": "Rosental Organics GmbH",
+      "location": "Berlin, Berlin, Deutschland",
+      "remote": false,
+      "country": "DE",
+      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-ai-automation-operations-manager-berlin-105119",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Mid, fulltime permanent",
+      "tags": [
+        "operations"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "3b8b6ea4",
       "title": "Platform Quality Engineer (all genders)",
@@ -14,23 +65,6 @@
       "date": "2026-12-31",
       "salary": "",
       "type": "Full Time",
-      "tags": [
-        "engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "d6ba2379",
-      "title": "Network Automation Engineer (EU)",
-      "company": "Megaport",
-      "location": "United Kingdom",
-      "remote": false,
-      "country": "GB",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/network-automation-engineer-eu-united-kingdom-61174",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Full-time - Permanent",
       "tags": [
         "engineering"
       ],
@@ -54,6 +88,24 @@
       "miss_count": 0
     },
     {
+      "id": "52752b66",
+      "title": "App Testers wanted in Switzerland!",
+      "company": "Tester Work",
+      "location": "Remote job",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-384635",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Entry, parttime permanent",
+      "tags": [
+        "qa testing",
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
       "id": "511fb5ff",
       "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
       "company": "Fiducial",
@@ -71,121 +123,43 @@
       "miss_count": 0
     },
     {
-      "id": "bc690653",
-      "title": "Founding Robotics Engineer - Navigation and Safety",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
-      "remote": false,
+      "id": "e9d6088c",
+      "title": "English to Laos Automotive & IT Specialist",
+      "company": "TransPerfect",
+      "location": "Lao People's Democratic Republic",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-navigation-and-safety-stuttgart-420952",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a246b864",
-      "title": "Founding Robotics Engineer - Manipulation",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-manipulation-stuttgart-486773",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "a14be631",
-      "title": "Founding Robotics Engineer - Simulation / RL",
-      "company": "Z3 Industries GmbH",
-      "location": "Stuttgart",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/z3-industries-gmbh/founding-robotics-engineer-simulation-rl-stuttgart-333931",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-      "tags": [
-        "automation engineering"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5d39691c",
-      "title": "Teamleitung Qualitätssicherung (w/m/d)",
-      "company": "Frugalis GmbH & Co. KG",
-      "location": "Oberkirch",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/frugalis-gmbh-co-kg/teamleitung-qualitatssicherung-oberkirch-481168",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "teamleitung",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "ac05b3cd",
-      "title": "Quality Management Lead / Food Safety Manager (f/m/d) – Fresh Food Production",
-      "company": "GOOD BANK",
-      "location": "Berlin",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/good-bank/quality-management-lead-food-safety-manager-fresh-food-production-berlin-266787",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Permanent employment (unbefristeter arbeitsvertrag), manager",
-      "tags": [
-        "quality management"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "1bbed726",
-      "title": "Marketing Automation Engineer",
-      "company": "Unitedmedia",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-278191",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
+      "url": "https://himalayas.app/companies/transperfect/jobs/english-to-laos-automotive-it-specialist?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-31",
       "salary": "",
       "type": "",
       "tags": [
-        "marketing"
+        "localization-qa-tester",
+        "lqa-tester",
+        "qa-tester",
+        "automotive-software-qa",
+        "ui-tester"
       ],
       "miss_count": 0
     },
     {
-      "id": "89270593",
-      "title": "Technicien de prélèvement et d'audit",
-      "company": "IFBM et Qualtech Groupe",
-      "location": "Marseille",
-      "remote": false,
+      "id": "4a1fc075",
+      "title": "Clinical Quality Assurance Specialist - Oncology Clinical Research",
+      "company": "START Center for Cancer Research",
+      "location": "Spain",
+      "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.fr/jobs/companies/ifbm-et-qualtech-groupe/technicien-de-prelevement-et-daudit-marseille-318753",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
+      "url": "https://himalayas.app/companies/start-center-for-cancer-research/jobs/clinical-quality-assurance-specialist-oncology-clinical-research?utm_source=api",
+      "source": "himalayas",
+      "date": "2026-12-31",
       "salary": "",
-      "type": "Cdi - contrat à durée indéterminée, débutant",
+      "type": "",
       "tags": [
-        "quality management"
+        "clinical-quality-specialist",
+        "clinical-research-quality-assurance",
+        "qa-manager",
+        "clinical-compliance-specialist"
       ],
       "miss_count": 0
     },
