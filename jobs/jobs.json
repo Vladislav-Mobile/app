@@ -1,89 +1,95 @@
 {
-  "updated_at": "2026-12-31T13:51:35.215297+00:00",
-  "total": 55,
+  "updated_at": "2026-12-31T23:07:09.590259+00:00",
+  "total": 48,
   "jobs": [
     {
-      "id": "77cc572d",
-      "title": "Spezialist in der Qualifizierung und Softwarevalidierung (Mensch)",
-      "company": "Lamm HR GmbH",
-      "location": "Landkreis Bergstraße, Hessen, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/lamm-hr-gmbh/spezialist-in-der-qualifizierung-und-softwarevalidierung-mensch-landkreis-bergstrasse-141735",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "quality"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "9c4bcce3",
-      "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
-      "company": "Rosental Organics GmbH",
-      "location": "Berlin, Berlin, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-crm-manager-klaviyo-automation-e-mail-marketing-manager-berlin-349872",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "crm"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "03620bee",
-      "title": "Senior AI & Automation Operations Manager (m/w/d)",
-      "company": "Rosental Organics GmbH",
-      "location": "Berlin, Berlin, Deutschland",
-      "remote": false,
-      "country": "DE",
-      "url": "https://www.arbeitnow.com/jobs/companies/rosental-organics-gmbh/senior-ai-automation-operations-manager-berlin-105119",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "operations"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "3b8b6ea4",
-      "title": "Platform Quality Engineer (all genders)",
-      "company": "JustPlay GmbH",
-      "location": "Berlin (Hybrid)",
+      "id": "29df36d3",
+      "title": "AI Automation Engineer (m/w/d)",
+      "company": "VanSprint GmbH",
+      "location": "Darmstadt",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
       "source": "arbeitnow",
       "date": "2026-12-31",
       "salary": "",
-      "type": "Full Time",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "engineering"
+        "software development"
       ],
       "miss_count": 0
     },
     {
-      "id": "17a4ea33",
-      "title": "Automation & Industrialization Director",
-      "company": "Signal Processing Engineer (RF Processing & Analytics)",
-      "location": "île-de-France",
-      "remote": false,
-      "country": "FR",
-      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/automation-industrialization-director-ile-de-france-324614",
+      "id": "508ac251",
+      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
+      "company": "Timetoact Group",
+      "location": "Köln",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
       "source": "arbeitnow",
       "date": "2026-12-31",
       "salary": "",
-      "type": "Full Time",
+      "type": "Experienced, Permanent, Full time",
       "tags": [
-        "operations"
+        "professional",
+        "engineering",
+        "remote",
+        "kontakt thomas",
+        "intern",
+        "benefits standard",
+        "faq professional"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "df5d7b0a",
+      "title": "KI-Entwickler & Automation Engineer (m/w/d)",
+      "company": "NXTGEN Athlete GmbH",
+      "location": "Frankfurt am Main",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "data scientist"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "cf86b990",
+      "title": "Marketing Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-25533",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "63883daf",
+      "title": "AI Automation Engineer",
+      "company": "Privateequityinsights",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-272500",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
       ],
       "miss_count": 0
     },
@@ -106,6 +112,23 @@
       "miss_count": 0
     },
     {
+      "id": "a07c07a1",
+      "title": "Senior Quality Assurance Officer",
+      "company": "Vitestro",
+      "location": "Utrecht, Utrecht, Netherlands",
+      "remote": false,
+      "country": "NL",
+      "url": "https://www.arbeitnow.nl/jobs/companies/vitestro/senior-quality-assurance-officer-utrecht-292687",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Mid, fulltime fixed term",
+      "tags": [
+        "qa / ra"
+      ],
+      "miss_count": 0
+    },
+    {
       "id": "511fb5ff",
       "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
       "company": "Fiducial",
@@ -119,134 +142,6 @@
       "type": "Full Time",
       "tags": [
         "internships"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e9d6088c",
-      "title": "English to Laos Automotive & IT Specialist",
-      "company": "TransPerfect",
-      "location": "Lao People's Democratic Republic",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/transperfect/jobs/english-to-laos-automotive-it-specialist?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "localization-qa-tester",
-        "lqa-tester",
-        "qa-tester",
-        "automotive-software-qa",
-        "ui-tester"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "4a1fc075",
-      "title": "Clinical Quality Assurance Specialist - Oncology Clinical Research",
-      "company": "START Center for Cancer Research",
-      "location": "Spain",
-      "remote": true,
-      "country": "WW",
-      "url": "https://himalayas.app/companies/start-center-for-cancer-research/jobs/clinical-quality-assurance-specialist-oncology-clinical-research?utm_source=api",
-      "source": "himalayas",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "clinical-quality-specialist",
-        "clinical-research-quality-assurance",
-        "qa-manager",
-        "clinical-compliance-specialist"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "5df8976d",
-      "title": "Elektroplaner/Hardware Engineer Automation 80-100% (m/w/x)",
-      "company": "Autexis AG",
-      "location": "Lenzburg, Aargau, Schweiz",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/autexis-ag/elektroplaner-hardware-engineer-automation-80-100-lenzburg-130306",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Mid, fulltime permanent",
-      "tags": [
-        "process"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2643698b",
-      "title": "App Testers wanted in Switzerland!",
-      "company": "Tester Work",
-      "location": "Remote job",
-      "remote": true,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/tester-work/remote-app-testers-wanted-in-switzerland-switzerland-anywhere-59906",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Entry, parttime permanent",
-      "tags": [
-        "qa testing",
-        "remote"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "dc180bb0",
-      "title": "Senior Test Manager",
-      "company": "Coopers Group AG",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/senior-test-manager-zurich-21730",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Befristeter arbeitsvertrag, teamleitung",
-      "tags": [
-        "quality assurance",
-        "inspection"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "893295cd",
-      "title": "Production Quality Control Specialist (Software/Electronics)",
-      "company": "Wingtra 2",
-      "location": "Zürich",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.ch/jobs/companies/wingtra-2/production-quality-control-specialist-software-electronics-zurich-216316",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Full-time",
-      "tags": [
-        "operations"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "79b0aa59",
-      "title": "Performance Marketing & AI Automation Intern",
-      "company": "Creative Clicks B.V.",
-      "location": "Amsterdam, Noord-Holland, Netherlands",
-      "remote": false,
-      "country": "NL",
-      "url": "https://www.arbeitnow.nl/jobs/companies/creative-clicks-bv/performance-marketing-ai-automation-intern-amsterdam-119003",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "Student college, internship",
-      "tags": [
-        "manna"
       ],
       "miss_count": 0
     },
@@ -313,31 +208,6 @@
       "remote": true,
       "country": "WW",
       "url": "https://hirify.me/vacancies/1681043-mobile-qa-automation-engineer",
-      "source": "hirify",
-      "date": "2026-12-29",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2b9b6ad2",
-      "title": "QA Engineer Feature Pod (Mobile/Web)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1680828-qa-engineer-mobile-web",
       "source": "hirify",
       "date": "2026-12-29",
       "salary": "",
