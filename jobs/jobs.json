@@ -1,7 +1,75 @@
 {
-  "updated_at": "2026-12-30T23:14:42.861645+00:00",
-  "total": 58,
+  "updated_at": "2026-12-31T04:54:45.654644+00:00",
+  "total": 57,
   "jobs": [
+    {
+      "id": "3b8b6ea4",
+      "title": "Platform Quality Engineer (all genders)",
+      "company": "JustPlay GmbH",
+      "location": "Berlin (Hybrid)",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/justplay-gmbh/platform-quality-engineer-all-genders-berlin-87899",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "d6ba2379",
+      "title": "Network Automation Engineer (EU)",
+      "company": "Megaport",
+      "location": "United Kingdom",
+      "remote": false,
+      "country": "GB",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/megaport/network-automation-engineer-eu-united-kingdom-61174",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Full-time - Permanent",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "17a4ea33",
+      "title": "Automation & Industrialization Director",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "île-de-France",
+      "remote": false,
+      "country": "FR",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/automation-industrialization-director-ile-de-france-324614",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "operations"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "511fb5ff",
+      "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
+      "company": "Fiducial",
+      "location": "Delft",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "internships"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "bc690653",
       "title": "Founding Robotics Engineer - Navigation and Safety",
@@ -95,23 +163,6 @@
       "remote": false,
       "country": "WW",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/marketing-automation-engineer-london-278191",
-      "source": "arbeitnow",
-      "date": "2026-12-30",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8f1f1d92",
-      "title": "AI Automation Engineer",
-      "company": "Unitedmedia",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/unitedmedia/ai-automation-engineer-london-22479",
       "source": "arbeitnow",
       "date": "2026-12-30",
       "salary": "",
@@ -1289,26 +1340,6 @@
       "miss_count": 0
     },
     {
-      "id": "077cb246",
-      "title": "Senior Security QA Engineer (Mobile) / Penetration Tester",
-      "company": "Tangem",
-      "location": "Remote",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1524519-senior-security-qa-engineer-mobile-penetration-tester",
-      "source": "hirify",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "93cc614a",
       "title": "QA Engineer - Mobile & AI Assisted Testing",
       "company": "%hirify_global%",
@@ -1348,84 +1379,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "e9414e9d",
-      "title": "Mobile QA Engineer (Junior+ / Middle) (iOS)",
-      "company": "Fliji",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1509653-mobile-qa-engineer-junior-middle-ios",
-      "source": "hirify",
-      "date": "2026-11-30",
-      "salary": "RUB 120000–120000 (~$1460)",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "b5cf534d",
-      "title": "QA Automation Engineer (Mobile)",
-      "company": "%hirify_global%",
-      "location": "WW",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1511254-mobile-qa-automation-engineer",
-      "source": "hirify",
-      "date": "2026-11-30",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "25c6cb42",
-      "title": "Staff Software Engineer, Mobile QA (Crypto)",
-      "company": "Coinbase",
-      "location": "",
-      "remote": true,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1506979-staff-mobile-qa-engineer",
-      "source": "hirify",
-      "date": "2026-11-30",
-      "salary": "USD 218025–286500",
-      "type": "fulltime",
-      "tags": [
-        "",
         "",
         "",
         "",
