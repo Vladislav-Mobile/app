@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-31T23:07:09.590259+00:00",
-  "total": 48,
+  "updated_at": "2027-01-01T05:14:42.597914+00:00",
+  "total": 47,
   "jobs": [
     {
       "id": "29df36d3",
@@ -11,9 +11,43 @@
       "country": "WW",
       "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
       "source": "arbeitnow",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "software development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "b7051883",
+      "title": "Senior Director, Head of Quality & Responsible Person for Infigratinib, International",
+      "company": "Bridgebio",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/senior-director-head-of-quality-responsible-person-for-infigratinib-international-439968",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "gmp qa"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "94d924a3",
+      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
+      "company": "VanSprint GmbH",
+      "location": "Darmstadt",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "source": "arbeitnow",
+      "date": "2026-12-31",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, hilfstätigkeit / student",
       "tags": [
         "software development"
       ],
@@ -77,23 +111,6 @@
       "miss_count": 0
     },
     {
-      "id": "63883daf",
-      "title": "AI Automation Engineer",
-      "company": "Privateequityinsights",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/ai-automation-engineer-london-272500",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "52752b66",
       "title": "App Testers wanted in Switzerland!",
       "company": "Tester Work",
@@ -125,23 +142,6 @@
       "type": "Mid, fulltime fixed term",
       "tags": [
         "qa / ra"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "511fb5ff",
-      "title": "Internship - UAV Robotics/Mechatronics (Drone Prototyping, Integration & Field Testing)",
-      "company": "Fiducial",
-      "location": "Delft",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-uav-robotics-mechatronics-drone-prototyping-integration-field-testing-delft-68303",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Full Time",
-      "tags": [
-        "internships"
       ],
       "miss_count": 0
     },
@@ -1198,31 +1198,6 @@
       "tags": [
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cab69bfa",
-      "title": "QA Engineer (Mobile)",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1519422-qa-engineer-mobile-testing",
-      "source": "hirify",
-      "date": "2026-12-01",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
