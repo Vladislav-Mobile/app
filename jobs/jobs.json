@@ -1,38 +1,141 @@
 {
-  "updated_at": "2027-01-01T14:27:45.313615+00:00",
-  "total": 48,
+  "updated_at": "2027-01-01T23:13:59.801088+00:00",
+  "total": 53,
   "jobs": [
     {
-      "id": "94d924a3",
-      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
-      "company": "VanSprint GmbH",
-      "location": "Darmstadt",
+      "id": "c682172e",
+      "title": "Software Tester (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
       "remote": false,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
-      "source": "arbeitnow",
-      "date": "2027-01-01",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, hilfstätigkeit / student",
-      "tags": [
-        "software development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "29df36d3",
-      "title": "AI Automation Engineer (m/w/d)",
-      "company": "VanSprint GmbH",
-      "location": "Darmstadt",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/ai-automation-engineer-darmstadt-328488",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/software-tester-munich-413954",
       "source": "arbeitnow",
       "date": "2027-01-01",
       "salary": "",
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
-        "software development"
+        "quality assurance",
+        "inspection"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "1bb11824",
+      "title": "Servicetechniker Elektrotechnik (m/w/d) Aachen",
+      "company": "MY Humancapital GmbH",
+      "location": "Aachen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/servicetechniker-elektrotechnik-aachen-424678",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "874d007c",
+      "title": "Elektrofachkraft - Elektroniker (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Aachen",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/elektrofachkraft-elektroniker-aachen-381971",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "44ec2900",
+      "title": "RAMS-Manager (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Bonn",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/rams-manager-bonn-426676",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, teamleitung",
+      "tags": [
+        "quality management"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "4b87ebd3",
+      "title": "Softwareentwickler Automatisierungstechnik SPS (m/w/d)",
+      "company": "MY Humancapital GmbH",
+      "location": "Munich",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/my-humancapital-gmbh/softwareentwickler-automatisierungstechnik-sps-munich-79835",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+      "tags": [
+        "automation engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "07f84431",
+      "title": "Senior QA Manager Automation & AI - Fully Remote",
+      "company": "SOFTGAMES",
+      "location": "Remote job",
+      "remote": true,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/softgames/senior-qa-manager-automation-ai-fully-remote-berlin-42625",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Entry, fulltime permanent",
+      "tags": [
+        "remote"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "7f8cebfe",
+      "title": "Senior Account Executive - UK&I",
+      "company": "nice",
+      "location": "",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nice/senior-account-executive-uki-420061",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "cx - agentic experience automation"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "fb3b79ee",
+      "title": "Automation Engineer",
+      "company": "Isembard",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/isembard/automation-engineer-london-178282",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "technology"
       ],
       "miss_count": 0
     },
@@ -44,23 +147,6 @@
       "remote": false,
       "country": "WW",
       "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
-      "source": "arbeitnow",
-      "date": "2027-01-01",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "8f4d8873",
-      "title": "AI Automation Engineer",
-      "company": "Hrtechx",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-272022",
       "source": "arbeitnow",
       "date": "2027-01-01",
       "salary": "",
