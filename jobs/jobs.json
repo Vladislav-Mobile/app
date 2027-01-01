@@ -1,7 +1,24 @@
 {
-  "updated_at": "2027-01-01T05:14:42.597914+00:00",
-  "total": 47,
+  "updated_at": "2027-01-01T14:27:45.313615+00:00",
+  "total": 48,
   "jobs": [
+    {
+      "id": "94d924a3",
+      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
+      "company": "VanSprint GmbH",
+      "location": "Darmstadt",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Unbefristeter arbeitsvertrag, hilfstätigkeit / student",
+      "tags": [
+        "software development"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "29df36d3",
       "title": "AI Automation Engineer (m/w/d)",
@@ -16,6 +33,57 @@
       "type": "Unbefristeter arbeitsvertrag, berufserfahren",
       "tags": [
         "software development"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "b8c7bb2c",
+      "title": "Marketing Automation Engineer",
+      "company": "Hrtechx",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/marketing-automation-engineer-london-329101",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "8f4d8873",
+      "title": "AI Automation Engineer",
+      "company": "Hrtechx",
+      "location": "London",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/hrtechx/ai-automation-engineer-london-272022",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "",
+      "tags": [
+        "marketing"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "ffc2510e",
+      "title": "Robotics Software Engineer – Perception & Autonomy",
+      "company": "Kestling",
+      "location": "Füllinsdorf",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.ch/jobs/companies/kestling/robotics-software-engineer-perception-autonomy-fullinsdorf-345963",
+      "source": "arbeitnow",
+      "date": "2027-01-01",
+      "salary": "",
+      "type": "Indefinite contract (unbefristeter arbeitsvertrag), professional / experienced",
+      "tags": [
+        "automation engineering"
       ],
       "miss_count": 0
     },
@@ -37,76 +105,30 @@
       "miss_count": 0
     },
     {
-      "id": "94d924a3",
-      "title": "Junior AI Automation Engineer (m/w/d) Vollzeit oder Teilzeit",
-      "company": "VanSprint GmbH",
-      "location": "Darmstadt",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/vansprint-gmbh/junior-ai-automation-engineer-vollzeit-oder-teilzeit-darmstadt-158249",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, hilfstätigkeit / student",
-      "tags": [
-        "software development"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "508ac251",
-      "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-      "company": "Timetoact Group",
-      "location": "Köln",
+      "id": "1dba1a3f",
+      "title": "Senior QA Automation Engineer (Mobile/React Native)",
+      "company": "%hirify_global%",
+      "location": "Remote",
       "remote": true,
       "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
+      "url": "https://hirify.me/vacancies/1687484-senior-mobile-qa-automation",
+      "source": "hirify",
+      "date": "2027-01-01",
       "salary": "",
-      "type": "Experienced, Permanent, Full time",
+      "type": "fulltime",
       "tags": [
-        "professional",
-        "engineering",
-        "remote",
-        "kontakt thomas",
-        "intern",
-        "benefits standard",
-        "faq professional"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "df5d7b0a",
-      "title": "KI-Entwickler & Automation Engineer (m/w/d)",
-      "company": "NXTGEN Athlete GmbH",
-      "location": "Frankfurt am Main",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.com/jobs/companies/nxtgen-athlete-gmbh/ki-entwickler-automation-engineer-frankfurt-am-main-440681",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-      "tags": [
-        "data scientist"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cf86b990",
-      "title": "Marketing Automation Engineer",
-      "company": "Privateequityinsights",
-      "location": "London",
-      "remote": false,
-      "country": "WW",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/privateequityinsights/marketing-automation-engineer-london-25533",
-      "source": "arbeitnow",
-      "date": "2026-12-31",
-      "salary": "",
-      "type": "",
-      "tags": [
-        "marketing"
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
       ],
       "miss_count": 0
     },
