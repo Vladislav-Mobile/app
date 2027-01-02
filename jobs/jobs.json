@@ -1,7 +1,58 @@
 {
-  "updated_at": "2027-01-01T23:13:59.801088+00:00",
-  "total": 53,
+  "updated_at": "2027-01-02T04:44:59.987600+00:00",
+  "total": 52,
   "jobs": [
+    {
+      "id": "aa220e1b",
+      "title": "Working Student Battery Testing (all genders)",
+      "company": "væridion",
+      "location": "EDMO Manufacturing & Testing Facility",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.com/jobs/companies/vaeridion/working-student-battery-testing-all-genders-munich-69114",
+      "source": "arbeitnow",
+      "date": "2027-01-02",
+      "salary": "",
+      "type": "Intern",
+      "tags": [
+        "engineering"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "a8e4595e",
+      "title": "Senior Operations & Automation Associate",
+      "company": "Nous",
+      "location": "Nous HQ",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/nous/senior-operations-automation-associate-london-294308",
+      "source": "arbeitnow",
+      "date": "2027-01-02",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "operations (mso)"
+      ],
+      "miss_count": 0
+    },
+    {
+      "id": "5a396c63",
+      "title": "AI Automation Engineer",
+      "company": "Signal Processing Engineer (RF Processing & Analytics)",
+      "location": "Paris",
+      "remote": false,
+      "country": "WW",
+      "url": "https://www.arbeitnow.fr/jobs/companies/signal-processing-engineer-rf-processing-analytics/ai-automation-engineer-paris-65324",
+      "source": "arbeitnow",
+      "date": "2027-01-02",
+      "salary": "",
+      "type": "Full Time",
+      "tags": [
+        "r&d"
+      ],
+      "miss_count": 0
+    },
     {
       "id": "c682172e",
       "title": "Software Tester (m/w/d)",
@@ -460,28 +511,6 @@
         "",
         "",
         "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "cf00c4d8",
-      "title": "QA Tester (Mobile Games)",
-      "company": null,
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1656376-qa-tester-mobile-games",
-      "source": "hirify",
-      "date": "2026-12-22",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
         "",
         "",
         "",
@@ -1187,31 +1216,6 @@
       "miss_count": 0
     },
     {
-      "id": "69ddd2bf",
-      "title": "Senior Mobile QA Engineer",
-      "company": null,
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1543901-senior-mobile-qa-engineer",
-      "source": "hirify",
-      "date": "2026-12-04",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
       "id": "76bf9515",
       "title": "Middle Mobile QA Engineer (FinTech)",
       "company": "%hirify_global%",
@@ -1252,59 +1256,6 @@
       "salary": "",
       "type": "fulltime",
       "tags": [
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        "",
-        ""
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "2746ff9e",
-      "title": "Freelance Copywriter",
-      "company": "Coalition Technologies ",
-      "location": "Worldwide",
-      "remote": true,
-      "country": "WW",
-      "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-      "source": "remotive",
-      "date": "2026-12-02",
-      "salary": "$20k -$35k",
-      "type": "freelance",
-      "tags": [
-        "accounting",
-        "excel",
-        "research",
-        "data analysis",
-        "bookkeeping",
-        "google sheets",
-        "quickbooks",
-        "data entry",
-        "insurance",
-        "g suite"
-      ],
-      "miss_count": 0
-    },
-    {
-      "id": "93cc614a",
-      "title": "QA Engineer - Mobile & AI Assisted Testing",
-      "company": "%hirify_global%",
-      "location": "",
-      "remote": false,
-      "country": "WW",
-      "url": "https://hirify.me/vacancies/1523585-qa-engineer-mobile-ai-testing",
-      "source": "hirify",
-      "date": "2026-12-02",
-      "salary": "",
-      "type": "fulltime",
-      "tags": [
-        "",
         "",
         "",
         "",
